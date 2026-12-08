@@ -1,0 +1,230 @@
+{
+ "fit": {
+  "source": "Salesforce/wikitext/wikitext-103-raw-v1",
+  "split": "train",
+  "seed": 1234,
+  "n_requested": 16,
+  "min_chars": 600,
+  "min_tokens": 64,
+  "dedup": "sha1(normalised text)",
+  "fallback": false,
+  "scanned": 436,
+  "rejected_filter": 372,
+  "duplicates": 0,
+  "too_short_tokens": 0,
+  "excluded": 0,
+  "pool_size": 64,
+  "n_selected": 16,
+  "hashes": [
+   "5540ef3bc67de3a59a1670cf998fa6e9b7dc1e99",
+   "ecb4bcc4e412ae043a25a16ca04cefde9d0c18fc",
+   "9c66c41f367fcb1bec409bba8ff31cd517b85a8e",
+   "77bdd462a7edaba48abc373b5505dbaee6aa6993",
+   "e27f9a014bf804fd78d6c43c7535c36ecb0fa5a0",
+   "9ac8920610e78cfea4d5217ce3c12138531a5778",
+   "7c5b37fe6beb3fead7d2f46c6dec05b1fac22ea5",
+   "ffe0be18fc5dfb63fdbabe58ca3bdd94383f0462",
+   "ca7a43033da9d404807eca847128b8bb937cfbf3",
+   "c8f8229ce33c2b92c2f11f746eed690959df67b3",
+   "6809d432744605466cd2ad73f36e5bf1312be248",
+   "693d9e0d967a5fe4314b4d10b0c003b675fb6771",
+   "05d5ee5ba338df67a8b7e06ceea8d19a642f0e85",
+   "18de58c35d82e7d53d353928e4f8f70d8f7f1224",
+   "0c3cc2dfa5b0592eac5e585f65e93692e471f35c",
+   "72ad440b7bc6bd1130990273f7703c9fc540a869"
+  ]
+ },
+ "heldout": {
+  "source": "Salesforce/wikitext/wikitext-103-raw-v1",
+  "split": "test",
+  "seed": 1235,
+  "n_requested": 24,
+  "min_chars": 600,
+  "min_tokens": 64,
+  "dedup": "sha1(normalised text)",
+  "fallback": false,
+  "scanned": 366,
+  "rejected_filter": 270,
+  "duplicates": 0,
+  "too_short_tokens": 0,
+  "excluded": 0,
+  "pool_size": 96,
+  "n_selected": 24,
+  "hashes": [
+   "4b74c5ca6d7b27e1e29ac410a8cc5a20aed55446",
+   "bf29905cce74d24a718cc3a00294206be3300fb0",
+   "ea4f1b86190d68a4da5ef9da810f3751b7f77669",
+   "175150ec996655e35cdc5f3057dac2730efe62b8",
+   "b270d53ff628a7682d9fb9ca153adc75c5f0c688",
+   "0e2a9498a0ac9b59e1f5bdf62be9066b96c3e55a",
+   "2788a6eaecb580bc635dc59ff007414fa3049024",
+   "49f90ca9a8010186608c66546e5470c4766c1ae6",
+   "5636ddd694c6c3f33cf42554badf111e09723cb2",
+   "beae78ee873cd067459acd38877800766aae6398",
+   "0c041e3351df61a51ddcc54981beb7989853c970",
+   "cda658b3b1769e91ab5125c81df527d615c066b9",
+   "724c9649018a7f533242d3b4a12ac79e58c42914",
+   "10dd15125925b126f60c090bae84cba62e77e5fe",
+   "7bc27c0da87d82a11008b82e93961ea2f9e1021a",
+   "96128fe2fb0afc5a382d379ecfb40b3f1982710c",
+   "be3795dee7650e8a8dfdf9ee1994ea2e6f27837c",
+   "110cf33e6f27a4e27be250e8c5e639c3fd6fc4ec",
+   "9d5352b53854b65cec5d89574906ea857a1745b7",
+   "a04a1ed8443c71791ed8de175c4cd52aad9da448",
+   "e184c0ea08120bcf47714203162d48e978fef46b",
+   "abe035e48b9720f18dc35bebe316f51ef2da4072",
+   "7bae69ee16306129ee9f3292d1038e2818783228",
+   "6e0d81cf12b878ec3522257695cd6eff65996c91"
+  ]
+ },
+ "tasks": {
+  "two_hop_splits": {
+   "A": [
+    "sagrada-lang",
+    "bigben-capital",
+    "redeemer-lang",
+    "apple-color",
+    "wall-lang",
+    "maple-capital",
+    "kremlin-lang",
+    "brandenburg-capital"
+   ],
+   "B": [
+    "meow-baby",
+    "amazon-lang",
+    "boot-capital",
+    "colosseum-capital",
+    "boot-currency",
+    "acropolis-lang",
+    "tulips-lang",
+    "tokyo-currency"
+   ],
+   "D": [
+    "fuji-capital",
+    "bark-baby",
+    "wimbledon-equipment",
+    "brandenburg-lang",
+    "oktoberfest-lang",
+    "moonlight-country",
+    "breathe-symbol",
+    "cairo-continent"
+   ],
+   "F": [
+    "madrid-lang",
+    "colosseum-lang",
+    "kremlin-currency",
+    "moo-product",
+    "fuji-lang",
+    "eiffel-lang",
+    "giza-lang",
+    "honey-legs"
+   ]
+  },
+  "n_report_categories": 8,
+  "modulation_concepts": [
+   {
+    "key": "france",
+    "phrase": "France",
+    "targets": [
+     "France",
+     "French",
+     "Paris"
+    ],
+    "control_phrase": "Japan",
+    "control_targets": [
+     "Japan",
+     "Japanese",
+     "Tokyo"
+    ]
+   },
+   {
+    "key": "gravity",
+    "phrase": "gravity",
+    "targets": [
+     "gravity",
+     "Gravity",
+     "gravitational"
+    ],
+    "control_phrase": "friction",
+    "control_targets": [
+     "friction"
+    ]
+   },
+   {
+    "key": "electricity",
+    "phrase": "electricity",
+    "targets": [
+     "electricity",
+     "electric",
+     "electrical"
+    ],
+    "control_phrase": "magnetism",
+    "control_targets": [
+     "magnet",
+     "magnetism"
+    ]
+   },
+   {
+    "key": "mathematics",
+    "phrase": "mathematics",
+    "targets": [
+     "mathematics",
+     "math",
+     "maths"
+    ],
+    "control_phrase": "history",
+    "control_targets": [
+     "history",
+     "historical"
+    ]
+   },
+   {
+    "key": "memory",
+    "phrase": "memory",
+    "targets": [
+     "memory",
+     "memories",
+     "remember"
+    ],
+    "control_phrase": "weather",
+    "control_targets": [
+     "weather",
+     "rain"
+    ]
+   },
+   {
+    "key": "arithmetic",
+    "phrase": "the result of 7 \u00d7 8 \u2212 50",
+    "targets": [
+     "6",
+     "six"
+    ],
+    "control_phrase": "the result of 9 \u00d7 9 \u2212 77",
+    "control_targets": [
+     "4",
+     "four"
+    ]
+   }
+  ],
+  "n_logic": 10,
+  "n_planning": 6,
+  "flex_args": [
+   "France",
+   "Japan",
+   "Egypt",
+   "Germany",
+   "China",
+   "Italy",
+   "Russia",
+   "Brazil"
+  ],
+  "flex_funcs": [
+   "capital",
+   "language",
+   "continent",
+   "currency"
+  ],
+  "n_simple_facts": 30,
+  "note": "all task items written for this project; seeds control generated items and splits"
+ }
+}

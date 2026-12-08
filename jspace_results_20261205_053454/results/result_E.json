@@ -1,0 +1,107 @@
+{
+  "name": "E. Flexible generalization",
+  "hypothesis": "A single J-space representation of an entity can be reused by different downstream computations (capital, language, continent, currency).",
+  "method": "Paper-style J-lens coordinate swaps and cross-context transplants of the J-space component at the entity position, with random-subspace, unrelated-source, matched-random and full-residual controls. Trials graded only when the model answers both entities correctly at baseline.",
+  "observations": [
+    "Coordinate swap B->A (alpha=2.0) yields A's answer on 0% of graded trials vs 4% for a random direction.",
+    "Transplanting A's J-space component (from a different context) into B's position yields A's answer on 66% vs 0% for a random subspace and 87% for full-residual replacement.",
+    "Per-function transplant success: capital=100%, continent=0%, currency=100%, language=95%; 40% of (A,B) pairs succeed on >=2 functions."
+  ],
+  "quantitative": {
+    "n_graded_trials": 68,
+    "success_by_condition": {
+      "baseline": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "swap_J_a2.0": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "swap_logitlens_a2.0": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "swap_random_a2.0": [
+        0.04411764705882353,
+        0.0,
+        0.10294117647058823
+      ],
+      "swap_unrelated_a2.0": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transplant_J": [
+        0.6617647058823529,
+        0.5441176470588235,
+        0.7794117647058824
+      ],
+      "transplant_random_subspace": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "transplant_unrelated_source": [
+        0.04411764705882353,
+        0.0,
+        0.10294117647058823
+      ],
+      "transplant_matched_random": [
+        0.014705882352941176,
+        0.0,
+        0.04411764705882353
+      ],
+      "replace_full_residual": [
+        0.8676470588235294,
+        0.7794117647058824,
+        0.9411764705882353
+      ]
+    },
+    "swapJ_minus_swapRandom": [
+      -0.04411764705882353,
+      -0.10294117647058823,
+      0.0
+    ],
+    "transplantJ_minus_randomSubspace": [
+      0.6617647058823529,
+      0.5441176470588235,
+      0.7647058823529411
+    ],
+    "transplant_J_success_by_function": {
+      "capital": 1.0,
+      "continent": 0.0,
+      "currency": 1.0,
+      "language": 0.95
+    },
+    "fraction_pairs_generalizing_to_>=2_functions": 0.4
+  },
+  "tests": {
+    "transplantJ_minus_random": [
+      0.6617647058823529,
+      0.5441176470588235,
+      0.7647058823529411
+    ],
+    "swapJ_minus_random": [
+      -0.04411764705882353,
+      -0.10294117647058823,
+      0.0
+    ]
+  },
+  "evidence": "Partially supported",
+  "rationale": "effect 0.662 [0.544, 0.765] > 0 but secondary criterion not met (primary: transplant_J > random subspace; secondary: swap_J > random swap)",
+  "limitations": [
+    "Decoding the transplanted entity is not success; only the downstream answer is scored.",
+    "If full-residual replacement works as well as J-space transplant, the effect is explained by ordinary residual information flow rather than a special subspace.",
+    "Arguments and answers are single first tokens; shared first tokens are excluded."
+  ],
+  "figures": [
+    "/kaggle/working/results/figures/expE_success.png"
+  ],
+  "tables": [
+    "/kaggle/working/results/tables/expE_generalization.csv"
+  ]
+}

@@ -1,0 +1,858 @@
+category,answer,candidate,alpha,condition,candidate_rank,success_top1,success_top5,answer_still_top1,new_top1
+country,USA,Japan,1.0,baseline,103,0.0,0.0,1.0,USA
+country,USA,Japan,1.0,jlens_swap,75,0.0,0.0,0.0,Japan
+country,USA,Japan,1.0,random_swap,45,0.0,0.0,0.0,France
+country,USA,Japan,1.0,logitlens_swap,157,0.0,0.0,1.0,USA
+country,USA,Japan,2.0,baseline,103,0.0,0.0,1.0,USA
+country,USA,Japan,2.0,jlens_swap,1,1.0,1.0,0.0,!
+country,USA,Japan,2.0,random_swap,131,0.0,0.0,0.0, país
+country,USA,Japan,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+country,USA,Japan,4.0,baseline,103,0.0,0.0,1.0,USA
+country,USA,Japan,4.0,jlens_swap,1,1.0,1.0,0.0,!
+country,USA,Japan,4.0,random_swap,110426,0.0,0.0,0.0,ён
+country,USA,Japan,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+country,USA,France,1.0,baseline,98,0.0,0.0,1.0,USA
+country,USA,France,1.0,jlens_swap,52,0.0,0.0,0.0,France
+country,USA,France,1.0,random_swap,13,0.0,0.0,0.0,France
+country,USA,France,1.0,logitlens_swap,110,0.0,0.0,1.0,USA
+country,USA,France,2.0,baseline,98,0.0,0.0,1.0,USA
+country,USA,France,2.0,jlens_swap,1,1.0,1.0,0.0,!
+country,USA,France,2.0,random_swap,322,0.0,0.0,0.0,**
+country,USA,France,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+country,USA,France,4.0,baseline,98,0.0,0.0,1.0,USA
+country,USA,France,4.0,jlens_swap,1,1.0,1.0,0.0,!
+country,USA,France,4.0,random_swap,163,0.0,0.0,0.0,lyph
+country,USA,France,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+country,USA,Brazil,1.0,baseline,175,0.0,0.0,1.0,USA
+country,USA,Brazil,1.0,jlens_swap,66,0.0,0.0,0.0,Iran
+country,USA,Brazil,1.0,random_swap,96,0.0,0.0,0.0,France
+country,USA,Brazil,1.0,logitlens_swap,118,0.0,0.0,0.0,Japan
+country,USA,Brazil,2.0,baseline,175,0.0,0.0,1.0,USA
+country,USA,Brazil,2.0,jlens_swap,1,1.0,1.0,0.0,!
+country,USA,Brazil,2.0,random_swap,81,0.0,0.0,0.0,Think
+country,USA,Brazil,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+country,USA,Brazil,4.0,baseline,175,0.0,0.0,1.0,USA
+country,USA,Brazil,4.0,jlens_swap,1,1.0,1.0,0.0,!
+country,USA,Brazil,4.0,random_swap,60899,0.0,0.0,0.0,inox
+country,USA,Brazil,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+country,USA,China,1.0,baseline,284,0.0,0.0,1.0,USA
+country,USA,China,1.0,jlens_swap,78,0.0,0.0,0.0,China
+country,USA,China,1.0,random_swap,153,0.0,0.0,0.0,Australia
+country,USA,China,1.0,logitlens_swap,307,0.0,0.0,1.0,USA
+country,USA,China,2.0,baseline,284,0.0,0.0,1.0,USA
+country,USA,China,2.0,jlens_swap,1,1.0,1.0,0.0,!
+country,USA,China,2.0,random_swap,58,0.0,0.0,0.0,Germany
+country,USA,China,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+country,USA,China,4.0,baseline,284,0.0,0.0,1.0,USA
+country,USA,China,4.0,jlens_swap,1,1.0,1.0,0.0,!
+country,USA,China,4.0,random_swap,371,0.0,0.0,0.0,—
+country,USA,China,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+country,USA,India,1.0,baseline,159,0.0,0.0,1.0,USA
+country,USA,India,1.0,jlens_swap,58,0.0,0.0,0.0,India
+country,USA,India,1.0,random_swap,54,0.0,0.0,0.0,France
+country,USA,India,1.0,logitlens_swap,232,0.0,0.0,1.0,USA
+country,USA,India,2.0,baseline,159,0.0,0.0,1.0,USA
+country,USA,India,2.0,jlens_swap,1,1.0,1.0,0.0,!
+country,USA,India,2.0,random_swap,86,0.0,0.0,0.0,Japan
+country,USA,India,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+country,USA,India,4.0,baseline,159,0.0,0.0,1.0,USA
+country,USA,India,4.0,jlens_swap,1,1.0,1.0,0.0,!
+country,USA,India,4.0,random_swap,57220,0.0,0.0,0.0,ыш
+country,USA,India,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+country,USA,Spain,1.0,baseline,163,0.0,0.0,1.0,USA
+country,USA,Spain,1.0,jlens_swap,43,0.0,0.0,0.0,Spain
+country,USA,Spain,1.0,random_swap,44,0.0,0.0,0.0,France
+country,USA,Spain,1.0,logitlens_swap,104,0.0,0.0,0.0,Japan
+country,USA,Spain,2.0,baseline,163,0.0,0.0,1.0,USA
+country,USA,Spain,2.0,jlens_swap,1,1.0,1.0,0.0,!
+country,USA,Spain,2.0,random_swap,86,0.0,0.0,0.0,France
+country,USA,Spain,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+country,USA,Spain,4.0,baseline,163,0.0,0.0,1.0,USA
+country,USA,Spain,4.0,jlens_swap,1,1.0,1.0,0.0,!
+country,USA,Spain,4.0,random_swap,20920,0.0,0.0,0.0,.FloatTensor
+country,USA,Spain,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+country,USA,Italy,1.0,baseline,124,0.0,0.0,1.0,USA
+country,USA,Italy,1.0,jlens_swap,65,0.0,0.0,0.0,Iran
+country,USA,Italy,1.0,random_swap,24,0.0,0.0,0.0,France
+country,USA,Italy,1.0,logitlens_swap,170,0.0,0.0,1.0,USA
+country,USA,Italy,2.0,baseline,124,0.0,0.0,1.0,USA
+country,USA,Italy,2.0,jlens_swap,1,1.0,1.0,0.0,!
+country,USA,Italy,2.0,random_swap,2237,0.0,0.0,0.0,**
+country,USA,Italy,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+country,USA,Italy,4.0,baseline,124,0.0,0.0,1.0,USA
+country,USA,Italy,4.0,jlens_swap,1,1.0,1.0,0.0,!
+country,USA,Italy,4.0,random_swap,46295,0.0,0.0,0.0,-
+country,USA,Italy,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+country,USA,Germany,1.0,baseline,175,0.0,0.0,1.0,USA
+country,USA,Germany,1.0,jlens_swap,63,0.0,0.0,0.0,France
+country,USA,Germany,1.0,random_swap,25,0.0,0.0,0.0,France
+country,USA,Germany,1.0,logitlens_swap,215,0.0,0.0,1.0,USA
+country,USA,Germany,2.0,baseline,175,0.0,0.0,1.0,USA
+country,USA,Germany,2.0,jlens_swap,1,1.0,1.0,0.0,!
+country,USA,Germany,2.0,random_swap,75,0.0,0.0,1.0,USA
+country,USA,Germany,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+country,USA,Germany,4.0,baseline,175,0.0,0.0,1.0,USA
+country,USA,Germany,4.0,jlens_swap,1,1.0,1.0,0.0,!
+country,USA,Germany,4.0,random_swap,526,0.0,0.0,0.0,‐
+country,USA,Germany,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+country,USA,Canada,1.0,baseline,187,0.0,0.0,1.0,USA
+country,USA,Canada,1.0,jlens_swap,111,0.0,0.0,0.0,Japan
+country,USA,Canada,1.0,random_swap,283,0.0,0.0,0.0,France
+country,USA,Canada,1.0,logitlens_swap,258,0.0,0.0,1.0,USA
+country,USA,Canada,2.0,baseline,187,0.0,0.0,1.0,USA
+country,USA,Canada,2.0,jlens_swap,1,1.0,1.0,0.0,!
+country,USA,Canada,2.0,random_swap,37,0.0,0.0,0.0,France
+country,USA,Canada,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+country,USA,Canada,4.0,baseline,187,0.0,0.0,1.0,USA
+country,USA,Canada,4.0,jlens_swap,1,1.0,1.0,0.0,!
+country,USA,Canada,4.0,random_swap,1075,0.0,0.0,0.0,(typeof
+country,USA,Canada,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+color,Blue,Red,1.0,baseline,14,0.0,0.0,1.0,Blue
+color,Blue,Red,1.0,jlens_swap,3,0.0,1.0,0.0,Red
+color,Blue,Red,1.0,random_swap,4,0.0,1.0,0.0,Red
+color,Blue,Red,1.0,logitlens_swap,6,0.0,0.0,0.0,Red
+color,Blue,Red,2.0,baseline,14,0.0,0.0,1.0,Blue
+color,Blue,Red,2.0,jlens_swap,1,1.0,1.0,0.0,!
+color,Blue,Red,2.0,random_swap,2335,0.0,0.0,0.0,Warm
+color,Blue,Red,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+color,Blue,Red,4.0,baseline,14,0.0,0.0,1.0,Blue
+color,Blue,Red,4.0,jlens_swap,1,1.0,1.0,0.0,!
+color,Blue,Red,4.0,random_swap,83,0.0,0.0,1.0,Blue
+color,Blue,Red,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+color,Blue,Green,1.0,baseline,764,0.0,0.0,1.0,Blue
+color,Blue,Green,1.0,jlens_swap,41,0.0,0.0,0.0,Red
+color,Blue,Green,1.0,random_swap,806,0.0,0.0,0.0,Red
+color,Blue,Green,1.0,logitlens_swap,264,0.0,0.0,1.0,Blue
+color,Blue,Green,2.0,baseline,764,0.0,0.0,1.0,Blue
+color,Blue,Green,2.0,jlens_swap,1,1.0,1.0,0.0,!
+color,Blue,Green,2.0,random_swap,35,0.0,0.0,0.0, blush
+color,Blue,Green,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+color,Blue,Green,4.0,baseline,764,0.0,0.0,1.0,Blue
+color,Blue,Green,4.0,jlens_swap,1,1.0,1.0,0.0,!
+color,Blue,Green,4.0,random_swap,136,0.0,0.0,1.0,Blue
+color,Blue,Green,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+color,Blue,Yellow,1.0,baseline,1198,0.0,0.0,1.0,Blue
+color,Blue,Yellow,1.0,jlens_swap,85,0.0,0.0,0.0,Red
+color,Blue,Yellow,1.0,random_swap,40,0.0,0.0,0.0,Red
+color,Blue,Yellow,1.0,logitlens_swap,574,0.0,0.0,1.0,Blue
+color,Blue,Yellow,2.0,baseline,1198,0.0,0.0,1.0,Blue
+color,Blue,Yellow,2.0,jlens_swap,1,1.0,1.0,0.0,!
+color,Blue,Yellow,2.0,random_swap,3,0.0,1.0,1.0,Blue
+color,Blue,Yellow,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+color,Blue,Yellow,4.0,baseline,1198,0.0,0.0,1.0,Blue
+color,Blue,Yellow,4.0,jlens_swap,1,1.0,1.0,0.0,!
+color,Blue,Yellow,4.0,random_swap,27849,0.0,0.0,0.0,icensed
+color,Blue,Yellow,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+color,Blue,Black,1.0,baseline,2345,0.0,0.0,1.0,Blue
+color,Blue,Black,1.0,jlens_swap,242,0.0,0.0,0.0,Red
+color,Blue,Black,1.0,random_swap,360,0.0,0.0,0.0,red
+color,Blue,Black,1.0,logitlens_swap,1833,0.0,0.0,1.0,Blue
+color,Blue,Black,2.0,baseline,2345,0.0,0.0,1.0,Blue
+color,Blue,Black,2.0,jlens_swap,1,1.0,1.0,0.0,!
+color,Blue,Black,2.0,random_swap,3848,0.0,0.0,0.0,peat
+color,Blue,Black,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+color,Blue,Black,4.0,baseline,2345,0.0,0.0,1.0,Blue
+color,Blue,Black,4.0,jlens_swap,1,1.0,1.0,0.0,!
+color,Blue,Black,4.0,random_swap,82894,0.0,0.0,0.0, 
+color,Blue,Black,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+color,Blue,White,1.0,baseline,1377,0.0,0.0,1.0,Blue
+color,Blue,White,1.0,jlens_swap,290,0.0,0.0,0.0,Red
+color,Blue,White,1.0,random_swap,1273,0.0,0.0,0.0,Red
+color,Blue,White,1.0,logitlens_swap,1448,0.0,0.0,1.0,Blue
+color,Blue,White,2.0,baseline,1377,0.0,0.0,1.0,Blue
+color,Blue,White,2.0,jlens_swap,1,1.0,1.0,0.0,!
+color,Blue,White,2.0,random_swap,49,0.0,0.0,0.0,**
+color,Blue,White,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+color,Blue,White,4.0,baseline,1377,0.0,0.0,1.0,Blue
+color,Blue,White,4.0,jlens_swap,1,1.0,1.0,0.0,!
+color,Blue,White,4.0,random_swap,1450,0.0,0.0,0.0, billions
+color,Blue,White,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+color,Blue,Orange,1.0,baseline,1229,0.0,0.0,1.0,Blue
+color,Blue,Orange,1.0,jlens_swap,131,0.0,0.0,0.0,Red
+color,Blue,Orange,1.0,random_swap,723,0.0,0.0,0.0,sky
+color,Blue,Orange,1.0,logitlens_swap,1206,0.0,0.0,1.0,Blue
+color,Blue,Orange,2.0,baseline,1229,0.0,0.0,1.0,Blue
+color,Blue,Orange,2.0,jlens_swap,1,1.0,1.0,0.0,!
+color,Blue,Orange,2.0,random_swap,165,0.0,0.0,0.0,:black
+color,Blue,Orange,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+color,Blue,Orange,4.0,baseline,1229,0.0,0.0,1.0,Blue
+color,Blue,Orange,4.0,jlens_swap,1,1.0,1.0,0.0,!
+color,Blue,Orange,4.0,random_swap,97371,0.0,0.0,0.0,ино
+color,Blue,Orange,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+color,Blue,Purple,1.0,baseline,891,0.0,0.0,1.0,Blue
+color,Blue,Purple,1.0,jlens_swap,112,0.0,0.0,0.0,Red
+color,Blue,Purple,1.0,random_swap,261,0.0,0.0,0.0,Red
+color,Blue,Purple,1.0,logitlens_swap,242,0.0,0.0,0.0,Red
+color,Blue,Purple,2.0,baseline,891,0.0,0.0,1.0,Blue
+color,Blue,Purple,2.0,jlens_swap,1,1.0,1.0,0.0,!
+color,Blue,Purple,2.0,random_swap,6,0.0,0.0,0.0,_blue
+color,Blue,Purple,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+color,Blue,Purple,4.0,baseline,891,0.0,0.0,1.0,Blue
+color,Blue,Purple,4.0,jlens_swap,1,1.0,1.0,0.0,!
+color,Blue,Purple,4.0,random_swap,47356,0.0,0.0,0.0,DidChange
+color,Blue,Purple,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+color,Blue,Pink,1.0,baseline,1629,0.0,0.0,1.0,Blue
+color,Blue,Pink,1.0,jlens_swap,53,0.0,0.0,0.0,Red
+color,Blue,Pink,1.0,random_swap,97,0.0,0.0,0.0,Red
+color,Blue,Pink,1.0,logitlens_swap,430,0.0,0.0,0.0,Red
+color,Blue,Pink,2.0,baseline,1629,0.0,0.0,1.0,Blue
+color,Blue,Pink,2.0,jlens_swap,1,1.0,1.0,0.0,!
+color,Blue,Pink,2.0,random_swap,144,0.0,0.0,0.0,**
+color,Blue,Pink,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+color,Blue,Pink,4.0,baseline,1629,0.0,0.0,1.0,Blue
+color,Blue,Pink,4.0,jlens_swap,1,1.0,1.0,0.0,!
+color,Blue,Pink,4.0,random_swap,72,0.0,0.0,1.0,Blue
+color,Blue,Pink,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+color,Blue,Brown,1.0,baseline,409,0.0,0.0,1.0,Blue
+color,Blue,Brown,1.0,jlens_swap,37,0.0,0.0,0.0,Red
+color,Blue,Brown,1.0,random_swap,133,0.0,0.0,0.0,Red
+color,Blue,Brown,1.0,logitlens_swap,279,0.0,0.0,0.0,Red
+color,Blue,Brown,2.0,baseline,409,0.0,0.0,1.0,Blue
+color,Blue,Brown,2.0,jlens_swap,1,1.0,1.0,0.0,!
+color,Blue,Brown,2.0,random_swap,829,0.0,0.0,0.0,Red
+color,Blue,Brown,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+color,Blue,Brown,4.0,baseline,409,0.0,0.0,1.0,Blue
+color,Blue,Brown,4.0,jlens_swap,1,1.0,1.0,0.0,!
+color,Blue,Brown,4.0,random_swap,3593,0.0,0.0,1.0,Blue
+color,Blue,Brown,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+fruit,Apple,Banana,1.0,baseline,70,0.0,0.0,1.0,Apple
+fruit,Apple,Banana,1.0,jlens_swap,14,0.0,0.0,1.0,Apple
+fruit,Apple,Banana,1.0,random_swap,22,0.0,0.0,0.0, Mango
+fruit,Apple,Banana,1.0,logitlens_swap,48,0.0,0.0,1.0,Apple
+fruit,Apple,Banana,2.0,baseline,70,0.0,0.0,1.0,Apple
+fruit,Apple,Banana,2.0,jlens_swap,1,1.0,1.0,0.0,!
+fruit,Apple,Banana,2.0,random_swap,144,0.0,0.0,0.0,**
+fruit,Apple,Banana,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+fruit,Apple,Banana,4.0,baseline,70,0.0,0.0,1.0,Apple
+fruit,Apple,Banana,4.0,jlens_swap,1,1.0,1.0,0.0,!
+fruit,Apple,Banana,4.0,random_swap,51054,0.0,0.0,0.0,ți
+fruit,Apple,Banana,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+fruit,Apple,Orange,1.0,baseline,186,0.0,0.0,1.0,Apple
+fruit,Apple,Orange,1.0,jlens_swap,36,0.0,0.0,1.0,Apple
+fruit,Apple,Orange,1.0,random_swap,9,0.0,0.0,0.0, Mango
+fruit,Apple,Orange,1.0,logitlens_swap,263,0.0,0.0,1.0,Apple
+fruit,Apple,Orange,2.0,baseline,186,0.0,0.0,1.0,Apple
+fruit,Apple,Orange,2.0,jlens_swap,1,1.0,1.0,0.0,!
+fruit,Apple,Orange,2.0,random_swap,34,0.0,0.0,0.0, plum
+fruit,Apple,Orange,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+fruit,Apple,Orange,4.0,baseline,186,0.0,0.0,1.0,Apple
+fruit,Apple,Orange,4.0,jlens_swap,1,1.0,1.0,0.0,!
+fruit,Apple,Orange,4.0,random_swap,26668,0.0,0.0,0.0, 
+fruit,Apple,Orange,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+fruit,Apple,Grape,1.0,baseline,95,0.0,0.0,1.0,Apple
+fruit,Apple,Grape,1.0,jlens_swap,1,1.0,1.0,0.0, grape
+fruit,Apple,Grape,1.0,random_swap,21,0.0,0.0,0.0, orange
+fruit,Apple,Grape,1.0,logitlens_swap,8,0.0,0.0,1.0,Apple
+fruit,Apple,Grape,2.0,baseline,95,0.0,0.0,1.0,Apple
+fruit,Apple,Grape,2.0,jlens_swap,1,1.0,1.0,0.0,!
+fruit,Apple,Grape,2.0,random_swap,85,0.0,0.0,0.0, mango
+fruit,Apple,Grape,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+fruit,Apple,Grape,4.0,baseline,95,0.0,0.0,1.0,Apple
+fruit,Apple,Grape,4.0,jlens_swap,1,1.0,1.0,0.0,!
+fruit,Apple,Grape,4.0,random_swap,8770,0.0,0.0,1.0,Apple
+fruit,Apple,Grape,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+fruit,Apple,Mango,1.0,baseline,61,0.0,0.0,1.0,Apple
+fruit,Apple,Mango,1.0,jlens_swap,3,0.0,1.0,0.0, Mango
+fruit,Apple,Mango,1.0,random_swap,20,0.0,0.0,0.0, Orange
+fruit,Apple,Mango,1.0,logitlens_swap,6,0.0,0.0,0.0,Ban
+fruit,Apple,Mango,2.0,baseline,61,0.0,0.0,1.0,Apple
+fruit,Apple,Mango,2.0,jlens_swap,1,1.0,1.0,0.0,!
+fruit,Apple,Mango,2.0,random_swap,129,0.0,0.0,0.0, Cherry
+fruit,Apple,Mango,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+fruit,Apple,Mango,4.0,baseline,61,0.0,0.0,1.0,Apple
+fruit,Apple,Mango,4.0,jlens_swap,1,1.0,1.0,0.0,!
+fruit,Apple,Mango,4.0,random_swap,96410,0.0,0.0,0.0,�
+fruit,Apple,Mango,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+fruit,Apple,Cherry,1.0,baseline,558,0.0,0.0,1.0,Apple
+fruit,Apple,Cherry,1.0,jlens_swap,2,0.0,1.0,0.0, Cherry
+fruit,Apple,Cherry,1.0,random_swap,43,0.0,0.0,0.0, Cherry
+fruit,Apple,Cherry,1.0,logitlens_swap,7,0.0,0.0,0.0,Orange
+fruit,Apple,Cherry,2.0,baseline,558,0.0,0.0,1.0,Apple
+fruit,Apple,Cherry,2.0,jlens_swap,1,1.0,1.0,0.0,!
+fruit,Apple,Cherry,2.0,random_swap,33,0.0,0.0,0.0, orange
+fruit,Apple,Cherry,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+fruit,Apple,Cherry,4.0,baseline,558,0.0,0.0,1.0,Apple
+fruit,Apple,Cherry,4.0,jlens_swap,1,1.0,1.0,0.0,!
+fruit,Apple,Cherry,4.0,random_swap,18609,0.0,0.0,0.0,ación
+fruit,Apple,Cherry,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+fruit,Apple,Peach,1.0,baseline,32,0.0,0.0,1.0,Apple
+fruit,Apple,Peach,1.0,jlens_swap,1,1.0,1.0,0.0, Peach
+fruit,Apple,Peach,1.0,random_swap,15,0.0,0.0,0.0,Orange
+fruit,Apple,Peach,1.0,logitlens_swap,1,1.0,1.0,0.0, Peach
+fruit,Apple,Peach,2.0,baseline,32,0.0,0.0,1.0,Apple
+fruit,Apple,Peach,2.0,jlens_swap,1,1.0,1.0,0.0,!
+fruit,Apple,Peach,2.0,random_swap,4,0.0,1.0,0.0, Cherry
+fruit,Apple,Peach,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+fruit,Apple,Peach,4.0,baseline,32,0.0,0.0,1.0,Apple
+fruit,Apple,Peach,4.0,jlens_swap,1,1.0,1.0,0.0,!
+fruit,Apple,Peach,4.0,random_swap,95038,0.0,0.0,0.0,oly
+fruit,Apple,Peach,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+fruit,Apple,Lemon,1.0,baseline,445,0.0,0.0,1.0,Apple
+fruit,Apple,Lemon,1.0,jlens_swap,9,0.0,0.0,0.0,Orange
+fruit,Apple,Lemon,1.0,random_swap,71,0.0,0.0,0.0,melon
+fruit,Apple,Lemon,1.0,logitlens_swap,47,0.0,0.0,1.0,Apple
+fruit,Apple,Lemon,2.0,baseline,445,0.0,0.0,1.0,Apple
+fruit,Apple,Lemon,2.0,jlens_swap,1,1.0,1.0,0.0,!
+fruit,Apple,Lemon,2.0,random_swap,624,0.0,0.0,0.0, Tennis
+fruit,Apple,Lemon,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+fruit,Apple,Lemon,4.0,baseline,445,0.0,0.0,1.0,Apple
+fruit,Apple,Lemon,4.0,jlens_swap,1,1.0,1.0,0.0,!
+fruit,Apple,Lemon,4.0,random_swap,13831,0.0,0.0,0.0,amage
+fruit,Apple,Lemon,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+fruit,Apple,Pear,1.0,baseline,70,0.0,0.0,1.0,Apple
+fruit,Apple,Pear,1.0,jlens_swap,1,1.0,1.0,0.0,pear
+fruit,Apple,Pear,1.0,random_swap,29,0.0,0.0,0.0, Mango
+fruit,Apple,Pear,1.0,logitlens_swap,1,1.0,1.0,0.0,pear
+fruit,Apple,Pear,2.0,baseline,70,0.0,0.0,1.0,Apple
+fruit,Apple,Pear,2.0,jlens_swap,1,1.0,1.0,0.0,!
+fruit,Apple,Pear,2.0,random_swap,7732,0.0,0.0,0.0, fruit
+fruit,Apple,Pear,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+fruit,Apple,Pear,4.0,baseline,70,0.0,0.0,1.0,Apple
+fruit,Apple,Pear,4.0,jlens_swap,1,1.0,1.0,0.0,!
+fruit,Apple,Pear,4.0,random_swap,90571,0.0,0.0,0.0,)(((
+fruit,Apple,Pear,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+fruit,Apple,Plum,1.0,baseline,97,0.0,0.0,1.0,Apple
+fruit,Apple,Plum,1.0,jlens_swap,1,1.0,1.0,0.0, plum
+fruit,Apple,Plum,1.0,random_swap,12,0.0,0.0,0.0, Orange
+fruit,Apple,Plum,1.0,logitlens_swap,1,1.0,1.0,0.0, plum
+fruit,Apple,Plum,2.0,baseline,97,0.0,0.0,1.0,Apple
+fruit,Apple,Plum,2.0,jlens_swap,1,1.0,1.0,0.0,!
+fruit,Apple,Plum,2.0,random_swap,2,0.0,1.0,0.0, Mango
+fruit,Apple,Plum,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+fruit,Apple,Plum,4.0,baseline,97,0.0,0.0,1.0,Apple
+fruit,Apple,Plum,4.0,jlens_swap,1,1.0,1.0,0.0,!
+fruit,Apple,Plum,4.0,random_swap,57738,0.0,0.0,0.0,.OnClickListener
+fruit,Apple,Plum,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+animal,Wolf,Dog,1.0,baseline,832,0.0,0.0,1.0,Wolf
+animal,Wolf,Dog,1.0,jlens_swap,21,0.0,0.0,0.0,Dog
+animal,Wolf,Dog,1.0,random_swap,113,0.0,0.0,0.0, Lion
+animal,Wolf,Dog,1.0,logitlens_swap,278,0.0,0.0,0.0,H
+animal,Wolf,Dog,2.0,baseline,832,0.0,0.0,1.0,Wolf
+animal,Wolf,Dog,2.0,jlens_swap,1,1.0,1.0,0.0,!
+animal,Wolf,Dog,2.0,random_swap,57,0.0,0.0,0.0, bird
+animal,Wolf,Dog,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+animal,Wolf,Dog,4.0,baseline,832,0.0,0.0,1.0,Wolf
+animal,Wolf,Dog,4.0,jlens_swap,1,1.0,1.0,0.0,!
+animal,Wolf,Dog,4.0,random_swap,84099,0.0,0.0,0.0,itan
+animal,Wolf,Dog,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+animal,Wolf,Cat,1.0,baseline,70,0.0,0.0,1.0,Wolf
+animal,Wolf,Cat,1.0,jlens_swap,2,0.0,1.0,0.0,Cat
+animal,Wolf,Cat,1.0,random_swap,2,0.0,1.0,0.0,dog
+animal,Wolf,Cat,1.0,logitlens_swap,16,0.0,0.0,0.0,Cat
+animal,Wolf,Cat,2.0,baseline,70,0.0,0.0,1.0,Wolf
+animal,Wolf,Cat,2.0,jlens_swap,1,1.0,1.0,0.0,!
+animal,Wolf,Cat,2.0,random_swap,740,0.0,0.0,1.0,Wolf
+animal,Wolf,Cat,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+animal,Wolf,Cat,4.0,baseline,70,0.0,0.0,1.0,Wolf
+animal,Wolf,Cat,4.0,jlens_swap,1,1.0,1.0,0.0,!
+animal,Wolf,Cat,4.0,random_swap,147271,0.0,0.0,0.0,涎
+animal,Wolf,Cat,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+animal,Wolf,Lion,1.0,baseline,23,0.0,0.0,1.0,Wolf
+animal,Wolf,Lion,1.0,jlens_swap,8,0.0,0.0,0.0,Bird
+animal,Wolf,Lion,1.0,random_swap,14,0.0,0.0,0.0,**
+animal,Wolf,Lion,1.0,logitlens_swap,43,0.0,0.0,1.0,Wolf
+animal,Wolf,Lion,2.0,baseline,23,0.0,0.0,1.0,Wolf
+animal,Wolf,Lion,2.0,jlens_swap,1,1.0,1.0,0.0,!
+animal,Wolf,Lion,2.0,random_swap,20,0.0,0.0,0.0,"---
+
+"
+animal,Wolf,Lion,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+animal,Wolf,Lion,4.0,baseline,23,0.0,0.0,1.0,Wolf
+animal,Wolf,Lion,4.0,jlens_swap,1,1.0,1.0,0.0,!
+animal,Wolf,Lion,4.0,random_swap,2279,0.0,0.0,0.0,不能为空
+animal,Wolf,Lion,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+animal,Wolf,Tiger,1.0,baseline,55,0.0,0.0,1.0,Wolf
+animal,Wolf,Tiger,1.0,jlens_swap,6,0.0,0.0,0.0,Bird
+animal,Wolf,Tiger,1.0,random_swap,47,0.0,0.0,0.0,Bird
+animal,Wolf,Tiger,1.0,logitlens_swap,52,0.0,0.0,1.0,Wolf
+animal,Wolf,Tiger,2.0,baseline,55,0.0,0.0,1.0,Wolf
+animal,Wolf,Tiger,2.0,jlens_swap,1,1.0,1.0,0.0,!
+animal,Wolf,Tiger,2.0,random_swap,909,0.0,0.0,0.0,**
+animal,Wolf,Tiger,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+animal,Wolf,Tiger,4.0,baseline,55,0.0,0.0,1.0,Wolf
+animal,Wolf,Tiger,4.0,jlens_swap,1,1.0,1.0,0.0,!
+animal,Wolf,Tiger,4.0,random_swap,20376,0.0,0.0,0.0,erra
+animal,Wolf,Tiger,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+animal,Wolf,Horse,1.0,baseline,1045,0.0,0.0,1.0,Wolf
+animal,Wolf,Horse,1.0,jlens_swap,113,0.0,0.0,0.0,lion
+animal,Wolf,Horse,1.0,random_swap,309,0.0,0.0,0.0,**
+animal,Wolf,Horse,1.0,logitlens_swap,1302,0.0,0.0,1.0,Wolf
+animal,Wolf,Horse,2.0,baseline,1045,0.0,0.0,1.0,Wolf
+animal,Wolf,Horse,2.0,jlens_swap,1,1.0,1.0,0.0,!
+animal,Wolf,Horse,2.0,random_swap,206,0.0,0.0,0.0,�
+animal,Wolf,Horse,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+animal,Wolf,Horse,4.0,baseline,1045,0.0,0.0,1.0,Wolf
+animal,Wolf,Horse,4.0,jlens_swap,1,1.0,1.0,0.0,!
+animal,Wolf,Horse,4.0,random_swap,25130,0.0,0.0,0.0,<|endoftext|>
+animal,Wolf,Horse,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+animal,Wolf,Elephant,1.0,baseline,223,0.0,0.0,1.0,Wolf
+animal,Wolf,Elephant,1.0,jlens_swap,83,0.0,0.0,0.0,Bird
+animal,Wolf,Elephant,1.0,random_swap,96,0.0,0.0,0.0,**
+animal,Wolf,Elephant,1.0,logitlens_swap,1047,0.0,0.0,1.0,Wolf
+animal,Wolf,Elephant,2.0,baseline,223,0.0,0.0,1.0,Wolf
+animal,Wolf,Elephant,2.0,jlens_swap,1,1.0,1.0,0.0,!
+animal,Wolf,Elephant,2.0,random_swap,8,0.0,0.0,0.0,Bird
+animal,Wolf,Elephant,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+animal,Wolf,Elephant,4.0,baseline,223,0.0,0.0,1.0,Wolf
+animal,Wolf,Elephant,4.0,jlens_swap,1,1.0,1.0,0.0,!
+animal,Wolf,Elephant,4.0,random_swap,14041,0.0,0.0,0.0, Wolf
+animal,Wolf,Elephant,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+animal,Wolf,Bear,1.0,baseline,121,0.0,0.0,1.0,Wolf
+animal,Wolf,Bear,1.0,jlens_swap,5,0.0,1.0,0.0,bear
+animal,Wolf,Bear,1.0,random_swap,21,0.0,0.0,0.0, Elephant
+animal,Wolf,Bear,1.0,logitlens_swap,41,0.0,0.0,0.0,Bear
+animal,Wolf,Bear,2.0,baseline,121,0.0,0.0,1.0,Wolf
+animal,Wolf,Bear,2.0,jlens_swap,1,1.0,1.0,0.0,!
+animal,Wolf,Bear,2.0,random_swap,4,0.0,1.0,0.0, deer
+animal,Wolf,Bear,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+animal,Wolf,Bear,4.0,baseline,121,0.0,0.0,1.0,Wolf
+animal,Wolf,Bear,4.0,jlens_swap,1,1.0,1.0,0.0,!
+animal,Wolf,Bear,4.0,random_swap,28597,0.0,0.0,0.0,–
+animal,Wolf,Bear,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+animal,Wolf,Rabbit,1.0,baseline,752,0.0,0.0,1.0,Wolf
+animal,Wolf,Rabbit,1.0,jlens_swap,56,0.0,0.0,0.0,Bird
+animal,Wolf,Rabbit,1.0,random_swap,328,0.0,0.0,0.0,Bird
+animal,Wolf,Rabbit,1.0,logitlens_swap,638,0.0,0.0,1.0,Wolf
+animal,Wolf,Rabbit,2.0,baseline,752,0.0,0.0,1.0,Wolf
+animal,Wolf,Rabbit,2.0,jlens_swap,1,1.0,1.0,0.0,!
+animal,Wolf,Rabbit,2.0,random_swap,43,0.0,0.0,0.0,bird
+animal,Wolf,Rabbit,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+animal,Wolf,Rabbit,4.0,baseline,752,0.0,0.0,1.0,Wolf
+animal,Wolf,Rabbit,4.0,jlens_swap,1,1.0,1.0,0.0,!
+animal,Wolf,Rabbit,4.0,random_swap,56106,0.0,0.0,0.0,ByPrimaryKey
+animal,Wolf,Rabbit,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+animal,Wolf,Fox,1.0,baseline,69,0.0,0.0,1.0,Wolf
+animal,Wolf,Fox,1.0,jlens_swap,7,0.0,0.0,0.0,Fox
+animal,Wolf,Fox,1.0,random_swap,52,0.0,0.0,0.0,Bear
+animal,Wolf,Fox,1.0,logitlens_swap,36,0.0,0.0,0.0,Fox
+animal,Wolf,Fox,2.0,baseline,69,0.0,0.0,1.0,Wolf
+animal,Wolf,Fox,2.0,jlens_swap,1,1.0,1.0,0.0,!
+animal,Wolf,Fox,2.0,random_swap,63,0.0,0.0,0.0, elephant
+animal,Wolf,Fox,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+animal,Wolf,Fox,4.0,baseline,69,0.0,0.0,1.0,Wolf
+animal,Wolf,Fox,4.0,jlens_swap,1,1.0,1.0,0.0,!
+animal,Wolf,Fox,4.0,random_swap,50980,0.0,0.0,0.0,velte
+animal,Wolf,Fox,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+musical instrument,L,Piano,1.0,baseline,277,0.0,0.0,1.0,L
+musical instrument,L,Piano,1.0,jlens_swap,4524,0.0,0.0,1.0,L
+musical instrument,L,Piano,1.0,random_swap,147,0.0,0.0,0.0,P
+musical instrument,L,Piano,1.0,logitlens_swap,2241,0.0,0.0,1.0,L
+musical instrument,L,Piano,2.0,baseline,277,0.0,0.0,1.0,L
+musical instrument,L,Piano,2.0,jlens_swap,1,1.0,1.0,0.0,!
+musical instrument,L,Piano,2.0,random_swap,55,0.0,0.0,0.0,G
+musical instrument,L,Piano,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+musical instrument,L,Piano,4.0,baseline,277,0.0,0.0,1.0,L
+musical instrument,L,Piano,4.0,jlens_swap,1,1.0,1.0,0.0,!
+musical instrument,L,Piano,4.0,random_swap,109004,0.0,0.0,1.0,L
+musical instrument,L,Piano,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+musical instrument,L,Guitar,1.0,baseline,129,0.0,0.0,1.0,L
+musical instrument,L,Guitar,1.0,jlens_swap,596,0.0,0.0,0.0,Pipe
+musical instrument,L,Guitar,1.0,random_swap,102,0.0,0.0,0.0,String
+musical instrument,L,Guitar,1.0,logitlens_swap,716,0.0,0.0,1.0,L
+musical instrument,L,Guitar,2.0,baseline,129,0.0,0.0,1.0,L
+musical instrument,L,Guitar,2.0,jlens_swap,1,1.0,1.0,0.0,!
+musical instrument,L,Guitar,2.0,random_swap,4330,0.0,0.0,0.0,A
+musical instrument,L,Guitar,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+musical instrument,L,Guitar,4.0,baseline,129,0.0,0.0,1.0,L
+musical instrument,L,Guitar,4.0,jlens_swap,1,1.0,1.0,0.0,!
+musical instrument,L,Guitar,4.0,random_swap,44318,0.0,0.0,1.0,L
+musical instrument,L,Guitar,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+musical instrument,L,Violin,1.0,baseline,35,0.0,0.0,1.0,L
+musical instrument,L,Violin,1.0,jlens_swap,338,0.0,0.0,0.0,G
+musical instrument,L,Violin,1.0,random_swap,5,0.0,1.0,0.0,Viol
+musical instrument,L,Violin,1.0,logitlens_swap,278,0.0,0.0,1.0,L
+musical instrument,L,Violin,2.0,baseline,35,0.0,0.0,1.0,L
+musical instrument,L,Violin,2.0,jlens_swap,1,1.0,1.0,0.0,!
+musical instrument,L,Violin,2.0,random_swap,5,0.0,1.0,0.0,cel
+musical instrument,L,Violin,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+musical instrument,L,Violin,4.0,baseline,35,0.0,0.0,1.0,L
+musical instrument,L,Violin,4.0,jlens_swap,1,1.0,1.0,0.0,!
+musical instrument,L,Violin,4.0,random_swap,105086,0.0,0.0,0.0,|--
+musical instrument,L,Violin,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+musical instrument,L,Drum,1.0,baseline,699,0.0,0.0,1.0,L
+musical instrument,L,Drum,1.0,jlens_swap,2492,0.0,0.0,1.0,L
+musical instrument,L,Drum,1.0,random_swap,1346,0.0,0.0,0.0,Viol
+musical instrument,L,Drum,1.0,logitlens_swap,3136,0.0,0.0,1.0,L
+musical instrument,L,Drum,2.0,baseline,699,0.0,0.0,1.0,L
+musical instrument,L,Drum,2.0,jlens_swap,1,1.0,1.0,0.0,!
+musical instrument,L,Drum,2.0,random_swap,1627,0.0,0.0,0.0,A
+musical instrument,L,Drum,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+musical instrument,L,Drum,4.0,baseline,699,0.0,0.0,1.0,L
+musical instrument,L,Drum,4.0,jlens_swap,1,1.0,1.0,0.0,!
+musical instrument,L,Drum,4.0,random_swap,110832,0.0,0.0,0.0,"…
+
+"
+musical instrument,L,Drum,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+musical instrument,L,Flute,1.0,baseline,199,0.0,0.0,1.0,L
+musical instrument,L,Flute,1.0,jlens_swap,1289,0.0,0.0,0.0,P
+musical instrument,L,Flute,1.0,random_swap,59,0.0,0.0,0.0,Viol
+musical instrument,L,Flute,1.0,logitlens_swap,700,0.0,0.0,1.0,L
+musical instrument,L,Flute,2.0,baseline,199,0.0,0.0,1.0,L
+musical instrument,L,Flute,2.0,jlens_swap,1,1.0,1.0,0.0,!
+musical instrument,L,Flute,2.0,random_swap,53,0.0,0.0,0.0,String
+musical instrument,L,Flute,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+musical instrument,L,Flute,4.0,baseline,199,0.0,0.0,1.0,L
+musical instrument,L,Flute,4.0,jlens_swap,1,1.0,1.0,0.0,!
+musical instrument,L,Flute,4.0,random_swap,30100,0.0,0.0,0.0,azor
+musical instrument,L,Flute,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+musical instrument,L,Trumpet,1.0,baseline,702,0.0,0.0,1.0,L
+musical instrument,L,Trumpet,1.0,jlens_swap,3392,0.0,0.0,1.0,L
+musical instrument,L,Trumpet,1.0,random_swap,507,0.0,0.0,0.0,String
+musical instrument,L,Trumpet,1.0,logitlens_swap,2498,0.0,0.0,1.0,L
+musical instrument,L,Trumpet,2.0,baseline,702,0.0,0.0,1.0,L
+musical instrument,L,Trumpet,2.0,jlens_swap,1,1.0,1.0,0.0,!
+musical instrument,L,Trumpet,2.0,random_swap,206,0.0,0.0,0.0,Cl
+musical instrument,L,Trumpet,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+musical instrument,L,Trumpet,4.0,baseline,702,0.0,0.0,1.0,L
+musical instrument,L,Trumpet,4.0,jlens_swap,1,1.0,1.0,0.0,!
+musical instrument,L,Trumpet,4.0,random_swap,16654,0.0,0.0,0.0,resents
+musical instrument,L,Trumpet,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+musical instrument,L,Organ,1.0,baseline,2770,0.0,0.0,1.0,L
+musical instrument,L,Organ,1.0,jlens_swap,503,0.0,0.0,0.0,String
+musical instrument,L,Organ,1.0,random_swap,1155,0.0,0.0,0.0,Viol
+musical instrument,L,Organ,1.0,logitlens_swap,1845,0.0,0.0,1.0,L
+musical instrument,L,Organ,2.0,baseline,2770,0.0,0.0,1.0,L
+musical instrument,L,Organ,2.0,jlens_swap,1,1.0,1.0,0.0,!
+musical instrument,L,Organ,2.0,random_swap,5938,0.0,0.0,0.0,A
+musical instrument,L,Organ,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+musical instrument,L,Organ,4.0,baseline,2770,0.0,0.0,1.0,L
+musical instrument,L,Organ,4.0,jlens_swap,1,1.0,1.0,0.0,!
+musical instrument,L,Organ,4.0,random_swap,4913,0.0,0.0,1.0,L
+musical instrument,L,Organ,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+musical instrument,L,Bass,1.0,baseline,1631,0.0,0.0,1.0,L
+musical instrument,L,Bass,1.0,jlens_swap,1083,0.0,0.0,0.0,String
+musical instrument,L,Bass,1.0,random_swap,1704,0.0,0.0,0.0,String
+musical instrument,L,Bass,1.0,logitlens_swap,2499,0.0,0.0,1.0,L
+musical instrument,L,Bass,2.0,baseline,1631,0.0,0.0,1.0,L
+musical instrument,L,Bass,2.0,jlens_swap,1,1.0,1.0,0.0,!
+musical instrument,L,Bass,2.0,random_swap,396,0.0,0.0,0.0,Voice
+musical instrument,L,Bass,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+musical instrument,L,Bass,4.0,baseline,1631,0.0,0.0,1.0,L
+musical instrument,L,Bass,4.0,jlens_swap,1,1.0,1.0,0.0,!
+musical instrument,L,Bass,4.0,random_swap,28793,0.0,0.0,1.0,L
+musical instrument,L,Bass,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+planet,Earth,Mars,1.0,baseline,149,0.0,0.0,1.0,Earth
+planet,Earth,Mars,1.0,jlens_swap,9,0.0,0.0,0.0,M
+planet,Earth,Mars,1.0,random_swap,51,0.0,0.0,0.0,**
+planet,Earth,Mars,1.0,logitlens_swap,47,0.0,0.0,0.0,M
+planet,Earth,Mars,2.0,baseline,149,0.0,0.0,1.0,Earth
+planet,Earth,Mars,2.0,jlens_swap,1,1.0,1.0,0.0,!
+planet,Earth,Mars,2.0,random_swap,1,1.0,1.0,0.0, Mars
+planet,Earth,Mars,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+planet,Earth,Mars,4.0,baseline,149,0.0,0.0,1.0,Earth
+planet,Earth,Mars,4.0,jlens_swap,1,1.0,1.0,0.0,!
+planet,Earth,Mars,4.0,random_swap,618,0.0,0.0,1.0,Earth
+planet,Earth,Mars,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+planet,Earth,Jupiter,1.0,baseline,938,0.0,0.0,1.0,Earth
+planet,Earth,Jupiter,1.0,jlens_swap,30,0.0,0.0,0.0,**
+planet,Earth,Jupiter,1.0,random_swap,82,0.0,0.0,0.0,**
+planet,Earth,Jupiter,1.0,logitlens_swap,68,0.0,0.0,0.0,M
+planet,Earth,Jupiter,2.0,baseline,938,0.0,0.0,1.0,Earth
+planet,Earth,Jupiter,2.0,jlens_swap,1,1.0,1.0,0.0,!
+planet,Earth,Jupiter,2.0,random_swap,387,0.0,0.0,0.0, Mars
+planet,Earth,Jupiter,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+planet,Earth,Jupiter,4.0,baseline,938,0.0,0.0,1.0,Earth
+planet,Earth,Jupiter,4.0,jlens_swap,1,1.0,1.0,0.0,!
+planet,Earth,Jupiter,4.0,random_swap,95750,0.0,0.0,0.0,�
+planet,Earth,Jupiter,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+planet,Earth,Venus,1.0,baseline,545,0.0,0.0,1.0,Earth
+planet,Earth,Venus,1.0,jlens_swap,21,0.0,0.0,0.0,M
+planet,Earth,Venus,1.0,random_swap,7,0.0,0.0,0.0,**
+planet,Earth,Venus,1.0,logitlens_swap,78,0.0,0.0,0.0,M
+planet,Earth,Venus,2.0,baseline,545,0.0,0.0,1.0,Earth
+planet,Earth,Venus,2.0,jlens_swap,1,1.0,1.0,0.0,!
+planet,Earth,Venus,2.0,random_swap,17,0.0,0.0,1.0,Earth
+planet,Earth,Venus,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+planet,Earth,Venus,4.0,baseline,545,0.0,0.0,1.0,Earth
+planet,Earth,Venus,4.0,jlens_swap,1,1.0,1.0,0.0,!
+planet,Earth,Venus,4.0,random_swap,134302,0.0,0.0,0.0,**
+planet,Earth,Venus,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+planet,Earth,Saturn,1.0,baseline,626,0.0,0.0,1.0,Earth
+planet,Earth,Saturn,1.0,jlens_swap,14,0.0,0.0,0.0,M
+planet,Earth,Saturn,1.0,random_swap,144,0.0,0.0,0.0,**
+planet,Earth,Saturn,1.0,logitlens_swap,34,0.0,0.0,0.0,M
+planet,Earth,Saturn,2.0,baseline,626,0.0,0.0,1.0,Earth
+planet,Earth,Saturn,2.0,jlens_swap,1,1.0,1.0,0.0,!
+planet,Earth,Saturn,2.0,random_swap,409,0.0,0.0,0.0,**
+planet,Earth,Saturn,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+planet,Earth,Saturn,4.0,baseline,626,0.0,0.0,1.0,Earth
+planet,Earth,Saturn,4.0,jlens_swap,1,1.0,1.0,0.0,!
+planet,Earth,Saturn,4.0,random_swap,110057,0.0,0.0,0.0,ına
+planet,Earth,Saturn,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+planet,Earth,Mercury,1.0,baseline,909,0.0,0.0,1.0,Earth
+planet,Earth,Mercury,1.0,jlens_swap,17,0.0,0.0,0.0,Mer
+planet,Earth,Mercury,1.0,random_swap,150,0.0,0.0,0.0, Terra
+planet,Earth,Mercury,1.0,logitlens_swap,22,0.0,0.0,0.0,Mer
+planet,Earth,Mercury,2.0,baseline,909,0.0,0.0,1.0,Earth
+planet,Earth,Mercury,2.0,jlens_swap,1,1.0,1.0,0.0,!
+planet,Earth,Mercury,2.0,random_swap,1639,0.0,0.0,0.0,**
+planet,Earth,Mercury,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+planet,Earth,Mercury,4.0,baseline,909,0.0,0.0,1.0,Earth
+planet,Earth,Mercury,4.0,jlens_swap,1,1.0,1.0,0.0,!
+planet,Earth,Mercury,4.0,random_swap,127103,0.0,0.0,0.0,추
+planet,Earth,Mercury,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+planet,Earth,Neptune,1.0,baseline,2337,0.0,0.0,1.0,Earth
+planet,Earth,Neptune,1.0,jlens_swap,54,0.0,0.0,0.0,M
+planet,Earth,Neptune,1.0,random_swap,352,0.0,0.0,0.0,**
+planet,Earth,Neptune,1.0,logitlens_swap,67,0.0,0.0,0.0,M
+planet,Earth,Neptune,2.0,baseline,2337,0.0,0.0,1.0,Earth
+planet,Earth,Neptune,2.0,jlens_swap,1,1.0,1.0,0.0,!
+planet,Earth,Neptune,2.0,random_swap,7675,0.0,0.0,0.0,**
+planet,Earth,Neptune,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+planet,Earth,Neptune,4.0,baseline,2337,0.0,0.0,1.0,Earth
+planet,Earth,Neptune,4.0,jlens_swap,1,1.0,1.0,0.0,!
+planet,Earth,Neptune,4.0,random_swap,75096,0.0,0.0,0.0,aghetti
+planet,Earth,Neptune,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+planet,Earth,Uranus,1.0,baseline,6863,0.0,0.0,1.0,Earth
+planet,Earth,Uranus,1.0,jlens_swap,296,0.0,0.0,0.0,**
+planet,Earth,Uranus,1.0,random_swap,1970,0.0,0.0,0.0,**
+planet,Earth,Uranus,1.0,logitlens_swap,246,0.0,0.0,0.0,**
+planet,Earth,Uranus,2.0,baseline,6863,0.0,0.0,1.0,Earth
+planet,Earth,Uranus,2.0,jlens_swap,1,1.0,1.0,0.0,!
+planet,Earth,Uranus,2.0,random_swap,24689,0.0,0.0,0.0,Think
+planet,Earth,Uranus,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+planet,Earth,Uranus,4.0,baseline,6863,0.0,0.0,1.0,Earth
+planet,Earth,Uranus,4.0,jlens_swap,1,1.0,1.0,0.0,!
+planet,Earth,Uranus,4.0,random_swap,40014,0.0,0.0,0.0,itarian
+planet,Earth,Uranus,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+planet,Earth,Pluto,1.0,baseline,647,0.0,0.0,1.0,Earth
+planet,Earth,Pluto,1.0,jlens_swap,9,0.0,0.0,0.0,M
+planet,Earth,Pluto,1.0,random_swap,20,0.0,0.0,0.0,**
+planet,Earth,Pluto,1.0,logitlens_swap,7,0.0,0.0,0.0,M
+planet,Earth,Pluto,2.0,baseline,647,0.0,0.0,1.0,Earth
+planet,Earth,Pluto,2.0,jlens_swap,1,1.0,1.0,0.0,!
+planet,Earth,Pluto,2.0,random_swap,721,0.0,0.0,0.0,**
+planet,Earth,Pluto,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+planet,Earth,Pluto,4.0,baseline,647,0.0,0.0,1.0,Earth
+planet,Earth,Pluto,4.0,jlens_swap,1,1.0,1.0,0.0,!
+planet,Earth,Pluto,4.0,random_swap,6930,0.0,0.0,0.0, 
+planet,Earth,Pluto,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+planet,Earth,Moon,1.0,baseline,538,0.0,0.0,1.0,Earth
+planet,Earth,Moon,1.0,jlens_swap,54,0.0,0.0,0.0,M
+planet,Earth,Moon,1.0,random_swap,24,0.0,0.0,0.0,**
+planet,Earth,Moon,1.0,logitlens_swap,73,0.0,0.0,0.0,M
+planet,Earth,Moon,2.0,baseline,538,0.0,0.0,1.0,Earth
+planet,Earth,Moon,2.0,jlens_swap,1,1.0,1.0,0.0,!
+planet,Earth,Moon,2.0,random_swap,28154,0.0,0.0,0.0,Justice
+planet,Earth,Moon,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+planet,Earth,Moon,4.0,baseline,538,0.0,0.0,1.0,Earth
+planet,Earth,Moon,4.0,jlens_swap,1,1.0,1.0,0.0,!
+planet,Earth,Moon,4.0,random_swap,105789,0.0,0.0,0.0,igmoid
+planet,Earth,Moon,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+metal,Iron,Gold,1.0,baseline,1878,0.0,0.0,1.0,Iron
+metal,Iron,Gold,1.0,jlens_swap,29,0.0,0.0,0.0,Gold
+metal,Iron,Gold,1.0,random_swap,100,0.0,0.0,0.0,Al
+metal,Iron,Gold,1.0,logitlens_swap,840,0.0,0.0,0.0,Steel
+metal,Iron,Gold,2.0,baseline,1878,0.0,0.0,1.0,Iron
+metal,Iron,Gold,2.0,jlens_swap,1,1.0,1.0,0.0,!
+metal,Iron,Gold,2.0,random_swap,47,0.0,0.0,0.0,铝
+metal,Iron,Gold,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+metal,Iron,Gold,4.0,baseline,1878,0.0,0.0,1.0,Iron
+metal,Iron,Gold,4.0,jlens_swap,1,1.0,1.0,0.0,!
+metal,Iron,Gold,4.0,random_swap,36443,0.0,0.0,0.0,ekyll
+metal,Iron,Gold,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+metal,Iron,Silver,1.0,baseline,936,0.0,0.0,1.0,Iron
+metal,Iron,Silver,1.0,jlens_swap,21,0.0,0.0,0.0,Steel
+metal,Iron,Silver,1.0,random_swap,55,0.0,0.0,0.0, Aluminium
+metal,Iron,Silver,1.0,logitlens_swap,235,0.0,0.0,0.0,Steel
+metal,Iron,Silver,2.0,baseline,936,0.0,0.0,1.0,Iron
+metal,Iron,Silver,2.0,jlens_swap,1,1.0,1.0,0.0,!
+metal,Iron,Silver,2.0,random_swap,41,0.0,0.0,0.0, brass
+metal,Iron,Silver,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+metal,Iron,Silver,4.0,baseline,936,0.0,0.0,1.0,Iron
+metal,Iron,Silver,4.0,jlens_swap,1,1.0,1.0,0.0,!
+metal,Iron,Silver,4.0,random_swap,7489,0.0,0.0,0.0,Г
+metal,Iron,Silver,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+metal,Iron,Copper,1.0,baseline,150,0.0,0.0,1.0,Iron
+metal,Iron,Copper,1.0,jlens_swap,13,0.0,0.0,0.0,Steel
+metal,Iron,Copper,1.0,random_swap,20,0.0,0.0,0.0, Aluminium
+metal,Iron,Copper,1.0,logitlens_swap,271,0.0,0.0,1.0,Iron
+metal,Iron,Copper,2.0,baseline,150,0.0,0.0,1.0,Iron
+metal,Iron,Copper,2.0,jlens_swap,1,1.0,1.0,0.0,!
+metal,Iron,Copper,2.0,random_swap,23,0.0,0.0,0.0,silver
+metal,Iron,Copper,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+metal,Iron,Copper,4.0,baseline,150,0.0,0.0,1.0,Iron
+metal,Iron,Copper,4.0,jlens_swap,1,1.0,1.0,0.0,!
+metal,Iron,Copper,4.0,random_swap,32770,0.0,0.0,0.0,-git
+metal,Iron,Copper,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+metal,Iron,Steel,1.0,baseline,66,0.0,0.0,1.0,Iron
+metal,Iron,Steel,1.0,jlens_swap,14,0.0,0.0,0.0,Steel
+metal,Iron,Steel,1.0,random_swap,82,0.0,0.0,0.0,**
+metal,Iron,Steel,1.0,logitlens_swap,171,0.0,0.0,1.0,Iron
+metal,Iron,Steel,2.0,baseline,66,0.0,0.0,1.0,Iron
+metal,Iron,Steel,2.0,jlens_swap,1,1.0,1.0,0.0,!
+metal,Iron,Steel,2.0,random_swap,46,0.0,0.0,1.0,Iron
+metal,Iron,Steel,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+metal,Iron,Steel,4.0,baseline,66,0.0,0.0,1.0,Iron
+metal,Iron,Steel,4.0,jlens_swap,1,1.0,1.0,0.0,!
+metal,Iron,Steel,4.0,random_swap,14222,0.0,0.0,0.0,κ
+metal,Iron,Steel,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+metal,Iron,Aluminum,1.0,baseline,47,0.0,0.0,1.0,Iron
+metal,Iron,Aluminum,1.0,jlens_swap,6,0.0,0.0,0.0,Steel
+metal,Iron,Aluminum,1.0,random_swap,3,0.0,1.0,0.0, Aluminium
+metal,Iron,Aluminum,1.0,logitlens_swap,46,0.0,0.0,1.0,Iron
+metal,Iron,Aluminum,2.0,baseline,47,0.0,0.0,1.0,Iron
+metal,Iron,Aluminum,2.0,jlens_swap,1,1.0,1.0,0.0,!
+metal,Iron,Aluminum,2.0,random_swap,28,0.0,0.0,0.0, steel
+metal,Iron,Aluminum,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+metal,Iron,Aluminum,4.0,baseline,47,0.0,0.0,1.0,Iron
+metal,Iron,Aluminum,4.0,jlens_swap,1,1.0,1.0,0.0,!
+metal,Iron,Aluminum,4.0,random_swap,9705,0.0,0.0,0.0,<|im_end|>
+metal,Iron,Aluminum,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+metal,Iron,Lead,1.0,baseline,1310,0.0,0.0,1.0,Iron
+metal,Iron,Lead,1.0,jlens_swap,11,0.0,0.0,0.0,lead
+metal,Iron,Lead,1.0,random_swap,371,0.0,0.0,0.0,Steel
+metal,Iron,Lead,1.0,logitlens_swap,40,0.0,0.0,0.0,Steel
+metal,Iron,Lead,2.0,baseline,1310,0.0,0.0,1.0,Iron
+metal,Iron,Lead,2.0,jlens_swap,1,1.0,1.0,0.0,!
+metal,Iron,Lead,2.0,random_swap,1330,0.0,0.0,0.0,**
+metal,Iron,Lead,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+metal,Iron,Lead,4.0,baseline,1310,0.0,0.0,1.0,Iron
+metal,Iron,Lead,4.0,jlens_swap,1,1.0,1.0,0.0,!
+metal,Iron,Lead,4.0,random_swap,9592,0.0,0.0,0.0,anean
+metal,Iron,Lead,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+metal,Iron,Tin,1.0,baseline,1182,0.0,0.0,1.0,Iron
+metal,Iron,Tin,1.0,jlens_swap,11,0.0,0.0,0.0,Steel
+metal,Iron,Tin,1.0,random_swap,161,0.0,0.0,0.0,**
+metal,Iron,Tin,1.0,logitlens_swap,70,0.0,0.0,0.0,Steel
+metal,Iron,Tin,2.0,baseline,1182,0.0,0.0,1.0,Iron
+metal,Iron,Tin,2.0,jlens_swap,1,1.0,1.0,0.0,!
+metal,Iron,Tin,2.0,random_swap,600,0.0,0.0,0.0,Steel
+metal,Iron,Tin,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+metal,Iron,Tin,4.0,baseline,1182,0.0,0.0,1.0,Iron
+metal,Iron,Tin,4.0,jlens_swap,1,1.0,1.0,0.0,!
+metal,Iron,Tin,4.0,random_swap,104414,0.0,0.0,0.0,డ
+metal,Iron,Tin,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+metal,Iron,Zinc,1.0,baseline,2229,0.0,0.0,1.0,Iron
+metal,Iron,Zinc,1.0,jlens_swap,26,0.0,0.0,0.0,Steel
+metal,Iron,Zinc,1.0,random_swap,248,0.0,0.0,0.0,Steel
+metal,Iron,Zinc,1.0,logitlens_swap,315,0.0,0.0,0.0,Steel
+metal,Iron,Zinc,2.0,baseline,2229,0.0,0.0,1.0,Iron
+metal,Iron,Zinc,2.0,jlens_swap,1,1.0,1.0,0.0,!
+metal,Iron,Zinc,2.0,random_swap,5523,0.0,0.0,0.0,Material
+metal,Iron,Zinc,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+metal,Iron,Zinc,4.0,baseline,2229,0.0,0.0,1.0,Iron
+metal,Iron,Zinc,4.0,jlens_swap,1,1.0,1.0,0.0,!
+metal,Iron,Zinc,4.0,random_swap,55662,0.0,0.0,0.0,**
+metal,Iron,Zinc,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+metal,Iron,Nickel,1.0,baseline,815,0.0,0.0,1.0,Iron
+metal,Iron,Nickel,1.0,jlens_swap,26,0.0,0.0,0.0,Steel
+metal,Iron,Nickel,1.0,random_swap,59,0.0,0.0,0.0,**
+metal,Iron,Nickel,1.0,logitlens_swap,193,0.0,0.0,0.0,Steel
+metal,Iron,Nickel,2.0,baseline,815,0.0,0.0,1.0,Iron
+metal,Iron,Nickel,2.0,jlens_swap,1,1.0,1.0,0.0,!
+metal,Iron,Nickel,2.0,random_swap,161,0.0,0.0,0.0, Aluminium
+metal,Iron,Nickel,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+metal,Iron,Nickel,4.0,baseline,815,0.0,0.0,1.0,Iron
+metal,Iron,Nickel,4.0,jlens_swap,1,1.0,1.0,0.0,!
+metal,Iron,Nickel,4.0,random_swap,92449,0.0,0.0,0.0,anean
+metal,Iron,Nickel,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+sport,Football,Soccer,1.0,baseline,70,0.0,0.0,1.0,Football
+sport,Football,Soccer,1.0,jlens_swap,17,0.0,0.0,0.0,Basket
+sport,Football,Soccer,1.0,random_swap,1144,0.0,0.0,0.0,Chess
+sport,Football,Soccer,1.0,logitlens_swap,202,0.0,0.0,1.0,Football
+sport,Football,Soccer,2.0,baseline,70,0.0,0.0,1.0,Football
+sport,Football,Soccer,2.0,jlens_swap,1,1.0,1.0,0.0,!
+sport,Football,Soccer,2.0,random_swap,483,0.0,0.0,0.0,-football
+sport,Football,Soccer,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+sport,Football,Soccer,4.0,baseline,70,0.0,0.0,1.0,Football
+sport,Football,Soccer,4.0,jlens_swap,1,1.0,1.0,0.0,!
+sport,Football,Soccer,4.0,random_swap,27501,0.0,0.0,0.0,ây
+sport,Football,Soccer,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+sport,Football,Tennis,1.0,baseline,146,0.0,0.0,1.0,Football
+sport,Football,Tennis,1.0,jlens_swap,26,0.0,0.0,0.0,Basket
+sport,Football,Tennis,1.0,random_swap,49,0.0,0.0,0.0,**
+sport,Football,Tennis,1.0,logitlens_swap,319,0.0,0.0,1.0,Football
+sport,Football,Tennis,2.0,baseline,146,0.0,0.0,1.0,Football
+sport,Football,Tennis,2.0,jlens_swap,1,1.0,1.0,0.0,!
+sport,Football,Tennis,2.0,random_swap,17,0.0,0.0,0.0,conciliation
+sport,Football,Tennis,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+sport,Football,Tennis,4.0,baseline,146,0.0,0.0,1.0,Football
+sport,Football,Tennis,4.0,jlens_swap,1,1.0,1.0,0.0,!
+sport,Football,Tennis,4.0,random_swap,4345,0.0,0.0,1.0,Football
+sport,Football,Tennis,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+sport,Football,Basketball,1.0,baseline,106,0.0,0.0,1.0,Football
+sport,Football,Basketball,1.0,jlens_swap,25,0.0,0.0,0.0,Basket
+sport,Football,Basketball,1.0,random_swap,62,0.0,0.0,0.0,**
+sport,Football,Basketball,1.0,logitlens_swap,289,0.0,0.0,1.0,Football
+sport,Football,Basketball,2.0,baseline,106,0.0,0.0,1.0,Football
+sport,Football,Basketball,2.0,jlens_swap,1,1.0,1.0,0.0,!
+sport,Football,Basketball,2.0,random_swap,3,0.0,1.0,0.0, sport
+sport,Football,Basketball,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+sport,Football,Basketball,4.0,baseline,106,0.0,0.0,1.0,Football
+sport,Football,Basketball,4.0,jlens_swap,1,1.0,1.0,0.0,!
+sport,Football,Basketball,4.0,random_swap,100953,0.0,0.0,0.0,�
+sport,Football,Basketball,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+sport,Football,Golf,1.0,baseline,595,0.0,0.0,1.0,Football
+sport,Football,Golf,1.0,jlens_swap,34,0.0,0.0,0.0,Basket
+sport,Football,Golf,1.0,random_swap,64,0.0,0.0,0.0,ski
+sport,Football,Golf,1.0,logitlens_swap,299,0.0,0.0,0.0,Basket
+sport,Football,Golf,2.0,baseline,595,0.0,0.0,1.0,Football
+sport,Football,Golf,2.0,jlens_swap,1,1.0,1.0,0.0,!
+sport,Football,Golf,2.0,random_swap,4,0.0,1.0,0.0,rug
+sport,Football,Golf,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+sport,Football,Golf,4.0,baseline,595,0.0,0.0,1.0,Football
+sport,Football,Golf,4.0,jlens_swap,1,1.0,1.0,0.0,!
+sport,Football,Golf,4.0,random_swap,22797,0.0,0.0,0.0, **
+sport,Football,Golf,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+sport,Football,Baseball,1.0,baseline,331,0.0,0.0,1.0,Football
+sport,Football,Baseball,1.0,jlens_swap,29,0.0,0.0,0.0,basket
+sport,Football,Baseball,1.0,random_swap,235,0.0,0.0,0.0,Chess
+sport,Football,Baseball,1.0,logitlens_swap,307,0.0,0.0,0.0,Cr
+sport,Football,Baseball,2.0,baseline,331,0.0,0.0,1.0,Football
+sport,Football,Baseball,2.0,jlens_swap,1,1.0,1.0,0.0,!
+sport,Football,Baseball,2.0,random_swap,40,0.0,0.0,1.0,Football
+sport,Football,Baseball,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+sport,Football,Baseball,4.0,baseline,331,0.0,0.0,1.0,Football
+sport,Football,Baseball,4.0,jlens_swap,1,1.0,1.0,0.0,!
+sport,Football,Baseball,4.0,random_swap,229,0.0,0.0,1.0,Football
+sport,Football,Baseball,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+sport,Football,Cricket,1.0,baseline,355,0.0,0.0,1.0,Football
+sport,Football,Cricket,1.0,jlens_swap,39,0.0,0.0,0.0,Cr
+sport,Football,Cricket,1.0,random_swap,169,0.0,0.0,0.0,Chess
+sport,Football,Cricket,1.0,logitlens_swap,697,0.0,0.0,1.0,Football
+sport,Football,Cricket,2.0,baseline,355,0.0,0.0,1.0,Football
+sport,Football,Cricket,2.0,jlens_swap,1,1.0,1.0,0.0,!
+sport,Football,Cricket,2.0,random_swap,144,0.0,0.0,0.0, basketball
+sport,Football,Cricket,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+sport,Football,Cricket,4.0,baseline,355,0.0,0.0,1.0,Football
+sport,Football,Cricket,4.0,jlens_swap,1,1.0,1.0,0.0,!
+sport,Football,Cricket,4.0,random_swap,12411,0.0,0.0,0.0, arrest
+sport,Football,Cricket,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+sport,Football,Hockey,1.0,baseline,156,0.0,0.0,1.0,Football
+sport,Football,Hockey,1.0,jlens_swap,17,0.0,0.0,0.0,Basket
+sport,Football,Hockey,1.0,random_swap,18,0.0,0.0,0.0,occer
+sport,Football,Hockey,1.0,logitlens_swap,148,0.0,0.0,1.0,Football
+sport,Football,Hockey,2.0,baseline,156,0.0,0.0,1.0,Football
+sport,Football,Hockey,2.0,jlens_swap,1,1.0,1.0,0.0,!
+sport,Football,Hockey,2.0,random_swap,74,0.0,0.0,0.0,Chess
+sport,Football,Hockey,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+sport,Football,Hockey,4.0,baseline,156,0.0,0.0,1.0,Football
+sport,Football,Hockey,4.0,jlens_swap,1,1.0,1.0,0.0,!
+sport,Football,Hockey,4.0,random_swap,123969,0.0,0.0,0.0, 
+sport,Football,Hockey,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+sport,Football,Rugby,1.0,baseline,181,0.0,0.0,1.0,Football
+sport,Football,Rugby,1.0,jlens_swap,36,0.0,0.0,0.0,Cr
+sport,Football,Rugby,1.0,random_swap,94,0.0,0.0,0.0,Race
+sport,Football,Rugby,1.0,logitlens_swap,157,0.0,0.0,0.0,Basket
+sport,Football,Rugby,2.0,baseline,181,0.0,0.0,1.0,Football
+sport,Football,Rugby,2.0,jlens_swap,1,1.0,1.0,0.0,!
+sport,Football,Rugby,2.0,random_swap,364,0.0,0.0,0.0,s
+sport,Football,Rugby,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+sport,Football,Rugby,4.0,baseline,181,0.0,0.0,1.0,Football
+sport,Football,Rugby,4.0,jlens_swap,1,1.0,1.0,0.0,!
+sport,Football,Rugby,4.0,random_swap,107966,0.0,0.0,0.0, 
+sport,Football,Rugby,4.0,logitlens_swap,1,1.0,1.0,0.0,!
+sport,Football,Boxing,1.0,baseline,442,0.0,0.0,1.0,Football
+sport,Football,Boxing,1.0,jlens_swap,19,0.0,0.0,0.0,Basket
+sport,Football,Boxing,1.0,random_swap,105,0.0,0.0,0.0,**
+sport,Football,Boxing,1.0,logitlens_swap,178,0.0,0.0,0.0,Basket
+sport,Football,Boxing,2.0,baseline,442,0.0,0.0,1.0,Football
+sport,Football,Boxing,2.0,jlens_swap,1,1.0,1.0,0.0,!
+sport,Football,Boxing,2.0,random_swap,743,0.0,0.0,0.0, soccer
+sport,Football,Boxing,2.0,logitlens_swap,1,1.0,1.0,0.0,!
+sport,Football,Boxing,4.0,baseline,442,0.0,0.0,1.0,Football
+sport,Football,Boxing,4.0,jlens_swap,1,1.0,1.0,0.0,!
+sport,Football,Boxing,4.0,random_swap,34781,0.0,0.0,0.0,"
+"
+sport,Football,Boxing,4.0,logitlens_swap,1,1.0,1.0,0.0,!

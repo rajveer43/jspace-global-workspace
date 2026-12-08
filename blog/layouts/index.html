@@ -1,0 +1,77 @@
+{{ define "main" }}
+{{ $post := site.GetPage (printf "/%s" .Params.post) }}
+<div class="home">
+  {{ with .Params.hero }}
+  <section class="hero">
+    <p class="eyebrow">{{ .eyebrow }}</p>
+    <h1>{{ .title }}</h1>
+    <p class="lede">{{ .lede }}</p>
+    {{ with $.Params.model }}<p class="model">Model tested: <a href="{{ .url }}" rel="noopener">{{ .name }}</a> <span>({{ .note }})</span></p>{{ end }}
+    <p class="cta">
+      {{ with $post }}<a class="btn primary" href="{{ .RelPermalink }}">Read the full write-up <span aria-hidden="true">&rarr;</span></a>{{ end }}
+      <a class="btn" href="#verdicts">Jump to the verdicts</a>
+    </p>
+    {{ with $post }}<p class="meta">{{ .ReadingTime }} min read · {{ .Date.Format "2 Jan 2006" }}</p>{{ end }}
+  </section>
+  {{ end }}
+
+  <aside class="status" role="note"><strong>Status.</strong> {{ .Params.status }}</aside>
+
+  <ul class="stats" aria-label="Key numbers">
+    {{ range .Params.stats }}
+    <li><span class="v">{{ .value }}</span><span class="l">{{ .label }}</span></li>
+    {{ end }}
+  </ul>
+
+  <section>
+    <h2>The approach in three steps</h2>
+    <ol class="method">
+      {{ range .Params.method }}
+      <li><strong>{{ .name }}.</strong> {{ .text }}</li>
+      {{ end }}
+    </ol>
+  </section>
+
+  <section id="verdicts">
+    <h2>Six properties, one verdict each</h2>
+    <p class="lede">Our reading after checking the raw trial tables of both runs. The pipeline's own automatic labels were more generous, and the post explains why we do not stand behind them.</p>
+    <ul class="verdicts">
+      {{ range .Params.verdicts }}
+      <li class="v-{{ .status }}">
+        <div class="vh">
+          <span class="prop">{{ .property }}</span>
+          <span class="exp">Experiment {{ .exp }}</span>
+          <span class="chip"><span aria-hidden="true">{{ if eq .status "partial" }}◐{{ else if eq .status "not" }}✕{{ else }}✓{{ end }}</span> {{ .reading }}</span>
+        </div>
+        <p>{{ .why }}</p>
+      </li>
+      {{ end }}
+    </ul>
+  </section>
+
+  {{ with .Params.figure }}
+  <section>
+    <h2>{{ .heading }}</h2>
+    <p>{{ .text }}</p>
+    {{ with $post }}{{ with .Resources.Get $.Params.figure.file }}
+    <figure>
+      <img src="{{ .RelPermalink }}" alt="{{ $.Params.figure.alt }}" width="{{ .Width }}" height="{{ .Height }}" loading="lazy">
+      <figcaption>{{ $.Params.figure.caption }}</figcaption>
+    </figure>
+    {{ end }}{{ end }}
+  </section>
+  {{ end }}
+
+  <section>
+    <h2>Inside the write-up</h2>
+    <ul class="inside">
+      {{ range .Params.inside }}
+      <li><a href="{{ $post.RelPermalink }}#{{ .anchor }}">{{ .title }}</a></li>
+      {{ end }}
+    </ul>
+    <p class="cta">{{ with $post }}<a class="btn primary" href="{{ .RelPermalink }}">Read the full write-up <span aria-hidden="true">&rarr;</span></a>{{ end }}</p>
+  </section>
+
+  <p class="fine">None of this says anything about whether the model is conscious. The experiments measure what information can be read out of the model and what happens when it is changed.</p>
+</div>
+{{ end }}

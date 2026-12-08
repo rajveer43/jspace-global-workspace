@@ -1,0 +1,229 @@
+{
+  "name": "F. Selectivity and broadcasting",
+  "hypothesis": "F1: J-space ablation disproportionately impairs complex reasoning relative to routine processing. F2: J-space directions have broader downstream influence (more heads/MLPs/positions) than matched controls.",
+  "method": "F1: dynamic top-k J-space ablation over band vs random subspace / matched-norm removal across six suites. F2: single-site equal-norm perturbations along six direction types; per-head/MLP/residual effects at later positions and final-position KL.",
+  "observations": [
+    "J-specific excess drop (J \u2212 matched-norm) is +0.051 [-0.078, +0.177] larger for multi-step reasoning than for routine text / grammar / simple facts.",
+    "Mean drops by suite: arithmetic: J=+0.10, rand=+0.53, matched=+0.23; grammar: J=+0.10, rand=+0.03, matched=+0.10; logical_deduction: J=+0.00, rand=+0.10, matched=+0.30; multi_step_reasoning: J=+0.17, rand=+0.00, matched=+0.17; routine_text: J=+0.07, rand=+0.03, matched=+0.02; simple_factual: J=+0.27, rand=+0.13, matched=+0.43.",
+    "Broadcast breadth (later heads exceeding the random-direction 95th percentile): candidate_J=0.07, unrelated_J=0.08, logit_lens=0.05, pca_top=0.04, natural_matched=0.10, random_isotropic=0.05. Comparison with pca_top / natural directions tests whether J directions are special or simply high-gain/high-variance directions."
+  ],
+  "quantitative": {
+    "F1_mean_drop_by_suite": {
+      "arithmetic": {
+        "drop_jspace_topk": 0.1,
+        "drop_jspace_topk_light": 0.033,
+        "drop_random_subspace": 0.533,
+        "drop_matched_norm": 0.233
+      },
+      "grammar": {
+        "drop_jspace_topk": 0.1,
+        "drop_jspace_topk_light": 0.133,
+        "drop_random_subspace": 0.033,
+        "drop_matched_norm": 0.1
+      },
+      "logical_deduction": {
+        "drop_jspace_topk": 0.0,
+        "drop_jspace_topk_light": 0.1,
+        "drop_random_subspace": 0.1,
+        "drop_matched_norm": 0.3
+      },
+      "multi_step_reasoning": {
+        "drop_jspace_topk": 0.167,
+        "drop_jspace_topk_light": 0.167,
+        "drop_random_subspace": 0.0,
+        "drop_matched_norm": 0.167
+      },
+      "routine_text": {
+        "drop_jspace_topk": 0.067,
+        "drop_jspace_topk_light": 0.034,
+        "drop_random_subspace": 0.025,
+        "drop_matched_norm": 0.021
+      },
+      "simple_factual": {
+        "drop_jspace_topk": 0.267,
+        "drop_jspace_topk_light": 0.067,
+        "drop_random_subspace": 0.133,
+        "drop_matched_norm": 0.433
+      }
+    },
+    "F1_selectivity_reasoning_minus_routine_excessJ": [
+      0.05119047611951828,
+      -0.07797619017461936,
+      0.17718253906816245
+    ],
+    "F1_J_minus_matched_norm_drop_all": [
+      -0.07396825393040975,
+      -0.13566402122875051,
+      -0.013219576925039406
+    ],
+    "F1_baseline_by_suite": {
+      "arithmetic": 1.0,
+      "grammar": 1.0,
+      "logical_deduction": 1.0,
+      "multi_step_reasoning": 0.4,
+      "routine_text": 0.365,
+      "simple_factual": 0.9
+    },
+    "F2": {
+      "head_breadth": {
+        "candidate_J": [
+          0.0701593137254902,
+          0.04533930759803923,
+          0.09865196078431372
+        ],
+        "unrelated_J": [
+          0.07919730392156864,
+          0.05499387254901961,
+          0.10585171568627451
+        ],
+        "logit_lens": [
+          0.04840686274509804,
+          0.03201593137254902,
+          0.06541053921568628
+        ],
+        "pca_top": [
+          0.03814338235294117,
+          0.024203431372549017,
+          0.05376838235294117
+        ],
+        "natural_matched": [
+          0.10324754901960785,
+          0.06985294117647058,
+          0.13924632352941177
+        ],
+        "random_isotropic": [
+          0.05009191176470588,
+          0.03324142156862745,
+          0.06786151960784313
+        ]
+      },
+      "kl_final": {
+        "candidate_J": [
+          0.023642996117511455,
+          0.016325072039520213,
+          0.0318716503844674
+        ],
+        "unrelated_J": [
+          0.029594464431283996,
+          0.020577129978240315,
+          0.03954528075482811
+        ],
+        "logit_lens": [
+          0.01266815663742212,
+          0.0072768744431717415,
+          0.019107785880381315
+        ],
+        "pca_top": [
+          0.011939848085603444,
+          0.006279957194480331,
+          0.018888353152700182
+        ],
+        "natural_matched": [
+          0.020005492522614077,
+          0.01337404919177061,
+          0.0271072103557041
+        ],
+        "random_isotropic": [
+          0.01763576525991084,
+          0.011398246978509026,
+          0.025077683248916096
+        ]
+      },
+      "final_resid_effect_later_pos": {
+        "candidate_J": [
+          0.09055814628178875,
+          0.07917065177268037,
+          0.10267713087766121
+        ],
+        "unrelated_J": [
+          0.10654448655744393,
+          0.09555953887756916,
+          0.11804291995552678
+        ],
+        "logit_lens": [
+          0.05360872267434994,
+          0.0442805267792816,
+          0.06378700165078044
+        ],
+        "pca_top": [
+          0.04018189439860483,
+          0.0346481339346307,
+          0.04590992557932622
+        ],
+        "natural_matched": [
+          0.07144511537626386,
+          0.05936800892231986,
+          0.0838474264795271
+        ],
+        "random_isotropic": [
+          0.05549675552174449,
+          0.04648853697387191,
+          0.06511181417154148
+        ]
+      },
+      "candidateJ_minus_random_breadth": [
+        0.020067401960784312,
+        0.0019914215686274513,
+        0.03967907475490191
+      ],
+      "candidateJ_minus_natural_breadth": [
+        -0.03308823529411765,
+        -0.05943627450980393,
+        -0.00857843137254902
+      ],
+      "candidateJ_minus_pca_breadth": [
+        0.032015931372549024,
+        0.006276807598039231,
+        0.06020220588235294
+      ],
+      "unrelatedJ_minus_random_breadth": [
+        0.029105392156862742,
+        0.014246323529411764,
+        0.046109068627450976
+      ]
+    },
+    "F1_label": "Not supported",
+    "F1_rationale": "effect 0.051 [-0.078, 0.177] includes or is below 0",
+    "F2_label": "Not supported",
+    "F2_rationale": "effect -0.033 [-0.059, -0.009] includes or is below 0"
+  },
+  "tests": {
+    "F1_selectivity": [
+      0.05119047611951828,
+      -0.07797619017461936,
+      0.17718253906816245
+    ],
+    "F1_J_vs_matched": [
+      -0.07396825393040975,
+      -0.13566402122875051,
+      -0.013219576925039406
+    ],
+    "F2_candJ_vs_natural": [
+      -0.03308823529411765,
+      -0.05943627450980393,
+      -0.00857843137254902
+    ]
+  },
+  "evidence": "Not supported",
+  "rationale": "F1: effect 0.051 [-0.078, 0.177] includes or is below 0; F2: Not supported \u2014 effect -0.033 [-0.059, -0.009] includes or is below 0",
+  "limitations": [
+    "Routine-text accuracy is averaged over many tokens, so it is less noisy than single-answer suites.",
+    "Heads/MLPs are not cognitive modules; 'broadcast' here means measurable downstream influence.",
+    "Attention-mediated spread to later positions is expected for any perturbation; only the comparison with matched directions is informative.",
+    "Protecting clean top-10 output tokens is a heuristic to avoid directly suppressing answers."
+  ],
+  "figures": [
+    "/kaggle/working/results/figures/expF1_drops.png",
+    "/kaggle/working/results/figures/expF2_head_breadth.png",
+    "/kaggle/working/results/figures/expF2_kl_final.png",
+    "/kaggle/working/results/figures/expF2_final_resid_effect_later_pos.png",
+    "/kaggle/working/results/figures/expF2_resid_profile.png"
+  ],
+  "tables": [
+    "/kaggle/working/results/tables/expF1_selectivity.csv",
+    "/kaggle/working/results/tables/expF2_broadcast.csv",
+    "/kaggle/working/results/tables/expF2_head_effects_long.csv"
+  ],
+  "evidence_F1": "Not supported",
+  "evidence_F2": "Not supported"
+}

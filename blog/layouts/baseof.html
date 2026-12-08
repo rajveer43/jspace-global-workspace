@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="{{ site.Language.Locale }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ if .IsHome }}{{ with .Params.pagetitle }}{{ . }}{{ else }}{{ site.Title }}{{ end }}{{ else }}{{ .Title }} | {{ site.Title }}{{ end }}</title>
+  <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ site.Params.description }}{{ end }}">
+  <script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+  <link rel="stylesheet" href="{{ (resources.Get "css/main.css" | minify | fingerprint).RelPermalink }}">
+  {{ if .Params.math }}
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.querySelector('article'), {
+      delimiters: [
+        {left: '$$', right: '$$', display: true},
+        {left: '\\(', right: '\\)', display: false}
+      ],
+      throwOnError: false
+    });"></script>
+  {{ end }}
+</head>
+<body>
+  <header class="site">
+    <a class="brand" href="{{ site.Home.RelPermalink }}">{{ site.Title }}<span class="sub">{{ site.Params.tagline }}</span></a>
+    <button class="theme-toggle" type="button" aria-label="Switch colour theme"></button>
+  </header>
+  <main>{{ block "main" . }}{{ end }}</main>
+  <script>
+  (function(){
+    var root=document.documentElement,btn=document.querySelector(".theme-toggle"),
+        mq=window.matchMedia("(prefers-color-scheme: dark)");
+    function cur(){return root.getAttribute("data-theme")||(mq.matches?"dark":"light")}
+    function label(){var t=cur();btn.textContent=t==="dark"?"☀ Light":"☾ Dark";
+      btn.setAttribute("aria-label","Switch to "+(t==="dark"?"light":"dark")+" theme")}
+    btn.addEventListener("click",function(){
+      var n=cur()==="dark"?"light":"dark";root.setAttribute("data-theme",n);
+      try{localStorage.setItem("theme",n)}catch(e){}label()});
+    mq.addEventListener&&mq.addEventListener("change",label);
+    label();
+  })();
+  </script>
+</body>
+</html>

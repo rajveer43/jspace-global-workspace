@@ -1,0 +1,318 @@
+{
+ "fit": {
+  "source": "Salesforce/wikitext/wikitext-103-raw-v1",
+  "split": "train",
+  "seed": 1234,
+  "n_requested": 100,
+  "min_chars": 600,
+  "min_tokens": 128,
+  "dedup": "sha1(normalised text)",
+  "fallback": false,
+  "scanned": 1831,
+  "rejected_filter": 1415,
+  "duplicates": 0,
+  "too_short_tokens": 16,
+  "excluded": 0,
+  "pool_size": 400,
+  "n_selected": 100,
+  "hashes": [
+   "56763065a2c6ab3427019ea64327be605d20ece1",
+   "f3a51e9f4ddbea989b78bef76e652734ca4f6a18",
+   "53aa29fb08e6f9700682e3332be4e422a47f197d",
+   "fbf2fd7989062fe517d60292ccf00fbed4a9ab49",
+   "10e454d0ae2bdcf8145191f24b6d76604216d859",
+   "17162f776ec07febd61aef048f54fdf500f0649b",
+   "fd51e043d67692d6189486c3aab9e2d737d5011b",
+   "da370c5b311aa3cd98778f26c783c5eaf19f1a67",
+   "59404f67af8436b9a6928a15b173e896f670b791",
+   "19e4e9e3022e578764c32b36e206af4f73aa8111",
+   "7a86147ab7468428e5f857ac14f9b18f1d585079",
+   "2fca67075f712b0476d9020bd7712202afbb09c9",
+   "cf46ed780ca60ee06943345378e3642e39d1ad54",
+   "a0bfed6853acf62b28349c04390b0e3a3c08ef21",
+   "0c3cc2dfa5b0592eac5e585f65e93692e471f35c",
+   "87d76876544db9ecaa1d0a5f61b435add834473e",
+   "e1c44778587325d53501d87aa0e6463298b3dc0e",
+   "13cca17e6a0a2aefb12344d4c9685b3f6f93ef07",
+   "6bc5cff7a0feaa55d272838e0dcab525d64782a0",
+   "0ae8e68bb257bcfdce707bf2ca4a6ee770e81923",
+   "e6412437952d57838014c443d250a89daf978966",
+   "ecb005ebae368be0fff1179be2b882c4fe333abe",
+   "fa7bd379e7e46ed546013e82b74c041d1e41f4d5",
+   "d61a55d305ca28e5136175205122065aec7d5f42",
+   "268331d97eec2228c72ce9198c55073dcd1ce57a",
+   "5d906bc4c1b9086f269af6b3e2b107b4a1e8d96f",
+   "6809d432744605466cd2ad73f36e5bf1312be248",
+   "ecb4bcc4e412ae043a25a16ca04cefde9d0c18fc",
+   "f24398a500666c061f98d364b37831414787a0d5",
+   "51c2b00482ae54ef32ee2ba355bcd4ca94ab95f5",
+   "913183d91e8d1a09bac06e723881f25dd435ed03",
+   "72b98b2ce4dc281463c65baea677782d0c22ec5d",
+   "c9323d3fac395b816308f6dc1c803e584a81e869",
+   "0032322c7ff2f0a10dceda9e02ba9b6f16fce221",
+   "73a8c02013d4fff35489825aa7dad1896fb07431",
+   "c54e48940a0ca65035eb43e66245d39369f2cdc2",
+   "265825c439db970acf60839ac52cb3e2fdd36903",
+   "ff2f3c918a7ac21d4e81acdf886a36be38367bce",
+   "899e530b980ed0833fa877797cacb2f17a8bacdd",
+   "621ef22a83593609ffcfef2e5c0a9b07a55ed229",
+   "afd0e97f03cb5ea041c27263c4eafb76caab5486",
+   "8a85538a56818444f5190827954b2a2c9d097a67",
+   "f2ba1f4cea02c88775daedc9b3a5ca8c4cb7da86",
+   "32665f941ff7e331550623f66d109ebc5e99c610",
+   "1e3773d18ceeb74b6ad5c413231588bb2e714af1",
+   "478c014b2a21f03fb46249966ed8eabc957d9e52",
+   "d624f97179553321c628ba2c48be6e20812694a6",
+   "eb5e82759b1c2f40022a6a7f27ae2781adf81be8",
+   "c0756f0ef6b098a862f725ed0f542cc4ed8e12c0",
+   "02c4c026ebd71eade03f427e20d94fbfdae0a608",
+   "cdfc20b1e05e5a30f908961c2f721fb3a64d58f6",
+   "2f854c3625ead76dc772c3f736e219c02ddf2b5e",
+   "b459cf985f3e6c9ac3d47f0be2c34b012baa51e3",
+   "d4f0a99671cc7230f075caa4de69382c95cec1fb",
+   "44ee434ecbf496dafe62b76bf0efa94ff6f36555",
+   "39a548b865f4c0075f5a1b658aab5340ae850bfe",
+   "f4de556fd549eea66b44d996b8875b8adf9234e1",
+   "78d8d525004d787c1fbdff671518d4e261db33ce",
+   "7c5b37fe6beb3fead7d2f46c6dec05b1fac22ea5",
+   "ffe0be18fc5dfb63fdbabe58ca3bdd94383f0462",
+   "ee016739237b20c9bafde5bc517c1e142cd78bca",
+   "df5f546e8e0d8a25abf1b4165173dff44a5086c8",
+   "2fbee2a77761a2466a7455d2d87d271dd784a15a",
+   "a44998bf9790ace50ae983770691d0045c83c90e",
+   "9b8f164884501826cde62b85989c87e94aba9783",
+   "0839f100c905811dcea4d3ae3250afef31fc8d13",
+   "c719b9d6710b22f5914f62b3747ee37e2d264fac",
+   "87de4cfff79c2763d5f3588e363e6dde07b43cc7",
+   "d44a276596bb0b93d7553a77418cf65c864d4da6",
+   "879fc30043e20c91be95299e7f4eb50939566611",
+   "412fec1d2e635cc43b612c039cb6def1bfb6adc1",
+   "f2099748de1dcf06d2d8fe1f7a7691cc03b58026",
+   "aee3029942ad12ef0f049fc6ea8964c648121903",
+   "6f4c50f0c70a078e352060976ac2aa45bc61598d",
+   "031fbfb9221a9a5e2aef175fdb233cd5f04fa200",
+   "9f17b171b540c1763c2840124c50cbd1e1c35cb9",
+   "d8b6242f3412bdc7d891b4e1632c03646347b3a7",
+   "e27f9a014bf804fd78d6c43c7535c36ecb0fa5a0",
+   "7de76fb2873527c77b30b2dc4c1c2dedba5cc468",
+   "abf83003df36bfa167bbb4f78befc5164add0c29",
+   "4bcc443112609d56a2598bb0c5ac8d928b097ef6",
+   "2a7fe92d883934d286a1ea6de6b08a6d7069b606",
+   "a8e83a3328145ef06308b448cc57e28d87039d5d",
+   "cf2eec51ed5d9a60ef72a4d2071e7d76fe24f683",
+   "a0d4fabd008f8e656b7d6d5d28956fceb7fbf057",
+   "edad9480bd1a9f04f06ea118c421a710d0d59d03",
+   "1ae2c27cb6f36de758491ae1a348e654a6379a53",
+   "02034add26d935ccfd85f5e8e791e696537e845c",
+   "98a6f98e07e8d4e32b6981a80f43105208d47848",
+   "ec28cd3440e21372f79b242a3666fa7247a3220a",
+   "eab543ef9f88fc6ea06f2f8a10d0c0e1d24f0ef0",
+   "5dbb4702993a6f39063f6309206a5aa8fbe13d5b",
+   "08e4a0c6bfd663a119e3239092353b08c4e7b566",
+   "758309161c1a76d82afb91955371b3923c059583",
+   "ef46fb7b3a2968d051ee8b96e71cb27dc37b52b9",
+   "91d628858b769e8ddbce7b28045631b998fbfd23",
+   "b9227e9c02c4c84db9109a659ed3855c3dff0e73",
+   "cb81953e47ecfa275ba60e661bb14cf41774f470",
+   "2f8918aa08f59753ce56e9d3e28203c3610e83bf",
+   "3b2c5c168159e3cb6a9a81cd54d79832ce0e2152"
+  ]
+ },
+ "heldout": {
+  "source": "Salesforce/wikitext/wikitext-103-raw-v1",
+  "split": "test",
+  "seed": 1235,
+  "n_requested": 28,
+  "min_chars": 600,
+  "min_tokens": 128,
+  "dedup": "sha1(normalised text)",
+  "fallback": false,
+  "scanned": 403,
+  "rejected_filter": 289,
+  "duplicates": 0,
+  "too_short_tokens": 2,
+  "excluded": 0,
+  "pool_size": 112,
+  "n_selected": 28,
+  "hashes": [
+   "4e9c559a49524609de37da2e16abf0c1b4c5b9e8",
+   "beae78ee873cd067459acd38877800766aae6398",
+   "9a957671dac3057f08ccd4d82f96c342775a42a9",
+   "470e822b3382f0a0d6f1452168d65bf5aca83295",
+   "cda658b3b1769e91ab5125c81df527d615c066b9",
+   "8cdf8cba7926326f4823905c63026b7cc69bc2ea",
+   "fe720b14cdd9094ceae9db79339f889ab12d33a7",
+   "2788a6eaecb580bc635dc59ff007414fa3049024",
+   "cb576cf84fa06104f06ee1555d8f821cd6d75ec6",
+   "bb894b4934f42423e396b993f8dc13e363c62170",
+   "d3d26e2b7e36063e3fb2dd645c8f14dc47fb060c",
+   "a1cc06d18c7d7778d82f5085d2a0637d18fc6a85",
+   "96128fe2fb0afc5a382d379ecfb40b3f1982710c",
+   "6e0d81cf12b878ec3522257695cd6eff65996c91",
+   "110cf33e6f27a4e27be250e8c5e639c3fd6fc4ec",
+   "724c9649018a7f533242d3b4a12ac79e58c42914",
+   "1186811bb2611499ac37943c3944c79e40c9c7f9",
+   "ee0222db8682ad763eaa3b3ede1555fb028bdf95",
+   "04903d1f1475b498fcb87d65c8eb648ce6a9373f",
+   "bd919e0dde4bc42c9ca2c2dae3782ed6a349c03c",
+   "03a3e0efb18fc9c71922132740a3ad7f60029f8e",
+   "b270d53ff628a7682d9fb9ca153adc75c5f0c688",
+   "d8d73ab6c9642735ae48696b48d987311fede530",
+   "ae03e1d9d00ff6dc7dcf32a3fbf3d4b47cc3a5a1",
+   "e184c0ea08120bcf47714203162d48e978fef46b",
+   "fc829ea4ca4d100da5a9d35d223b501be9166f8b",
+   "0c041e3351df61a51ddcc54981beb7989853c970",
+   "5636ddd694c6c3f33cf42554badf111e09723cb2"
+  ]
+ },
+ "tasks": {
+  "two_hop_splits": {
+   "A": [
+    "sagrada-lang",
+    "bigben-capital",
+    "redeemer-lang",
+    "apple-color",
+    "wall-lang",
+    "maple-capital",
+    "kremlin-lang",
+    "brandenburg-capital"
+   ],
+   "B": [
+    "meow-baby",
+    "amazon-lang",
+    "boot-capital",
+    "colosseum-capital",
+    "boot-currency",
+    "acropolis-lang",
+    "tulips-lang",
+    "tokyo-currency"
+   ],
+   "D": [
+    "fuji-capital",
+    "bark-baby",
+    "wimbledon-equipment",
+    "brandenburg-lang",
+    "oktoberfest-lang",
+    "moonlight-country",
+    "breathe-symbol",
+    "cairo-continent"
+   ],
+   "F": [
+    "madrid-lang",
+    "colosseum-lang",
+    "kremlin-currency",
+    "moo-product",
+    "fuji-lang",
+    "eiffel-lang",
+    "giza-lang",
+    "honey-legs"
+   ]
+  },
+  "n_report_categories": 8,
+  "modulation_concepts": [
+   {
+    "key": "france",
+    "phrase": "France",
+    "targets": [
+     "France",
+     "French",
+     "Paris"
+    ],
+    "control_phrase": "Japan",
+    "control_targets": [
+     "Japan",
+     "Japanese",
+     "Tokyo"
+    ]
+   },
+   {
+    "key": "gravity",
+    "phrase": "gravity",
+    "targets": [
+     "gravity",
+     "Gravity",
+     "gravitational"
+    ],
+    "control_phrase": "friction",
+    "control_targets": [
+     "friction"
+    ]
+   },
+   {
+    "key": "electricity",
+    "phrase": "electricity",
+    "targets": [
+     "electricity",
+     "electric",
+     "electrical"
+    ],
+    "control_phrase": "magnetism",
+    "control_targets": [
+     "magnet",
+     "magnetism"
+    ]
+   },
+   {
+    "key": "mathematics",
+    "phrase": "mathematics",
+    "targets": [
+     "mathematics",
+     "math",
+     "maths"
+    ],
+    "control_phrase": "history",
+    "control_targets": [
+     "history",
+     "historical"
+    ]
+   },
+   {
+    "key": "memory",
+    "phrase": "memory",
+    "targets": [
+     "memory",
+     "memories",
+     "remember"
+    ],
+    "control_phrase": "weather",
+    "control_targets": [
+     "weather",
+     "rain"
+    ]
+   },
+   {
+    "key": "arithmetic",
+    "phrase": "the result of 7 \u00d7 8 \u2212 50",
+    "targets": [
+     "6",
+     "six"
+    ],
+    "control_phrase": "the result of 9 \u00d7 9 \u2212 77",
+    "control_targets": [
+     "4",
+     "four"
+    ]
+   }
+  ],
+  "n_logic": 10,
+  "n_planning": 6,
+  "flex_args": [
+   "France",
+   "Japan",
+   "Egypt",
+   "Germany",
+   "China",
+   "Italy",
+   "Russia",
+   "Brazil"
+  ],
+  "flex_funcs": [
+   "capital",
+   "language",
+   "continent",
+   "currency"
+  ],
+  "n_simple_facts": 30,
+  "note": "all task items written for this project; seeds control generated items and splits"
+ }
+}

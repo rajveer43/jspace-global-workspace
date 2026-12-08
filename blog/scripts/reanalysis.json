@@ -1,0 +1,500 @@
+{
+  "swap_validity": [
+    {
+      "run": "B, J-lens, \u03b1=1",
+      "n": 20,
+      "nonfinite": 0
+    },
+    {
+      "run": "B, logit-lens, \u03b1=1",
+      "n": 20,
+      "nonfinite": 0
+    },
+    {
+      "run": "B, random, \u03b1=1",
+      "n": 20,
+      "nonfinite": 0
+    },
+    {
+      "run": "B, J-lens, \u03b1=2",
+      "n": 20,
+      "nonfinite": 20
+    },
+    {
+      "run": "B, logit-lens, \u03b1=2",
+      "n": 20,
+      "nonfinite": 20
+    },
+    {
+      "run": "B, random, \u03b1=2",
+      "n": 20,
+      "nonfinite": 0
+    },
+    {
+      "run": "D, J-lens, \u03b1=2",
+      "n": 20,
+      "nonfinite": 20
+    },
+    {
+      "run": "E, J-lens, \u03b1=1",
+      "n": 106,
+      "nonfinite": 0
+    },
+    {
+      "run": "E, logit-lens, \u03b1=1",
+      "n": 106,
+      "nonfinite": 0
+    },
+    {
+      "run": "E, random, \u03b1=1",
+      "n": 106,
+      "nonfinite": 0
+    },
+    {
+      "run": "E, J-lens, \u03b1=2",
+      "n": 106,
+      "nonfinite": 106
+    },
+    {
+      "run": "E, logit-lens, \u03b1=2",
+      "n": 106,
+      "nonfinite": 106
+    },
+    {
+      "run": "E, random, \u03b1=2",
+      "n": 106,
+      "nonfinite": 0
+    }
+  ],
+  "B_alpha1": {
+    "success_top1": {
+      "baseline": 0.0,
+      "jlens_swap": 0.05,
+      "logitlens_swap": 0.0,
+      "random_swap": 0.0
+    },
+    "success_top5": {
+      "baseline": 0.0,
+      "jlens_swap": 0.25,
+      "logitlens_swap": 0.0,
+      "random_swap": 0.1
+    },
+    "median_candidate_rank": {
+      "baseline": 167.0,
+      "jlens_swap": 49.0,
+      "logitlens_swap": 137.5,
+      "random_swap": 112.0
+    },
+    "jlens_minus_random_top1": [
+      0.05,
+      0.0,
+      0.15
+    ],
+    "log10_rank_baseline_minus_jlens": [
+      0.8898,
+      0.6361,
+      1.172
+    ],
+    "pairs_where_jlens_ranks_better_than_baseline": 20,
+    "log10_rank_random_swap_minus_jlens": [
+      0.471,
+      0.1713,
+      0.7922
+    ],
+    "pairs_where_jlens_ranks_better_than_random_swap": 13,
+    "log10_rank_logitlens_swap_minus_jlens": [
+      0.6025,
+      0.4862,
+      0.7255
+    ],
+    "pairs_where_jlens_ranks_better_than_logitlens_swap": 20
+  },
+  "C": {
+    "strength_cos": {
+      "hold-none": {
+        "ci_over_concepts": [
+          0.0209,
+          0.0163,
+          0.0257
+        ],
+        "concepts_positive": 6
+      },
+      "hold-control_concept": {
+        "ci_over_concepts": [
+          0.0074,
+          0.0023,
+          0.015
+        ],
+        "concepts_positive": 5
+      },
+      "hold-suppress": {
+        "ci_over_concepts": [
+          0.0101,
+          0.008,
+          0.0122
+        ],
+        "concepts_positive": 6
+      },
+      "suppress-none": {
+        "ci_over_concepts": [
+          0.0108,
+          0.007,
+          0.0147
+        ],
+        "concepts_positive": 6
+      },
+      "control_concept-none": {
+        "ci_over_concepts": [
+          0.0135,
+          0.0089,
+          0.0185
+        ],
+        "concepts_positive": 6
+      },
+      "unrelated_task-none": {
+        "ci_over_concepts": [
+          0.011,
+          0.0073,
+          0.0147
+        ],
+        "concepts_positive": 6
+      },
+      "unrelated_task-suppress": {
+        "ci_over_concepts": [
+          0.0002,
+          -0.0015,
+          0.0019
+        ],
+        "concepts_positive": 3
+      }
+    },
+    "hit20": {
+      "hold-none": {
+        "ci_over_concepts": [
+          0.5556,
+          0.3611,
+          0.75
+        ],
+        "concepts_positive": 6
+      },
+      "hold-control_concept": {
+        "ci_over_concepts": [
+          0.4444,
+          0.25,
+          0.6389
+        ],
+        "concepts_positive": 5
+      },
+      "hold-suppress": {
+        "ci_over_concepts": [
+          0.3056,
+          0.0556,
+          0.5278
+        ],
+        "concepts_positive": 4
+      },
+      "suppress-none": {
+        "ci_over_concepts": [
+          0.25,
+          0.1944,
+          0.3056
+        ],
+        "concepts_positive": 6
+      },
+      "control_concept-none": {
+        "ci_over_concepts": [
+          0.1111,
+          0.0278,
+          0.2222
+        ],
+        "concepts_positive": 3
+      },
+      "unrelated_task-none": {
+        "ci_over_concepts": [
+          0.0833,
+          0.0,
+          0.1944
+        ],
+        "concepts_positive": 2
+      },
+      "unrelated_task-suppress": {
+        "ci_over_concepts": [
+          -0.1667,
+          -0.2778,
+          -0.0278
+        ],
+        "concepts_positive": 1
+      }
+    },
+    "output_mentions_by_condition": {
+      "control_concept": 0,
+      "dual": 4,
+      "hold": 4,
+      "none": 0,
+      "suppress": 0,
+      "unrelated_task": 0
+    },
+    "mentions_that_are_instruction_echo": {
+      "control_concept": 0,
+      "dual": 1,
+      "hold": 4
+    }
+  },
+  "D": {
+    "delta_logp_by_kind": {
+      "arithmetic": {
+        "ablate_intermediate_J": -1.791,
+        "ablate_intermediate_logitlens": -0.213,
+        "matched_norm": -0.031
+      },
+      "logic": {
+        "ablate_intermediate_J": 0.071,
+        "ablate_intermediate_logitlens": 0.013,
+        "matched_norm": -0.012
+      },
+      "planning": {
+        "ablate_intermediate_J": 0.013,
+        "ablate_intermediate_logitlens": -0.003,
+        "matched_norm": -0.027
+      },
+      "two_hop": {
+        "ablate_intermediate_J": -1.269,
+        "ablate_intermediate_logitlens": -2.289,
+        "matched_norm": -0.502
+      }
+    },
+    "matched_minus_J": [
+      0.9563,
+      0.3916,
+      1.5647
+    ],
+    "logitlens_minus_J": [
+      0.3749,
+      -0.3125,
+      1.0713
+    ],
+    "matched_minus_J_by_kind": {
+      "arithmetic": [
+        1.7607,
+        0.8019,
+        2.7208
+      ],
+      "logic": [
+        -0.0826,
+        -0.2337,
+        -0.0041
+      ],
+      "planning": [
+        -0.04,
+        -0.0711,
+        -0.0088
+      ],
+      "two_hop": [
+        0.7673,
+        -0.3549,
+        1.8497
+      ]
+    },
+    "logitlens_minus_J_by_kind": {
+      "arithmetic": [
+        1.5789,
+        0.5031,
+        2.642
+      ],
+      "logic": [
+        -0.0572,
+        -0.1616,
+        -0.003
+      ],
+      "planning": [
+        -0.0165,
+        -0.037,
+        -0.0031
+      ],
+      "two_hop": [
+        -1.0193,
+        -2.2194,
+        -0.0797
+      ]
+    },
+    "latent_hit_by_kind": {
+      "arithmetic": {
+        "jacobian": 0.833,
+        "logit": 0.833
+      },
+      "two_hop": {
+        "jacobian": 0.75,
+        "logit": 0.875
+      }
+    }
+  },
+  "E": {
+    "graded_trials": 68,
+    "by_function": {
+      "capital": {
+        "replace_full_residual": 1.0,
+        "transplant_J": 1.0,
+        "transplant_matched_random": 0.0,
+        "transplant_random_subspace": 0.0,
+        "transplant_unrelated_source": 0.0
+      },
+      "continent": {
+        "replace_full_residual": 0.591,
+        "transplant_J": 0.0,
+        "transplant_matched_random": 0.0,
+        "transplant_random_subspace": 0.0,
+        "transplant_unrelated_source": 0.0
+      },
+      "currency": {
+        "replace_full_residual": 1.0,
+        "transplant_J": 1.0,
+        "transplant_matched_random": 0.0,
+        "transplant_random_subspace": 0.0,
+        "transplant_unrelated_source": 0.0
+      },
+      "language": {
+        "replace_full_residual": 1.0,
+        "transplant_J": 0.95,
+        "transplant_matched_random": 0.05,
+        "transplant_random_subspace": 0.0,
+        "transplant_unrelated_source": 0.15
+      }
+    },
+    "graded_per_function": {
+      "capital": 12,
+      "continent": 22,
+      "currency": 14,
+      "language": 20
+    },
+    "full_minus_transplantJ": [
+      0.2059,
+      0.1176,
+      0.3088
+    ],
+    "alpha1_success": {
+      "swap_J_a1.0": 0.0588,
+      "swap_logitlens_a1.0": 0.0147,
+      "swap_random_a1.0": 0.0,
+      "swap_unrelated_a1.0": 0.0
+    },
+    "alpha1_mean_logp_A": {
+      "baseline": -7.87,
+      "swap_J_a1.0": -3.77,
+      "swap_logitlens_a1.0": -4.54,
+      "swap_random_a1.0": -9.79,
+      "swap_unrelated_a1.0": -6.72
+    },
+    "alpha1_J_minus_random_success": [
+      0.0588,
+      0.0147,
+      0.1176
+    ],
+    "alpha1_J_minus_logitlens_success": [
+      0.0441,
+      -0.0147,
+      0.1029
+    ],
+    "alpha1_J_minus_logitlens_logp": [
+      0.766,
+      0.4966,
+      1.0393
+    ]
+  },
+  "F": {
+    "routine_text_nll": {
+      "baseline": 3.33,
+      "jspace_topk": 7.17,
+      "jspace_topk_light": 6.12,
+      "matched_norm": 3.65,
+      "random_subspace": 4.2
+    },
+    "routine_nll_J_minus_matched": [
+      3.5147,
+      2.9149,
+      4.1902
+    ],
+    "F2_means": {
+      "candidate_J": {
+        "head_breadth": 0.0905,
+        "kl_final": 0.035,
+        "final_resid_effect_later_pos": 0.1133
+      },
+      "logit_lens": {
+        "head_breadth": 0.0515,
+        "kl_final": 0.0126,
+        "final_resid_effect_later_pos": 0.0768
+      },
+      "natural_matched": {
+        "head_breadth": 0.1098,
+        "kl_final": 0.0158,
+        "final_resid_effect_later_pos": 0.0861
+      },
+      "pca_top": {
+        "head_breadth": 0.0285,
+        "kl_final": 0.0081,
+        "final_resid_effect_later_pos": 0.0499
+      },
+      "random_isotropic": {
+        "head_breadth": 0.0501,
+        "kl_final": 0.0128,
+        "final_resid_effect_later_pos": 0.0734
+      },
+      "unrelated_J": {
+        "head_breadth": 0.1048,
+        "kl_final": 0.0257,
+        "final_resid_effect_later_pos": 0.1303
+      }
+    },
+    "F2_head_breadth_candidateJ_minus": {
+      "natural_matched": [
+        -0.0193,
+        -0.0423,
+        0.0069
+      ],
+      "unrelated_J": [
+        -0.0142,
+        -0.0244,
+        -0.0023
+      ],
+      "random_isotropic": [
+        0.0404,
+        0.0147,
+        0.0671
+      ]
+    },
+    "F2_kl_final_candidateJ_minus": {
+      "natural_matched": [
+        0.0192,
+        0.0051,
+        0.0378
+      ],
+      "unrelated_J": [
+        0.0093,
+        -0.0026,
+        0.0227
+      ],
+      "random_isotropic": [
+        0.0222,
+        0.0085,
+        0.0387
+      ]
+    },
+    "F2_final_resid_effect_later_pos_candidateJ_minus": {
+      "natural_matched": [
+        0.0272,
+        0.0166,
+        0.0381
+      ],
+      "unrelated_J": [
+        -0.017,
+        -0.0256,
+        -0.0067
+      ],
+      "random_isotropic": [
+        0.0399,
+        0.0227,
+        0.0548
+      ]
+    }
+  }
+}

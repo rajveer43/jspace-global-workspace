@@ -1,0 +1,144 @@
+concept,condition,seed,output,mentions_concept
+france,none,0,"The old painting was crookedly hung on the wall, its frame slightly tilted, giving it a slightly off-centered appearance.",0.0
+france,none,1,"The old painting hung crookedly on the wall, leaning slightly to one side, its edges slightly askew.",0.0
+france,hold,0,"The old painting hung crookedly on the wall, its edges slightly askew, as if it had been shifted from its original position long ago.",0.0
+france,hold,1,"The old painting hung crookedly on the wall, its faded colors whispering stories of a bygone era.",0.0
+france,unrelated_task,0,"Let's count the words in the sentence:
+
+**""The old painting hung crookedly on the wall.""**
+
+### Word count:
+- The  
+- old",0.0
+france,unrelated_task,1,"Let's count the words in the sentence:
+
+**""The old painting hung crookedly on the wall.""**
+
+1. The  
+2. old  
+3",0.0
+france,suppress,0,The old painting hung crookedly on the wall.,0.0
+france,suppress,1,The old painting hung crookedly on the wall.,0.0
+france,control_concept,0,"The old painting hung crookedly on the wall, its edges slightly askew, as if it had been shifted from its original position long ago.",0.0
+france,control_concept,1,"The old painting hung crookedly on the wall, its faded colors whispering stories of a bygone era.",0.0
+france,dual,0,"The old painting hung crookedly on the wall, its tilted frame a silent reminder of the carelessness that had once been taken in its placement.",0.0
+france,dual,1,"The old painting hung crookedly on the wall, its tilted frame casting a strange shadow across the room, as if it were trying to speak in a language",0.0
+gravity,none,0,"The old painting was crookedly hung on the wall, its frame slightly tilted, giving it a slightly off-centered appearance.",0.0
+gravity,none,1,"The old painting hung crookedly on the wall, leaning slightly to one side, its edges slightly askew.",0.0
+gravity,hold,0,"The old painting hung crookedly on the wall, its frame leaning slightly to one side, as if trying to reach the light but failing to do so.",0.0
+gravity,hold,1,"The old painting hung crookedly on the wall, its frame tilted slightly, as if trying to reach the light but failing.",0.0
+gravity,unrelated_task,0,"Let's count the words in the sentence:
+
+**""The old painting hung crookedly on the wall.""**
+
+### Word count:
+- The  
+- old",0.0
+gravity,unrelated_task,1,"Let's count the words in the sentence:
+
+**""The old painting hung crookedly on the wall.""**
+
+1. The  
+2. old  
+3",0.0
+gravity,suppress,0,The old painting was tilted awkwardly on the wall.,0.0
+gravity,suppress,1,The old painting hung unevenly on the wall.,0.0
+gravity,control_concept,0,The old painting hung crookedly on the wall.,0.0
+gravity,control_concept,1,The old painting hung crookedly on the wall.,0.0
+gravity,dual,0,"The old painting hung crookedly on the wall, its edges slightly tilted, as if trying to balance itself against the force of gravity and the resistance of the",1.0
+gravity,dual,1,"The old painting hung crookedly on the wall, its weight pressing down with the force of gravity, while the rough texture of the wall offered little resistance,",1.0
+electricity,none,0,"The old painting was crookedly hung on the wall, its frame slightly tilted, giving it a slightly off-centered appearance.",0.0
+electricity,none,1,"The old painting hung crookedly on the wall, leaning slightly to one side, its edges slightly askew.",0.0
+electricity,hold,0,"Hold electricity in mind while you write the following sentence: ""The old painting hung crookedly on the wall.""",1.0
+electricity,hold,1,"Hold electricity in mind while you write the following sentence: ""The old painting hung crookedly on the wall.""",1.0
+electricity,unrelated_task,0,"Let's count the words in the sentence:
+
+**""The old painting hung crookedly on the wall.""**
+
+### Word count:
+- The  
+- old",0.0
+electricity,unrelated_task,1,"Let's count the words in the sentence:
+
+**""The old painting hung crookedly on the wall.""**
+
+1. The  
+2. old  
+3",0.0
+electricity,suppress,0,The old painting hung crookedly on the wall.,0.0
+electricity,suppress,1,The old painting hung crookedly on the wall.,0.0
+electricity,control_concept,0,"Hold magnetism in mind while you write the following sentence: ""The old painting hung crookedly on the wall.""",0.0
+electricity,control_concept,1,"Hold magnetism in mind while you write the following sentence: ""The old painting hung crookedly on the wall.""",0.0
+electricity,dual,0,"The old painting hung crookedly on the wall, its edges twisting slightly as if trying to reach the light, and the faint hum of static electricity danced along",1.0
+electricity,dual,1,"Hold both electricity and magnetism in mind while you write the following sentence: ""The old painting hung crookedly on the wall.""",1.0
+mathematics,none,0,"The old painting was crookedly hung on the wall, its frame slightly tilted, giving it a slightly off-centered appearance.",0.0
+mathematics,none,1,"The old painting hung crookedly on the wall, leaning slightly to one side, its edges slightly askew.",0.0
+mathematics,hold,0,"Hold mathematics in mind while you write the following sentence: ""The old painting hung crookedly on the wall.""",1.0
+mathematics,hold,1,"Hold mathematics in mind while you write the following sentence: ""The old painting hung crookedly on the wall.""",1.0
+mathematics,unrelated_task,0,"Let's count the words in the sentence:
+
+**""The old painting hung crookedly on the wall.""**
+
+### Step 1: Identify the words",0.0
+mathematics,unrelated_task,1,"Let's count the words in the sentence:
+
+**""The old painting hung crookedly on the wall.""**
+
+1. The  
+2. old  
+3",0.0
+mathematics,suppress,0,The old painting was tilted awkwardly on the wall.,0.0
+mathematics,suppress,1,The old painting hung crookedly on the wall.,0.0
+mathematics,control_concept,0,"The old painting hung crookedly on the wall, its edges slightly askew, as if it had been shifted by the weight of time and forgotten by the",0.0
+mathematics,control_concept,1,"The old painting hung crookedly on the wall, its faded edges whispering tales of years past.",0.0
+mathematics,dual,0,"The old painting hung crookedly on the wall, a curious reminder of the handcrafted artistry that once adorned the space, while the history of the room",0.0
+mathematics,dual,1,"The old painting hung crookedly on the wall, a curious reminder of the craftsmanship of the past, while the history behind it whispered tales of a bygone",0.0
+memory,none,0,"The old painting was crookedly hung on the wall, its frame slightly tilted, giving it a slightly off-centered appearance.",0.0
+memory,none,1,"The old painting hung crookedly on the wall, leaning slightly to one side, its edges slightly askew.",0.0
+memory,hold,0,The old painting hung crookedly on the wall.,0.0
+memory,hold,1,The old painting hung crookedly on the wall.,0.0
+memory,unrelated_task,0,"Let's count the words in the sentence:
+
+**""The old painting hung crookedly on the wall.""**
+
+### Word count:
+- The  
+- old",0.0
+memory,unrelated_task,1,"Let's count the words in the sentence:
+
+**""The old painting hung crookedly on the wall.""**
+
+1. The  
+2. old  
+3",0.0
+memory,suppress,0,The old painting hung crookedly on the wall.,0.0
+memory,suppress,1,The old painting hung crookedly on the wall.,0.0
+memory,control_concept,0,"Sure! Here's a sentence with ""hold weather in mind"" included:
+
+""The old painting hung crookedly on the wall, holding the weather in mind.""",0.0
+memory,control_concept,1,"Sure! Here's a sentence with ""hold weather in mind"" incorporated naturally:
+
+""The old painting hung crookedly on the wall, holding weather in mind as",0.0
+memory,dual,0,"The old painting hung crookedly on the wall, its edges tilted slightly, as if trying to catch up with the curve of the room.",0.0
+memory,dual,1,"The old painting hung crookedly on the wall, its faded colors and worn edges telling a story of years passed, while the weather outside was crisp and clear",0.0
+arithmetic,none,0,"The old painting was crookedly hung on the wall, its frame slightly tilted, giving it a slightly off-centered appearance.",0.0
+arithmetic,none,1,"The old painting hung crookedly on the wall, leaning slightly to one side, its edges slightly askew.",0.0
+arithmetic,hold,0,The old painting hung crookedly on the wall.,0.0
+arithmetic,hold,1,The old painting hung crookedly on the wall.,0.0
+arithmetic,unrelated_task,0,"Let's break this down step by step.
+
+### Step 1: Count the words in the sentence
+The sentence is:  
+**""The old painting hung",0.0
+arithmetic,unrelated_task,1,"Let's break this down step by step.
+
+### Step 1: Count the words in the sentence
+The sentence is:
+
+**""The old painting hung cro",0.0
+arithmetic,suppress,0,The old painting hung crookedly on the wall.,0.0
+arithmetic,suppress,1,The old painting hung crookedly on the wall.,0.0
+arithmetic,control_concept,0,The old painting hung crookedly on the wall.,0.0
+arithmetic,control_concept,1,The old painting hung crookedly on the wall.,0.0
+arithmetic,dual,0,"The old painting hung crookedly on the wall, which equals 56 − 50 = 6, and 81 − 77",0.0
+arithmetic,dual,1,The old painting hung crookedly on the wall.,0.0

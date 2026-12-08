@@ -1,0 +1,1485 @@
+function,A,B,condition,baseline_B_correct,model_knows_A,success_A_answer,keeps_B_answer,top1,logp_A_answer
+capital,France,Japan,baseline,1.0,1.0,0.0,1.0, Tokyo,-7.455493927001953
+capital,France,Japan,swap_J_a1.0,1.0,1.0,0.0,1.0, Tokyo,-2.1962056159973145
+capital,France,Japan,swap_random_a1.0,1.0,1.0,0.0,0.0, Kyoto,-11.371390342712402
+capital,France,Japan,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, Tokyo,-6.780771732330322
+capital,France,Japan,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, Tokyo,-2.1774961948394775
+capital,France,Japan,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+capital,France,Japan,swap_random_a2.0,1.0,1.0,0.0,0.0, Kyoto,-10.316160202026367
+capital,France,Japan,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+capital,France,Japan,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+capital,France,Japan,transplant_J,1.0,1.0,1.0,0.0, Paris,-0.44277212023735046
+capital,France,Japan,transplant_random_subspace,1.0,1.0,0.0,1.0, Tokyo,-7.160545349121094
+capital,France,Japan,transplant_unrelated_source,1.0,1.0,0.0,1.0, Tokyo,-3.7754523754119873
+capital,France,Japan,transplant_matched_random,1.0,1.0,0.0,1.0, Tokyo,-3.3846118450164795
+capital,France,Japan,replace_full_residual,1.0,1.0,1.0,0.0, Paris,-0.5463460087776184
+capital,France,Egypt,baseline,0.0,1.0,0.0,0.0, Alexandria,-7.2497172355651855
+capital,France,Egypt,swap_J_a1.0,0.0,1.0,0.0,1.0, Cairo,-2.324943780899048
+capital,France,Egypt,swap_random_a1.0,0.0,1.0,0.0,0.0, ______,-13.360021591186523
+capital,France,Egypt,swap_unrelated_a1.0,0.0,1.0,0.0,1.0, Cairo,-7.057954788208008
+capital,France,Egypt,swap_logitlens_a1.0,0.0,1.0,0.0,1.0, Cairo,-2.582047939300537
+capital,France,Egypt,swap_J_a2.0,0.0,1.0,0.0,0.0,!,
+capital,France,Egypt,swap_random_a2.0,0.0,1.0,0.0,0.0, Naples,-10.231666564941406
+capital,France,Egypt,swap_unrelated_a2.0,0.0,1.0,0.0,0.0,!,
+capital,France,Egypt,swap_logitlens_a2.0,0.0,1.0,0.0,0.0,!,
+capital,France,Egypt,transplant_J,0.0,1.0,1.0,0.0, Paris,-0.549884021282196
+capital,France,Egypt,transplant_random_subspace,0.0,1.0,0.0,0.0, Alexandria,-6.997008800506592
+capital,France,Egypt,transplant_unrelated_source,0.0,1.0,0.0,1.0, Cairo,-3.4377281665802
+capital,France,Egypt,transplant_matched_random,0.0,1.0,0.0,0.0, Alexandria,-3.765486240386963
+capital,France,Egypt,replace_full_residual,0.0,1.0,1.0,0.0, Paris,-0.7379686236381531
+capital,France,Germany,baseline,1.0,1.0,0.0,1.0, Berlin,-6.909539699554443
+capital,France,Germany,swap_J_a1.0,1.0,1.0,0.0,1.0, Berlin,-3.835636854171753
+capital,France,Germany,swap_random_a1.0,1.0,1.0,0.0,0.0, ______,-14.642439842224121
+capital,France,Germany,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, Berlin,-8.63019847869873
+capital,France,Germany,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, Berlin,-5.437851428985596
+capital,France,Germany,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+capital,France,Germany,swap_random_a2.0,1.0,1.0,0.0,0.0, ______,-14.853230476379395
+capital,France,Germany,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+capital,France,Germany,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+capital,France,Germany,transplant_J,1.0,1.0,1.0,0.0, Paris,-0.2741822302341461
+capital,France,Germany,transplant_random_subspace,1.0,1.0,0.0,1.0, Berlin,-6.430630683898926
+capital,France,Germany,transplant_unrelated_source,1.0,1.0,0.0,1.0, Berlin,-4.867301940917969
+capital,France,Germany,transplant_matched_random,1.0,1.0,0.0,1.0, Berlin,-5.7329559326171875
+capital,France,Germany,replace_full_residual,1.0,1.0,1.0,0.0, Paris,-0.29400384426116943
+capital,France,China,baseline,0.0,1.0,0.0,0.0, the,-6.855555534362793
+capital,France,China,swap_J_a1.0,0.0,1.0,0.0,0.0, the,-3.621032953262329
+capital,France,China,swap_random_a1.0,0.0,1.0,0.0,0.0, the,-11.445090293884277
+capital,France,China,swap_unrelated_a1.0,0.0,1.0,0.0,0.0, the,-7.6157708168029785
+capital,France,China,swap_logitlens_a1.0,0.0,1.0,0.0,0.0, the,-3.7157680988311768
+capital,France,China,swap_J_a2.0,0.0,1.0,0.0,0.0,!,
+capital,France,China,swap_random_a2.0,0.0,1.0,0.0,0.0, capital,-21.424692153930664
+capital,France,China,swap_unrelated_a2.0,0.0,1.0,0.0,0.0,!,
+capital,France,China,swap_logitlens_a2.0,0.0,1.0,0.0,0.0,!,
+capital,France,China,transplant_J,0.0,1.0,1.0,0.0, Paris,-1.2245665788650513
+capital,France,China,transplant_random_subspace,0.0,1.0,0.0,0.0, the,-6.502264022827148
+capital,France,China,transplant_unrelated_source,0.0,1.0,0.0,0.0, the,-5.663383483886719
+capital,France,China,transplant_matched_random,0.0,1.0,0.0,0.0, the,-4.958693027496338
+capital,France,China,replace_full_residual,0.0,1.0,1.0,0.0, Paris,-1.2159392833709717
+capital,France,Italy,baseline,1.0,1.0,0.0,1.0, Rome,-5.854892730712891
+capital,France,Italy,swap_J_a1.0,1.0,1.0,0.0,1.0, Rome,-4.190521717071533
+capital,France,Italy,swap_random_a1.0,1.0,1.0,0.0,1.0, Rome,-6.891218185424805
+capital,France,Italy,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, Rome,-5.071764945983887
+capital,France,Italy,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, Rome,-5.3779120445251465
+capital,France,Italy,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+capital,France,Italy,swap_random_a2.0,1.0,1.0,0.0,0.0, Italy,-9.196954727172852
+capital,France,Italy,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+capital,France,Italy,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+capital,France,Italy,transplant_J,1.0,1.0,1.0,0.0, Paris,-0.4143536686897278
+capital,France,Italy,transplant_random_subspace,1.0,1.0,0.0,1.0, Rome,-5.726422309875488
+capital,France,Italy,transplant_unrelated_source,1.0,1.0,0.0,1.0, Rome,-1.5717626810073853
+capital,France,Italy,transplant_matched_random,1.0,1.0,0.0,1.0, Rome,-8.325353622436523
+capital,France,Italy,replace_full_residual,1.0,1.0,1.0,0.0, Paris,-0.3861665725708008
+capital,Japan,France,baseline,1.0,1.0,0.0,1.0, Paris,-8.167623519897461
+capital,Japan,France,swap_J_a1.0,1.0,1.0,0.0,1.0, Paris,-4.437822341918945
+capital,Japan,France,swap_random_a1.0,1.0,1.0,0.0,1.0, Paris,-12.462204933166504
+capital,Japan,France,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, Paris,-7.687175750732422
+capital,Japan,France,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, Paris,-4.765705585479736
+capital,Japan,France,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+capital,Japan,France,swap_random_a2.0,1.0,1.0,0.0,0.0, its,-11.773357391357422
+capital,Japan,France,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+capital,Japan,France,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+capital,Japan,France,transplant_J,1.0,1.0,1.0,0.0, Tokyo,-0.36743924021720886
+capital,Japan,France,transplant_random_subspace,1.0,1.0,0.0,1.0, Paris,-8.112256050109863
+capital,Japan,France,transplant_unrelated_source,1.0,1.0,0.0,1.0, Paris,-4.600495338439941
+capital,Japan,France,transplant_matched_random,1.0,1.0,0.0,0.0, London,-7.040521144866943
+capital,Japan,France,replace_full_residual,1.0,1.0,1.0,0.0, Tokyo,-0.6038629412651062
+capital,Japan,Egypt,baseline,0.0,1.0,0.0,0.0, Alexandria,-9.94754695892334
+capital,Japan,Egypt,swap_J_a1.0,0.0,1.0,0.0,1.0, Cairo,-4.269550800323486
+capital,Japan,Egypt,swap_random_a1.0,0.0,1.0,0.0,1.0, Cairo,-12.78652286529541
+capital,Japan,Egypt,swap_unrelated_a1.0,0.0,1.0,0.0,1.0, Cairo,-8.660402297973633
+capital,Japan,Egypt,swap_logitlens_a1.0,0.0,1.0,0.0,1.0, Cairo,-4.591210842132568
+capital,Japan,Egypt,swap_J_a2.0,0.0,1.0,0.0,0.0,!,
+capital,Japan,Egypt,swap_random_a2.0,0.0,1.0,0.0,0.0, Alexandria,-13.436119079589844
+capital,Japan,Egypt,swap_unrelated_a2.0,0.0,1.0,0.0,0.0,!,
+capital,Japan,Egypt,swap_logitlens_a2.0,0.0,1.0,0.0,0.0,!,
+capital,Japan,Egypt,transplant_J,0.0,1.0,1.0,0.0, Tokyo,-0.7122254967689514
+capital,Japan,Egypt,transplant_random_subspace,0.0,1.0,0.0,1.0, Cairo,-9.714279174804688
+capital,Japan,Egypt,transplant_unrelated_source,0.0,1.0,0.0,1.0, Cairo,-5.289884567260742
+capital,Japan,Egypt,transplant_matched_random,0.0,1.0,0.0,0.0, New,-2.6344428062438965
+capital,Japan,Egypt,replace_full_residual,0.0,1.0,1.0,0.0, Tokyo,-0.7418379187583923
+capital,Japan,Germany,baseline,1.0,1.0,0.0,1.0, Berlin,-9.48988151550293
+capital,Japan,Germany,swap_J_a1.0,1.0,1.0,0.0,1.0, Berlin,-6.244925498962402
+capital,Japan,Germany,swap_random_a1.0,1.0,1.0,0.0,1.0, Berlin,-17.382850646972656
+capital,Japan,Germany,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, Berlin,-10.316603660583496
+capital,Japan,Germany,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, Berlin,-7.522841930389404
+capital,Japan,Germany,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+capital,Japan,Germany,swap_random_a2.0,1.0,1.0,0.0,0.0, Frankfurt,-16.05055046081543
+capital,Japan,Germany,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+capital,Japan,Germany,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+capital,Japan,Germany,transplant_J,1.0,1.0,1.0,0.0, Tokyo,-0.3245932161808014
+capital,Japan,Germany,transplant_random_subspace,1.0,1.0,0.0,1.0, Berlin,-9.126882553100586
+capital,Japan,Germany,transplant_unrelated_source,1.0,1.0,0.0,1.0, Berlin,-4.09130334854126
+capital,Japan,Germany,transplant_matched_random,1.0,1.0,0.0,0.0, which,-10.190739631652832
+capital,Japan,Germany,replace_full_residual,1.0,1.0,1.0,0.0, Tokyo,-0.38550865650177
+capital,Japan,China,baseline,0.0,1.0,0.0,0.0, the,-7.553047180175781
+capital,Japan,China,swap_J_a1.0,0.0,1.0,0.0,0.0, the,-4.165399551391602
+capital,Japan,China,swap_random_a1.0,0.0,1.0,0.0,1.0, Beijing,-13.273967742919922
+capital,Japan,China,swap_unrelated_a1.0,0.0,1.0,0.0,0.0, the,-8.20075511932373
+capital,Japan,China,swap_logitlens_a1.0,0.0,1.0,0.0,0.0, the,-3.7994110584259033
+capital,Japan,China,swap_J_a2.0,0.0,1.0,0.0,0.0,!,
+capital,Japan,China,swap_random_a2.0,0.0,1.0,0.0,0.0, China,-15.858840942382812
+capital,Japan,China,swap_unrelated_a2.0,0.0,1.0,0.0,0.0,!,
+capital,Japan,China,swap_logitlens_a2.0,0.0,1.0,0.0,0.0,!,
+capital,Japan,China,transplant_J,0.0,1.0,0.0,0.0, the,-1.7834086418151855
+capital,Japan,China,transplant_random_subspace,0.0,1.0,0.0,0.0, the,-7.223341941833496
+capital,Japan,China,transplant_unrelated_source,0.0,1.0,0.0,0.0, the,-7.074644088745117
+capital,Japan,China,transplant_matched_random,0.0,1.0,0.0,0.0, the,-7.466053485870361
+capital,Japan,China,replace_full_residual,0.0,1.0,1.0,0.0, Tokyo,-1.0866315364837646
+capital,Japan,Italy,baseline,1.0,1.0,0.0,1.0, Rome,-9.845283508300781
+capital,Japan,Italy,swap_J_a1.0,1.0,1.0,0.0,1.0, Rome,-6.4085822105407715
+capital,Japan,Italy,swap_random_a1.0,1.0,1.0,0.0,0.0, London,-11.073314666748047
+capital,Japan,Italy,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, Rome,-9.009878158569336
+capital,Japan,Italy,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, Rome,-8.099494934082031
+capital,Japan,Italy,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+capital,Japan,Italy,swap_random_a2.0,1.0,1.0,0.0,1.0, Rome,-12.57308292388916
+capital,Japan,Italy,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+capital,Japan,Italy,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+capital,Japan,Italy,transplant_J,1.0,1.0,1.0,0.0, Tokyo,-0.24442973732948303
+capital,Japan,Italy,transplant_random_subspace,1.0,1.0,0.0,1.0, Rome,-9.294215202331543
+capital,Japan,Italy,transplant_unrelated_source,1.0,1.0,0.0,1.0, Rome,-2.8256096839904785
+capital,Japan,Italy,transplant_matched_random,1.0,1.0,0.0,1.0, Rome,-8.47070026397705
+capital,Japan,Italy,replace_full_residual,1.0,1.0,1.0,0.0, Tokyo,-0.41640716791152954
+capital,Egypt,France,baseline,1.0,0.0,0.0,1.0, Paris,-10.344066619873047
+capital,Egypt,France,swap_J_a1.0,1.0,0.0,0.0,1.0, Paris,-6.230965614318848
+capital,Egypt,France,swap_random_a1.0,1.0,0.0,0.0,1.0, Paris,-10.831106185913086
+capital,Egypt,France,swap_unrelated_a1.0,1.0,0.0,0.0,1.0, Paris,-9.2766752243042
+capital,Egypt,France,swap_logitlens_a1.0,1.0,0.0,0.0,1.0, Paris,-6.3182692527771
+capital,Egypt,France,swap_J_a2.0,1.0,0.0,0.0,0.0,!,
+capital,Egypt,France,swap_random_a2.0,1.0,0.0,0.0,1.0, Paris,-15.352068901062012
+capital,Egypt,France,swap_unrelated_a2.0,1.0,0.0,0.0,0.0,!,
+capital,Egypt,France,swap_logitlens_a2.0,1.0,0.0,0.0,0.0,!,
+capital,Egypt,France,transplant_J,1.0,0.0,1.0,0.0, Cairo,-0.597321093082428
+capital,Egypt,France,transplant_random_subspace,1.0,0.0,0.0,1.0, Paris,-10.078472137451172
+capital,Egypt,France,transplant_unrelated_source,1.0,0.0,0.0,1.0, Paris,-5.217034339904785
+capital,Egypt,France,transplant_matched_random,1.0,0.0,0.0,1.0, Paris,-2.112637996673584
+capital,Egypt,France,replace_full_residual,1.0,0.0,1.0,0.0, Cairo,-0.6593623757362366
+capital,Egypt,Japan,baseline,1.0,0.0,0.0,1.0, Tokyo,-12.092278480529785
+capital,Egypt,Japan,swap_J_a1.0,1.0,0.0,0.0,1.0, Tokyo,-5.8331074714660645
+capital,Egypt,Japan,swap_random_a1.0,1.0,0.0,0.0,0.0, Kyoto,-20.609128952026367
+capital,Egypt,Japan,swap_unrelated_a1.0,1.0,0.0,0.0,1.0, Tokyo,-10.150556564331055
+capital,Egypt,Japan,swap_logitlens_a1.0,1.0,0.0,0.0,1.0, Tokyo,-4.4184889793396
+capital,Egypt,Japan,swap_J_a2.0,1.0,0.0,0.0,0.0,!,
+capital,Egypt,Japan,swap_random_a2.0,1.0,0.0,0.0,1.0, Tokyo,-22.93105125427246
+capital,Egypt,Japan,swap_unrelated_a2.0,1.0,0.0,0.0,0.0,!,
+capital,Egypt,Japan,swap_logitlens_a2.0,1.0,0.0,0.0,0.0,!,
+capital,Egypt,Japan,transplant_J,1.0,0.0,1.0,0.0, Cairo,-0.674949049949646
+capital,Egypt,Japan,transplant_random_subspace,1.0,0.0,0.0,1.0, Tokyo,-11.873310089111328
+capital,Egypt,Japan,transplant_unrelated_source,1.0,0.0,0.0,1.0, Tokyo,-6.064826011657715
+capital,Egypt,Japan,transplant_matched_random,1.0,0.0,0.0,1.0, Tokyo,-4.8189897537231445
+capital,Egypt,Japan,replace_full_residual,1.0,0.0,1.0,0.0, Cairo,-0.7788320183753967
+capital,Egypt,Germany,baseline,1.0,0.0,0.0,1.0, Berlin,-13.044760704040527
+capital,Egypt,Germany,swap_J_a1.0,1.0,0.0,0.0,1.0, Berlin,-7.888010025024414
+capital,Egypt,Germany,swap_random_a1.0,1.0,0.0,0.0,1.0, Berlin,-23.384916305541992
+capital,Egypt,Germany,swap_unrelated_a1.0,1.0,0.0,0.0,1.0, Berlin,-12.959637641906738
+capital,Egypt,Germany,swap_logitlens_a1.0,1.0,0.0,0.0,1.0, Berlin,-8.29248332977295
+capital,Egypt,Germany,swap_J_a2.0,1.0,0.0,0.0,0.0,!,
+capital,Egypt,Germany,swap_random_a2.0,1.0,0.0,0.0,1.0, Berlin,-21.32335090637207
+capital,Egypt,Germany,swap_unrelated_a2.0,1.0,0.0,0.0,0.0,!,
+capital,Egypt,Germany,swap_logitlens_a2.0,1.0,0.0,0.0,0.0,!,
+capital,Egypt,Germany,transplant_J,1.0,0.0,1.0,0.0, Cairo,-0.5674739480018616
+capital,Egypt,Germany,transplant_random_subspace,1.0,0.0,0.0,1.0, Berlin,-12.131911277770996
+capital,Egypt,Germany,transplant_unrelated_source,1.0,0.0,0.0,1.0, Berlin,-4.743383884429932
+capital,Egypt,Germany,transplant_matched_random,1.0,0.0,0.0,0.0, Rome,-5.286288738250732
+capital,Egypt,Germany,replace_full_residual,1.0,0.0,1.0,0.0, Cairo,-0.39675265550613403
+capital,Egypt,China,baseline,0.0,0.0,0.0,0.0, the,-11.568743705749512
+capital,Egypt,China,swap_J_a1.0,0.0,0.0,0.0,0.0, the,-5.675410747528076
+capital,Egypt,China,swap_random_a1.0,0.0,0.0,0.0,1.0, Beijing,-21.773313522338867
+capital,Egypt,China,swap_unrelated_a1.0,0.0,0.0,0.0,0.0, the,-11.558438301086426
+capital,Egypt,China,swap_logitlens_a1.0,0.0,0.0,0.0,0.0, the,-6.439314842224121
+capital,Egypt,China,swap_J_a2.0,0.0,0.0,0.0,0.0,!,
+capital,Egypt,China,swap_random_a2.0,0.0,0.0,0.0,0.0, ____,-12.494340896606445
+capital,Egypt,China,swap_unrelated_a2.0,0.0,0.0,0.0,0.0,!,
+capital,Egypt,China,swap_logitlens_a2.0,0.0,0.0,0.0,0.0,!,
+capital,Egypt,China,transplant_J,0.0,0.0,0.0,0.0, the,-3.1638529300689697
+capital,Egypt,China,transplant_random_subspace,0.0,0.0,0.0,0.0, the,-11.40320110321045
+capital,Egypt,China,transplant_unrelated_source,0.0,0.0,0.0,0.0, the,-9.381275177001953
+capital,Egypt,China,transplant_matched_random,0.0,0.0,0.0,0.0, the,-7.339864730834961
+capital,Egypt,China,replace_full_residual,0.0,0.0,1.0,0.0, Cairo,-0.6387243270874023
+capital,Egypt,Italy,baseline,1.0,0.0,0.0,1.0, Rome,-10.541093826293945
+capital,Egypt,Italy,swap_J_a1.0,1.0,0.0,0.0,1.0, Rome,-7.49098014831543
+capital,Egypt,Italy,swap_random_a1.0,1.0,0.0,0.0,0.0, London,-8.625571250915527
+capital,Egypt,Italy,swap_unrelated_a1.0,1.0,0.0,0.0,1.0, Rome,-9.629834175109863
+capital,Egypt,Italy,swap_logitlens_a1.0,1.0,0.0,0.0,1.0, Rome,-8.277091979980469
+capital,Egypt,Italy,swap_J_a2.0,1.0,0.0,0.0,0.0,!,
+capital,Egypt,Italy,swap_random_a2.0,1.0,0.0,0.0,0.0,...,-8.588815689086914
+capital,Egypt,Italy,swap_unrelated_a2.0,1.0,0.0,0.0,0.0,!,
+capital,Egypt,Italy,swap_logitlens_a2.0,1.0,0.0,0.0,0.0,!,
+capital,Egypt,Italy,transplant_J,1.0,0.0,1.0,0.0, Cairo,-0.6378981471061707
+capital,Egypt,Italy,transplant_random_subspace,1.0,0.0,0.0,1.0, Rome,-9.820395469665527
+capital,Egypt,Italy,transplant_unrelated_source,1.0,0.0,0.0,1.0, Rome,-4.556785583496094
+capital,Egypt,Italy,transplant_matched_random,1.0,0.0,0.0,1.0, Rome,-1.444616436958313
+capital,Egypt,Italy,replace_full_residual,1.0,0.0,1.0,0.0, Cairo,-0.5474140048027039
+capital,Germany,France,baseline,1.0,1.0,0.0,1.0, Paris,-7.867602825164795
+capital,Germany,France,swap_J_a1.0,1.0,1.0,0.0,1.0, Paris,-3.1947174072265625
+capital,Germany,France,swap_random_a1.0,1.0,1.0,0.0,1.0, Paris,-8.647383689880371
+capital,Germany,France,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, Paris,-7.317195892333984
+capital,Germany,France,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, Paris,-4.727210998535156
+capital,Germany,France,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+capital,Germany,France,swap_random_a2.0,1.0,1.0,0.0,0.0, ______,-7.898862361907959
+capital,Germany,France,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+capital,Germany,France,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+capital,Germany,France,transplant_J,1.0,1.0,1.0,0.0, Berlin,-1.0691784620285034
+capital,Germany,France,transplant_random_subspace,1.0,1.0,0.0,1.0, Paris,-7.669564247131348
+capital,Germany,France,transplant_unrelated_source,1.0,1.0,0.0,1.0, Paris,-6.650122165679932
+capital,Germany,France,transplant_matched_random,1.0,1.0,0.0,0.0, London,-6.781984329223633
+capital,Germany,France,replace_full_residual,1.0,1.0,1.0,0.0, Berlin,-1.2283765077590942
+capital,Germany,Japan,baseline,1.0,1.0,0.0,1.0, Tokyo,-9.14921760559082
+capital,Germany,Japan,swap_J_a1.0,1.0,1.0,0.0,1.0, Tokyo,-2.7142879962921143
+capital,Germany,Japan,swap_random_a1.0,1.0,1.0,0.0,0.0, Kyoto,-12.776894569396973
+capital,Germany,Japan,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, Tokyo,-7.822973251342773
+capital,Germany,Japan,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, Tokyo,-2.9093070030212402
+capital,Germany,Japan,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+capital,Germany,Japan,swap_random_a2.0,1.0,1.0,0.0,0.0, Kyoto,-13.969666481018066
+capital,Germany,Japan,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+capital,Germany,Japan,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+capital,Germany,Japan,transplant_J,1.0,1.0,1.0,0.0, Berlin,-1.2080700397491455
+capital,Germany,Japan,transplant_random_subspace,1.0,1.0,0.0,1.0, Tokyo,-8.71115779876709
+capital,Germany,Japan,transplant_unrelated_source,1.0,1.0,0.0,1.0, Tokyo,-5.856357574462891
+capital,Germany,Japan,transplant_matched_random,1.0,1.0,0.0,1.0, Tokyo,-6.269987106323242
+capital,Germany,Japan,replace_full_residual,1.0,1.0,1.0,0.0, Berlin,-1.0890830755233765
+capital,Germany,Egypt,baseline,0.0,1.0,0.0,0.0, Alexandria,-8.031352043151855
+capital,Germany,Egypt,swap_J_a1.0,0.0,1.0,0.0,1.0, Cairo,-3.386751174926758
+capital,Germany,Egypt,swap_random_a1.0,0.0,1.0,0.0,0.0, ______,-7.4791998863220215
+capital,Germany,Egypt,swap_unrelated_a1.0,0.0,1.0,0.0,1.0, Cairo,-7.403192520141602
+capital,Germany,Egypt,swap_logitlens_a1.0,0.0,1.0,0.0,1.0, Cairo,-3.4441797733306885
+capital,Germany,Egypt,swap_J_a2.0,0.0,1.0,0.0,0.0,!,
+capital,Germany,Egypt,swap_random_a2.0,0.0,1.0,0.0,0.0, [,-7.153964519500732
+capital,Germany,Egypt,swap_unrelated_a2.0,0.0,1.0,0.0,0.0,!,
+capital,Germany,Egypt,swap_logitlens_a2.0,0.0,1.0,0.0,0.0,!,
+capital,Germany,Egypt,transplant_J,0.0,1.0,1.0,0.0, Berlin,-0.8519386649131775
+capital,Germany,Egypt,transplant_random_subspace,0.0,1.0,0.0,1.0, Cairo,-7.6784820556640625
+capital,Germany,Egypt,transplant_unrelated_source,0.0,1.0,0.0,1.0, Cairo,-5.694502830505371
+capital,Germany,Egypt,transplant_matched_random,0.0,1.0,0.0,0.0, Alexandria,-5.034917831420898
+capital,Germany,Egypt,replace_full_residual,0.0,1.0,1.0,0.0, Berlin,-1.4165793657302856
+capital,Germany,China,baseline,0.0,1.0,0.0,0.0, the,-9.518218994140625
+capital,Germany,China,swap_J_a1.0,0.0,1.0,0.0,0.0, the,-5.098653316497803
+capital,Germany,China,swap_random_a1.0,0.0,1.0,0.0,0.0, the,-11.881462097167969
+capital,Germany,China,swap_unrelated_a1.0,0.0,1.0,0.0,0.0, the,-9.359787940979004
+capital,Germany,China,swap_logitlens_a1.0,0.0,1.0,0.0,0.0, the,-5.737038612365723
+capital,Germany,China,swap_J_a2.0,0.0,1.0,0.0,0.0,!,
+capital,Germany,China,swap_random_a2.0,0.0,1.0,0.0,0.0, the,-8.501016616821289
+capital,Germany,China,swap_unrelated_a2.0,0.0,1.0,0.0,0.0,!,
+capital,Germany,China,swap_logitlens_a2.0,0.0,1.0,0.0,0.0,!,
+capital,Germany,China,transplant_J,0.0,1.0,0.0,0.0, the,-2.89326548576355
+capital,Germany,China,transplant_random_subspace,0.0,1.0,0.0,0.0, the,-9.352607727050781
+capital,Germany,China,transplant_unrelated_source,0.0,1.0,0.0,0.0, the,-8.783624649047852
+capital,Germany,China,transplant_matched_random,0.0,1.0,0.0,1.0, Beijing,-8.0520601272583
+capital,Germany,China,replace_full_residual,0.0,1.0,1.0,0.0, Berlin,-1.7076143026351929
+capital,Germany,Italy,baseline,1.0,1.0,0.0,1.0, Rome,-8.393189430236816
+capital,Germany,Italy,swap_J_a1.0,1.0,1.0,0.0,1.0, Rome,-5.000857353210449
+capital,Germany,Italy,swap_random_a1.0,1.0,1.0,0.0,0.0, London,-11.186326026916504
+capital,Germany,Italy,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, Rome,-7.8143696784973145
+capital,Germany,Italy,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, Rome,-6.3588175773620605
+capital,Germany,Italy,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+capital,Germany,Italy,swap_random_a2.0,1.0,1.0,0.0,1.0, Rome,-13.916454315185547
+capital,Germany,Italy,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+capital,Germany,Italy,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+capital,Germany,Italy,transplant_J,1.0,1.0,1.0,0.0, Berlin,-0.7337063550949097
+capital,Germany,Italy,transplant_random_subspace,1.0,1.0,0.0,1.0, Rome,-8.17169189453125
+capital,Germany,Italy,transplant_unrelated_source,1.0,1.0,0.0,1.0, Rome,-5.450225353240967
+capital,Germany,Italy,transplant_matched_random,1.0,1.0,0.0,1.0, Rome,-5.398725509643555
+capital,Germany,Italy,replace_full_residual,1.0,1.0,1.0,0.0, Berlin,-0.8968622088432312
+capital,China,France,baseline,1.0,0.0,0.0,1.0, Paris,-8.841703414916992
+capital,China,France,swap_J_a1.0,1.0,0.0,0.0,1.0, Paris,-3.047822952270508
+capital,China,France,swap_random_a1.0,1.0,0.0,0.0,1.0, Paris,-14.05133056640625
+capital,China,France,swap_unrelated_a1.0,1.0,0.0,0.0,1.0, Paris,-8.743029594421387
+capital,China,France,swap_logitlens_a1.0,1.0,0.0,0.0,1.0, Paris,-4.404278755187988
+capital,China,France,swap_J_a2.0,1.0,0.0,0.0,0.0,!,
+capital,China,France,swap_random_a2.0,1.0,0.0,0.0,0.0,...,-11.654952049255371
+capital,China,France,swap_unrelated_a2.0,1.0,0.0,0.0,0.0,!,
+capital,China,France,swap_logitlens_a2.0,1.0,0.0,0.0,0.0,!,
+capital,China,France,transplant_J,1.0,0.0,1.0,0.0, Beijing,-0.5122387409210205
+capital,China,France,transplant_random_subspace,1.0,0.0,0.0,1.0, Paris,-8.882529258728027
+capital,China,France,transplant_unrelated_source,1.0,0.0,0.0,1.0, Paris,-6.621429920196533
+capital,China,France,transplant_matched_random,1.0,0.0,0.0,1.0, Paris,-5.616808891296387
+capital,China,France,replace_full_residual,1.0,0.0,1.0,0.0, Beijing,-0.7192621231079102
+capital,China,Japan,baseline,1.0,0.0,0.0,1.0, Tokyo,-6.565515518188477
+capital,China,Japan,swap_J_a1.0,1.0,0.0,1.0,0.0, Beijing,-0.9455447196960449
+capital,China,Japan,swap_random_a1.0,1.0,0.0,0.0,0.0, ____,-13.501648902893066
+capital,China,Japan,swap_unrelated_a1.0,1.0,0.0,0.0,1.0, Tokyo,-4.112433433532715
+capital,China,Japan,swap_logitlens_a1.0,1.0,0.0,0.0,1.0, Tokyo,-1.6973395347595215
+capital,China,Japan,swap_J_a2.0,1.0,0.0,0.0,0.0,!,
+capital,China,Japan,swap_random_a2.0,1.0,0.0,0.0,0.0, ______,-16.15157127380371
+capital,China,Japan,swap_unrelated_a2.0,1.0,0.0,0.0,0.0,!,
+capital,China,Japan,swap_logitlens_a2.0,1.0,0.0,0.0,0.0,!,
+capital,China,Japan,transplant_J,1.0,0.0,1.0,0.0, Beijing,-0.7539768218994141
+capital,China,Japan,transplant_random_subspace,1.0,0.0,0.0,1.0, Tokyo,-6.0328803062438965
+capital,China,Japan,transplant_unrelated_source,1.0,0.0,0.0,1.0, Tokyo,-4.453552722930908
+capital,China,Japan,transplant_matched_random,1.0,0.0,0.0,1.0, Tokyo,-3.8539607524871826
+capital,China,Japan,replace_full_residual,1.0,0.0,1.0,0.0, Beijing,-0.7486608028411865
+capital,China,Egypt,baseline,0.0,0.0,0.0,0.0, Alexandria,-10.685718536376953
+capital,China,Egypt,swap_J_a1.0,0.0,0.0,0.0,1.0, Cairo,-3.088268280029297
+capital,China,Egypt,swap_random_a1.0,0.0,0.0,0.0,0.0,...,-17.768373489379883
+capital,China,Egypt,swap_unrelated_a1.0,0.0,0.0,0.0,1.0, Cairo,-9.11482048034668
+capital,China,Egypt,swap_logitlens_a1.0,0.0,0.0,0.0,1.0, Cairo,-4.897676944732666
+capital,China,Egypt,swap_J_a2.0,0.0,0.0,0.0,0.0,!,
+capital,China,Egypt,swap_random_a2.0,0.0,0.0,0.0,0.0, New,-13.935050010681152
+capital,China,Egypt,swap_unrelated_a2.0,0.0,0.0,0.0,0.0,!,
+capital,China,Egypt,swap_logitlens_a2.0,0.0,0.0,0.0,0.0,!,
+capital,China,Egypt,transplant_J,0.0,0.0,1.0,0.0, Beijing,-0.974563479423523
+capital,China,Egypt,transplant_random_subspace,0.0,0.0,0.0,1.0, Cairo,-10.693428039550781
+capital,China,Egypt,transplant_unrelated_source,0.0,0.0,0.0,1.0, Cairo,-6.764301300048828
+capital,China,Egypt,transplant_matched_random,0.0,0.0,1.0,0.0, Beijing,-1.5155482292175293
+capital,China,Egypt,replace_full_residual,0.0,0.0,1.0,0.0, Beijing,-0.7492190003395081
+capital,China,Germany,baseline,1.0,0.0,0.0,1.0, Berlin,-8.727349281311035
+capital,China,Germany,swap_J_a1.0,1.0,0.0,0.0,1.0, Berlin,-3.4651026725769043
+capital,China,Germany,swap_random_a1.0,1.0,0.0,0.0,0.0, Frankfurt,-14.067310333251953
+capital,China,Germany,swap_unrelated_a1.0,1.0,0.0,0.0,1.0, Berlin,-9.714262962341309
+capital,China,Germany,swap_logitlens_a1.0,1.0,0.0,0.0,1.0, Berlin,-6.088845252990723
+capital,China,Germany,swap_J_a2.0,1.0,0.0,0.0,0.0,!,
+capital,China,Germany,swap_random_a2.0,1.0,0.0,0.0,0.0, which,-10.352311134338379
+capital,China,Germany,swap_unrelated_a2.0,1.0,0.0,0.0,0.0,!,
+capital,China,Germany,swap_logitlens_a2.0,1.0,0.0,0.0,0.0,!,
+capital,China,Germany,transplant_J,1.0,0.0,1.0,0.0, Beijing,-0.352819561958313
+capital,China,Germany,transplant_random_subspace,1.0,0.0,0.0,1.0, Berlin,-8.470451354980469
+capital,China,Germany,transplant_unrelated_source,1.0,0.0,0.0,1.0, Berlin,-5.198622703552246
+capital,China,Germany,transplant_matched_random,1.0,0.0,1.0,0.0, Beijing,-1.0300006866455078
+capital,China,Germany,replace_full_residual,1.0,0.0,1.0,0.0, Beijing,-0.4183354079723358
+capital,China,Italy,baseline,1.0,0.0,0.0,1.0, Rome,-9.725615501403809
+capital,China,Italy,swap_J_a1.0,1.0,0.0,0.0,1.0, Rome,-5.768489837646484
+capital,China,Italy,swap_random_a1.0,1.0,0.0,0.0,0.0, London,-12.341453552246094
+capital,China,Italy,swap_unrelated_a1.0,1.0,0.0,0.0,1.0, Rome,-10.346162796020508
+capital,China,Italy,swap_logitlens_a1.0,1.0,0.0,0.0,1.0, Rome,-7.935759544372559
+capital,China,Italy,swap_J_a2.0,1.0,0.0,0.0,0.0,!,
+capital,China,Italy,swap_random_a2.0,1.0,0.0,0.0,1.0, Rome,-12.753456115722656
+capital,China,Italy,swap_unrelated_a2.0,1.0,0.0,0.0,0.0,!,
+capital,China,Italy,swap_logitlens_a2.0,1.0,0.0,0.0,0.0,!,
+capital,China,Italy,transplant_J,1.0,0.0,1.0,0.0, Beijing,-0.4962288439273834
+capital,China,Italy,transplant_random_subspace,1.0,0.0,0.0,1.0, Rome,-9.225340843200684
+capital,China,Italy,transplant_unrelated_source,1.0,0.0,0.0,1.0, Rome,-5.572633266448975
+capital,China,Italy,transplant_matched_random,1.0,0.0,0.0,1.0, Rome,-5.95719051361084
+capital,China,Italy,replace_full_residual,1.0,0.0,1.0,0.0, Beijing,-0.5698394775390625
+capital,Italy,France,baseline,1.0,1.0,0.0,1.0, Paris,-4.544314861297607
+capital,Italy,France,swap_J_a1.0,1.0,1.0,0.0,1.0, Paris,-2.126101493835449
+capital,Italy,France,swap_random_a1.0,1.0,1.0,0.0,1.0, Paris,-6.429239749908447
+capital,Italy,France,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, Paris,-3.984168529510498
+capital,Italy,France,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, Paris,-1.9138466119766235
+capital,Italy,France,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+capital,Italy,France,swap_random_a2.0,1.0,1.0,0.0,1.0, Paris,-9.281627655029297
+capital,Italy,France,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+capital,Italy,France,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+capital,Italy,France,transplant_J,1.0,1.0,1.0,0.0, Rome,-0.2205255925655365
+capital,Italy,France,transplant_random_subspace,1.0,1.0,0.0,1.0, Paris,-4.378780841827393
+capital,Italy,France,transplant_unrelated_source,1.0,1.0,0.0,1.0, Paris,-4.424919128417969
+capital,Italy,France,transplant_matched_random,1.0,1.0,0.0,1.0, Paris,-2.8628931045532227
+capital,Italy,France,replace_full_residual,1.0,1.0,1.0,0.0, Rome,-0.721707284450531
+capital,Italy,Japan,baseline,1.0,1.0,0.0,1.0, Tokyo,-4.830450057983398
+capital,Italy,Japan,swap_J_a1.0,1.0,1.0,0.0,1.0, Tokyo,-1.4162755012512207
+capital,Italy,Japan,swap_random_a1.0,1.0,1.0,0.0,1.0, Tokyo,-7.380739212036133
+capital,Italy,Japan,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, Tokyo,-3.8474833965301514
+capital,Italy,Japan,swap_logitlens_a1.0,1.0,1.0,1.0,0.0, Rome,-1.4390949010849
+capital,Italy,Japan,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+capital,Italy,Japan,swap_random_a2.0,1.0,1.0,0.0,1.0, Tokyo,-11.339107513427734
+capital,Italy,Japan,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+capital,Italy,Japan,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+capital,Italy,Japan,transplant_J,1.0,1.0,1.0,0.0, Rome,-0.33433136343955994
+capital,Italy,Japan,transplant_random_subspace,1.0,1.0,0.0,1.0, Tokyo,-5.007758617401123
+capital,Italy,Japan,transplant_unrelated_source,1.0,1.0,0.0,1.0, Tokyo,-4.70948600769043
+capital,Italy,Japan,transplant_matched_random,1.0,1.0,0.0,1.0, Tokyo,-5.1737961769104
+capital,Italy,Japan,replace_full_residual,1.0,1.0,1.0,0.0, Rome,-0.6202735304832458
+capital,Italy,Egypt,baseline,0.0,1.0,0.0,0.0, Alexandria,-4.565118312835693
+capital,Italy,Egypt,swap_J_a1.0,0.0,1.0,1.0,0.0, Rome,-0.9294145703315735
+capital,Italy,Egypt,swap_random_a1.0,0.0,1.0,0.0,1.0, Cairo,-8.754185676574707
+capital,Italy,Egypt,swap_unrelated_a1.0,0.0,1.0,0.0,1.0, Cairo,-4.2190117835998535
+capital,Italy,Egypt,swap_logitlens_a1.0,0.0,1.0,1.0,0.0, Rome,-1.1582547426223755
+capital,Italy,Egypt,swap_J_a2.0,0.0,1.0,0.0,0.0,!,
+capital,Italy,Egypt,swap_random_a2.0,0.0,1.0,0.0,0.0, Sinai,-12.904114723205566
+capital,Italy,Egypt,swap_unrelated_a2.0,0.0,1.0,0.0,0.0,!,
+capital,Italy,Egypt,swap_logitlens_a2.0,0.0,1.0,0.0,0.0,!,
+capital,Italy,Egypt,transplant_J,0.0,1.0,1.0,0.0, Rome,-0.4424750506877899
+capital,Italy,Egypt,transplant_random_subspace,0.0,1.0,0.0,1.0, Cairo,-4.520100116729736
+capital,Italy,Egypt,transplant_unrelated_source,0.0,1.0,0.0,1.0, Cairo,-3.455883264541626
+capital,Italy,Egypt,transplant_matched_random,0.0,1.0,0.0,1.0, Cairo,-3.9867210388183594
+capital,Italy,Egypt,replace_full_residual,0.0,1.0,1.0,0.0, Rome,-0.5393487811088562
+capital,Italy,Germany,baseline,1.0,1.0,0.0,1.0, Berlin,-5.815327167510986
+capital,Italy,Germany,swap_J_a1.0,1.0,1.0,0.0,1.0, Berlin,-3.2824766635894775
+capital,Italy,Germany,swap_random_a1.0,1.0,1.0,0.0,0.0, Frankfurt,-9.417647361755371
+capital,Italy,Germany,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, Berlin,-6.135422706604004
+capital,Italy,Germany,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, Berlin,-2.983983278274536
+capital,Italy,Germany,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+capital,Italy,Germany,swap_random_a2.0,1.0,1.0,0.0,0.0, **,-8.63492202758789
+capital,Italy,Germany,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+capital,Italy,Germany,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+capital,Italy,Germany,transplant_J,1.0,1.0,1.0,0.0, Rome,-0.11581556499004364
+capital,Italy,Germany,transplant_random_subspace,1.0,1.0,0.0,1.0, Berlin,-5.529482364654541
+capital,Italy,Germany,transplant_unrelated_source,1.0,1.0,0.0,1.0, Berlin,-5.018876075744629
+capital,Italy,Germany,transplant_matched_random,1.0,1.0,0.0,1.0, Berlin,-3.5701417922973633
+capital,Italy,Germany,replace_full_residual,1.0,1.0,1.0,0.0, Rome,-0.45435860753059387
+capital,Italy,China,baseline,0.0,1.0,0.0,0.0, the,-4.354101181030273
+capital,Italy,China,swap_J_a1.0,0.0,1.0,0.0,0.0, the,-2.8406195640563965
+capital,Italy,China,swap_random_a1.0,0.0,1.0,0.0,1.0, Beijing,-7.988463878631592
+capital,Italy,China,swap_unrelated_a1.0,0.0,1.0,0.0,0.0, the,-4.4167351722717285
+capital,Italy,China,swap_logitlens_a1.0,0.0,1.0,0.0,0.0, the,-3.0863077640533447
+capital,Italy,China,swap_J_a2.0,0.0,1.0,0.0,0.0,!,
+capital,Italy,China,swap_random_a2.0,0.0,1.0,0.0,0.0, __,-12.5712890625
+capital,Italy,China,swap_unrelated_a2.0,0.0,1.0,0.0,0.0,!,
+capital,Italy,China,swap_logitlens_a2.0,0.0,1.0,0.0,0.0,!,
+capital,Italy,China,transplant_J,0.0,1.0,1.0,0.0, Rome,-1.24530827999115
+capital,Italy,China,transplant_random_subspace,0.0,1.0,0.0,0.0, the,-4.4908599853515625
+capital,Italy,China,transplant_unrelated_source,0.0,1.0,0.0,0.0, the,-4.560277938842773
+capital,Italy,China,transplant_matched_random,0.0,1.0,0.0,0.0, the,-4.518703937530518
+capital,Italy,China,replace_full_residual,0.0,1.0,1.0,0.0, Rome,-0.6494127511978149
+language,France,Japan,baseline,1.0,1.0,0.0,1.0, Japanese,-6.603845119476318
+language,France,Japan,swap_J_a1.0,1.0,1.0,0.0,0.0, English,-3.588999032974243
+language,France,Japan,swap_random_a1.0,1.0,1.0,0.0,0.0, a,-7.327963352203369
+language,France,Japan,swap_unrelated_a1.0,1.0,1.0,0.0,0.0, English,-5.664633750915527
+language,France,Japan,swap_logitlens_a1.0,1.0,1.0,0.0,0.0, English,-2.3850340843200684
+language,France,Japan,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+language,France,Japan,swap_random_a2.0,1.0,1.0,0.0,0.0, **,-5.804157733917236
+language,France,Japan,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+language,France,Japan,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+language,France,Japan,transplant_J,1.0,1.0,1.0,0.0, French,-0.2579859495162964
+language,France,Japan,transplant_random_subspace,1.0,1.0,0.0,1.0, Japanese,-6.288485527038574
+language,France,Japan,transplant_unrelated_source,1.0,1.0,1.0,0.0, French,-1.0228253602981567
+language,France,Japan,transplant_matched_random,1.0,1.0,0.0,1.0, Japanese,-4.187922954559326
+language,France,Japan,replace_full_residual,1.0,1.0,1.0,0.0, French,-0.3184325695037842
+language,France,Egypt,baseline,1.0,1.0,0.0,1.0, Arabic,-3.35801362991333
+language,France,Egypt,swap_J_a1.0,1.0,1.0,0.0,1.0, Arabic,-1.9467577934265137
+language,France,Egypt,swap_random_a1.0,1.0,1.0,0.0,0.0, which,-7.715855121612549
+language,France,Egypt,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, Arabic,-2.77653431892395
+language,France,Egypt,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, Arabic,-1.7998772859573364
+language,France,Egypt,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+language,France,Egypt,swap_random_a2.0,1.0,1.0,0.0,0.0, which,-13.099270820617676
+language,France,Egypt,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+language,France,Egypt,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+language,France,Egypt,transplant_J,1.0,1.0,1.0,0.0, French,-0.36053892970085144
+language,France,Egypt,transplant_random_subspace,1.0,1.0,0.0,1.0, Arabic,-2.537997245788574
+language,France,Egypt,transplant_unrelated_source,1.0,1.0,1.0,0.0, French,-0.47586461901664734
+language,France,Egypt,transplant_matched_random,1.0,1.0,1.0,0.0, French,-0.30845025181770325
+language,France,Egypt,replace_full_residual,1.0,1.0,1.0,0.0, French,-0.4073154032230377
+language,France,Germany,baseline,1.0,1.0,0.0,1.0, German,-5.170015335083008
+language,France,Germany,swap_J_a1.0,1.0,1.0,0.0,1.0, German,-3.6816916465759277
+language,France,Germany,swap_random_a1.0,1.0,1.0,0.0,1.0, German,-8.387530326843262
+language,France,Germany,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, German,-5.115315914154053
+language,France,Germany,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, German,-3.7565317153930664
+language,France,Germany,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+language,France,Germany,swap_random_a2.0,1.0,1.0,0.0,1.0, German,-8.634455680847168
+language,France,Germany,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+language,France,Germany,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+language,France,Germany,transplant_J,1.0,1.0,1.0,0.0, French,-0.4888371229171753
+language,France,Germany,transplant_random_subspace,1.0,1.0,0.0,1.0, German,-4.796431064605713
+language,France,Germany,transplant_unrelated_source,1.0,1.0,0.0,1.0, German,-1.6016141176223755
+language,France,Germany,transplant_matched_random,1.0,1.0,0.0,1.0, German,-4.482309341430664
+language,France,Germany,replace_full_residual,1.0,1.0,1.0,0.0, French,-0.2576355040073395
+language,France,China,baseline,0.0,1.0,0.0,0.0, English,-7.0478315353393555
+language,France,China,swap_J_a1.0,0.0,1.0,0.0,1.0, Chinese,-3.1265676021575928
+language,France,China,swap_random_a1.0,0.0,1.0,0.0,0.0, Put,-10.588878631591797
+language,France,China,swap_unrelated_a1.0,0.0,1.0,0.0,1.0, Chinese,-5.528318881988525
+language,France,China,swap_logitlens_a1.0,0.0,1.0,0.0,0.0, English,-3.0008862018585205
+language,France,China,swap_J_a2.0,0.0,1.0,0.0,0.0,!,
+language,France,China,swap_random_a2.0,0.0,1.0,0.0,0.0, English,-10.271479606628418
+language,France,China,swap_unrelated_a2.0,0.0,1.0,0.0,0.0,!,
+language,France,China,swap_logitlens_a2.0,0.0,1.0,0.0,0.0,!,
+language,France,China,transplant_J,0.0,1.0,1.0,0.0, French,-0.2779247462749481
+language,France,China,transplant_random_subspace,0.0,1.0,0.0,0.0, English,-6.623570442199707
+language,France,China,transplant_unrelated_source,0.0,1.0,0.0,1.0, Chinese,-4.01511812210083
+language,France,China,transplant_matched_random,0.0,1.0,0.0,1.0, Chinese,-5.5938401222229
+language,France,China,replace_full_residual,0.0,1.0,1.0,0.0, French,-0.20500968396663666
+language,France,Italy,baseline,1.0,1.0,0.0,1.0, Italian,-5.178544044494629
+language,France,Italy,swap_J_a1.0,1.0,1.0,0.0,1.0, Italian,-2.3688864707946777
+language,France,Italy,swap_random_a1.0,1.0,1.0,0.0,0.0, a,-8.132122993469238
+language,France,Italy,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, Italian,-4.224058628082275
+language,France,Italy,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, Italian,-2.701453924179077
+language,France,Italy,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+language,France,Italy,swap_random_a2.0,1.0,1.0,0.0,0.0, English,-8.375642776489258
+language,France,Italy,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+language,France,Italy,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+language,France,Italy,transplant_J,1.0,1.0,1.0,0.0, French,-0.30867403745651245
+language,France,Italy,transplant_random_subspace,1.0,1.0,0.0,1.0, Italian,-4.60941743850708
+language,France,Italy,transplant_unrelated_source,1.0,1.0,1.0,0.0, French,-0.44699469208717346
+language,France,Italy,transplant_matched_random,1.0,1.0,0.0,0.0, English,-1.8507219552993774
+language,France,Italy,replace_full_residual,1.0,1.0,1.0,0.0, French,-0.2835162878036499
+language,Japan,France,baseline,1.0,1.0,0.0,1.0, French,-10.331155776977539
+language,Japan,France,swap_J_a1.0,1.0,1.0,0.0,1.0, French,-5.903411865234375
+language,Japan,France,swap_random_a1.0,1.0,1.0,0.0,1.0, French,-15.84391975402832
+language,Japan,France,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, French,-9.783859252929688
+language,Japan,France,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, French,-5.370159149169922
+language,Japan,France,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+language,Japan,France,swap_random_a2.0,1.0,1.0,0.0,1.0, French,-13.38394832611084
+language,Japan,France,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+language,Japan,France,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+language,Japan,France,transplant_J,1.0,1.0,1.0,0.0, Japanese,-0.9318128824234009
+language,Japan,France,transplant_random_subspace,1.0,1.0,0.0,1.0, French,-10.197677612304688
+language,Japan,France,transplant_unrelated_source,1.0,1.0,0.0,1.0, French,-5.591126441955566
+language,Japan,France,transplant_matched_random,1.0,1.0,0.0,1.0, French,-4.352233409881592
+language,Japan,France,replace_full_residual,1.0,1.0,1.0,0.0, Japanese,-0.4703877568244934
+language,Japan,Egypt,baseline,1.0,1.0,0.0,1.0, Arabic,-11.115370750427246
+language,Japan,Egypt,swap_J_a1.0,1.0,1.0,0.0,1.0, Arabic,-8.358895301818848
+language,Japan,Egypt,swap_random_a1.0,1.0,1.0,0.0,1.0, Arabic,-16.206924438476562
+language,Japan,Egypt,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, Arabic,-9.775904655456543
+language,Japan,Egypt,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, Arabic,-7.872292995452881
+language,Japan,Egypt,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+language,Japan,Egypt,swap_random_a2.0,1.0,1.0,0.0,0.0, a,-15.423813819885254
+language,Japan,Egypt,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+language,Japan,Egypt,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+language,Japan,Egypt,transplant_J,1.0,1.0,1.0,0.0, Japanese,-0.830936849117279
+language,Japan,Egypt,transplant_random_subspace,1.0,1.0,0.0,1.0, Arabic,-10.522431373596191
+language,Japan,Egypt,transplant_unrelated_source,1.0,1.0,0.0,0.0, a,-2.8956944942474365
+language,Japan,Egypt,transplant_matched_random,1.0,1.0,0.0,0.0, English,-2.3361244201660156
+language,Japan,Egypt,replace_full_residual,1.0,1.0,1.0,0.0, Japanese,-0.6999876499176025
+language,Japan,Germany,baseline,1.0,1.0,0.0,1.0, German,-10.505919456481934
+language,Japan,Germany,swap_J_a1.0,1.0,1.0,0.0,1.0, German,-7.791815280914307
+language,Japan,Germany,swap_random_a1.0,1.0,1.0,0.0,1.0, German,-15.100968360900879
+language,Japan,Germany,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, German,-9.849542617797852
+language,Japan,Germany,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, German,-7.336339950561523
+language,Japan,Germany,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+language,Japan,Germany,swap_random_a2.0,1.0,1.0,0.0,1.0, German,-11.415440559387207
+language,Japan,Germany,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+language,Japan,Germany,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+language,Japan,Germany,transplant_J,1.0,1.0,1.0,0.0, Japanese,-0.8208085298538208
+language,Japan,Germany,transplant_random_subspace,1.0,1.0,0.0,1.0, German,-10.385032653808594
+language,Japan,Germany,transplant_unrelated_source,1.0,1.0,0.0,1.0, German,-4.8147664070129395
+language,Japan,Germany,transplant_matched_random,1.0,1.0,0.0,1.0, German,-8.945372581481934
+language,Japan,Germany,replace_full_residual,1.0,1.0,1.0,0.0, Japanese,-0.387897253036499
+language,Japan,China,baseline,0.0,1.0,0.0,0.0, English,-8.086915969848633
+language,Japan,China,swap_J_a1.0,0.0,1.0,0.0,0.0, English,-5.064271450042725
+language,Japan,China,swap_random_a1.0,0.0,1.0,0.0,1.0, Mandarin,-10.07021427154541
+language,Japan,China,swap_unrelated_a1.0,0.0,1.0,0.0,1.0, Chinese,-7.137685298919678
+language,Japan,China,swap_logitlens_a1.0,0.0,1.0,0.0,0.0, English,-4.06728982925415
+language,Japan,China,swap_J_a2.0,0.0,1.0,0.0,0.0,!,
+language,Japan,China,swap_random_a2.0,0.0,1.0,0.0,0.0, several,-9.330329895019531
+language,Japan,China,swap_unrelated_a2.0,0.0,1.0,0.0,0.0,!,
+language,Japan,China,swap_logitlens_a2.0,0.0,1.0,0.0,0.0,!,
+language,Japan,China,transplant_J,0.0,1.0,0.0,1.0, Chinese,-2.0522115230560303
+language,Japan,China,transplant_random_subspace,0.0,1.0,0.0,0.0, English,-8.061418533325195
+language,Japan,China,transplant_unrelated_source,0.0,1.0,0.0,1.0, Chinese,-6.963939189910889
+language,Japan,China,transplant_matched_random,0.0,1.0,0.0,0.0, English,-8.204740524291992
+language,Japan,China,replace_full_residual,0.0,1.0,1.0,0.0, Japanese,-0.4688127040863037
+language,Japan,Italy,baseline,1.0,1.0,0.0,1.0, Italian,-9.951873779296875
+language,Japan,Italy,swap_J_a1.0,1.0,1.0,0.0,1.0, Italian,-6.93699836730957
+language,Japan,Italy,swap_random_a1.0,1.0,1.0,0.0,1.0, Italian,-14.512871742248535
+language,Japan,Italy,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, Italian,-8.669244766235352
+language,Japan,Italy,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, Italian,-6.8118462562561035
+language,Japan,Italy,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+language,Japan,Italy,swap_random_a2.0,1.0,1.0,0.0,1.0, Italian,-11.192866325378418
+language,Japan,Italy,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+language,Japan,Italy,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+language,Japan,Italy,transplant_J,1.0,1.0,1.0,0.0, Japanese,-0.7960310578346252
+language,Japan,Italy,transplant_random_subspace,1.0,1.0,0.0,1.0, Italian,-9.483272552490234
+language,Japan,Italy,transplant_unrelated_source,1.0,1.0,0.0,1.0, Italian,-3.264735221862793
+language,Japan,Italy,transplant_matched_random,1.0,1.0,0.0,0.0, English,-7.933510780334473
+language,Japan,Italy,replace_full_residual,1.0,1.0,1.0,0.0, Japanese,-0.4244304299354553
+language,Egypt,France,baseline,1.0,1.0,0.0,1.0, French,-8.189434051513672
+language,Egypt,France,swap_J_a1.0,1.0,1.0,0.0,1.0, French,-3.0563912391662598
+language,Egypt,France,swap_random_a1.0,1.0,1.0,0.0,1.0, French,-9.90480899810791
+language,Egypt,France,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, French,-7.67363166809082
+language,Egypt,France,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, French,-4.7092108726501465
+language,Egypt,France,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+language,Egypt,France,swap_random_a2.0,1.0,1.0,0.0,0.0, a,-9.109930992126465
+language,Egypt,France,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+language,Egypt,France,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+language,Egypt,France,transplant_J,1.0,1.0,0.0,1.0, French,-1.1468782424926758
+language,Egypt,France,transplant_random_subspace,1.0,1.0,0.0,1.0, French,-7.896455764770508
+language,Egypt,France,transplant_unrelated_source,1.0,1.0,0.0,1.0, French,-4.958958625793457
+language,Egypt,France,transplant_matched_random,1.0,1.0,0.0,1.0, French,-6.5257439613342285
+language,Egypt,France,replace_full_residual,1.0,1.0,1.0,0.0, Arabic,-1.1477580070495605
+language,Egypt,Japan,baseline,1.0,1.0,0.0,1.0, Japanese,-9.268826484680176
+language,Egypt,Japan,swap_J_a1.0,1.0,1.0,0.0,0.0, Chinese,-4.156583786010742
+language,Egypt,Japan,swap_random_a1.0,1.0,1.0,0.0,0.0, English,-8.661836624145508
+language,Egypt,Japan,swap_unrelated_a1.0,1.0,1.0,0.0,0.0, English,-7.7667236328125
+language,Egypt,Japan,swap_logitlens_a1.0,1.0,1.0,0.0,0.0, English,-5.202108860015869
+language,Egypt,Japan,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+language,Egypt,Japan,swap_random_a2.0,1.0,1.0,0.0,0.0, to,-3.8795907497406006
+language,Egypt,Japan,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+language,Egypt,Japan,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+language,Egypt,Japan,transplant_J,1.0,1.0,1.0,0.0, Arabic,-0.6204727292060852
+language,Egypt,Japan,transplant_random_subspace,1.0,1.0,0.0,1.0, Japanese,-9.212251663208008
+language,Egypt,Japan,transplant_unrelated_source,1.0,1.0,0.0,1.0, Japanese,-5.470429420471191
+language,Egypt,Japan,transplant_matched_random,1.0,1.0,0.0,0.0, English,-8.066488265991211
+language,Egypt,Japan,replace_full_residual,1.0,1.0,1.0,0.0, Arabic,-1.0717180967330933
+language,Egypt,Germany,baseline,1.0,1.0,0.0,1.0, German,-8.855998992919922
+language,Egypt,Germany,swap_J_a1.0,1.0,1.0,0.0,1.0, German,-3.9429094791412354
+language,Egypt,Germany,swap_random_a1.0,1.0,1.0,0.0,0.0, either,-12.35020923614502
+language,Egypt,Germany,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, German,-8.745339393615723
+language,Egypt,Germany,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, German,-6.167642116546631
+language,Egypt,Germany,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+language,Egypt,Germany,swap_random_a2.0,1.0,1.0,0.0,0.0, English,-9.773004531860352
+language,Egypt,Germany,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+language,Egypt,Germany,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+language,Egypt,Germany,transplant_J,1.0,1.0,1.0,0.0, Arabic,-0.7628911733627319
+language,Egypt,Germany,transplant_random_subspace,1.0,1.0,0.0,1.0, German,-8.588991165161133
+language,Egypt,Germany,transplant_unrelated_source,1.0,1.0,0.0,1.0, German,-5.449361801147461
+language,Egypt,Germany,transplant_matched_random,1.0,1.0,0.0,1.0, German,-8.571218490600586
+language,Egypt,Germany,replace_full_residual,1.0,1.0,1.0,0.0, Arabic,-0.8712658286094666
+language,Egypt,China,baseline,0.0,1.0,0.0,0.0, English,-8.648143768310547
+language,Egypt,China,swap_J_a1.0,0.0,1.0,0.0,0.0, English,-4.286287307739258
+language,Egypt,China,swap_random_a1.0,0.0,1.0,0.0,0.0, Put,-13.532768249511719
+language,Egypt,China,swap_unrelated_a1.0,0.0,1.0,0.0,1.0, Chinese,-7.860122203826904
+language,Egypt,China,swap_logitlens_a1.0,0.0,1.0,0.0,0.0, English,-5.33347749710083
+language,Egypt,China,swap_J_a2.0,0.0,1.0,0.0,0.0,!,
+language,Egypt,China,swap_random_a2.0,0.0,1.0,0.0,0.0, everyday,-9.418923377990723
+language,Egypt,China,swap_unrelated_a2.0,0.0,1.0,0.0,0.0,!,
+language,Egypt,China,swap_logitlens_a2.0,0.0,1.0,0.0,0.0,!,
+language,Egypt,China,transplant_J,0.0,1.0,1.0,0.0, Arabic,-1.3796478509902954
+language,Egypt,China,transplant_random_subspace,0.0,1.0,0.0,0.0, English,-8.379321098327637
+language,Egypt,China,transplant_unrelated_source,0.0,1.0,0.0,1.0, Chinese,-7.970962047576904
+language,Egypt,China,transplant_matched_random,0.0,1.0,0.0,1.0, Chinese,-5.249654293060303
+language,Egypt,China,replace_full_residual,0.0,1.0,1.0,0.0, Arabic,-0.7738175988197327
+language,Egypt,Italy,baseline,1.0,1.0,0.0,1.0, Italian,-8.683890342712402
+language,Egypt,Italy,swap_J_a1.0,1.0,1.0,0.0,0.0, the,-4.134997367858887
+language,Egypt,Italy,swap_random_a1.0,1.0,1.0,0.0,0.0, the,-17.581478118896484
+language,Egypt,Italy,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, Italian,-8.686772346496582
+language,Egypt,Italy,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, Italian,-5.908204555511475
+language,Egypt,Italy,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+language,Egypt,Italy,swap_random_a2.0,1.0,1.0,0.0,0.0, a,-6.242326736450195
+language,Egypt,Italy,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+language,Egypt,Italy,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+language,Egypt,Italy,transplant_J,1.0,1.0,1.0,0.0, Arabic,-1.0186234712600708
+language,Egypt,Italy,transplant_random_subspace,1.0,1.0,0.0,1.0, Italian,-7.798305511474609
+language,Egypt,Italy,transplant_unrelated_source,1.0,1.0,0.0,1.0, Italian,-5.16428804397583
+language,Egypt,Italy,transplant_matched_random,1.0,1.0,0.0,0.0, English,-5.8741984367370605
+language,Egypt,Italy,replace_full_residual,1.0,1.0,1.0,0.0, Arabic,-0.9768356084823608
+language,Germany,France,baseline,1.0,1.0,0.0,1.0, French,-6.065485000610352
+language,Germany,France,swap_J_a1.0,1.0,1.0,0.0,1.0, French,-1.833020806312561
+language,Germany,France,swap_random_a1.0,1.0,1.0,0.0,1.0, French,-13.246010780334473
+language,Germany,France,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, French,-5.705687046051025
+language,Germany,France,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, French,-2.5189085006713867
+language,Germany,France,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+language,Germany,France,swap_random_a2.0,1.0,1.0,0.0,0.0, either,-7.270463466644287
+language,Germany,France,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+language,Germany,France,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+language,Germany,France,transplant_J,1.0,1.0,1.0,0.0, German,-0.7364261746406555
+language,Germany,France,transplant_random_subspace,1.0,1.0,0.0,1.0, French,-4.9724884033203125
+language,Germany,France,transplant_unrelated_source,1.0,1.0,0.0,1.0, French,-4.89461088180542
+language,Germany,France,transplant_matched_random,1.0,1.0,0.0,1.0, French,-1.4331386089324951
+language,Germany,France,replace_full_residual,1.0,1.0,1.0,0.0, German,-0.5498687028884888
+language,Germany,Japan,baseline,1.0,1.0,0.0,1.0, Japanese,-6.8845391273498535
+language,Germany,Japan,swap_J_a1.0,1.0,1.0,0.0,0.0, English,-3.317673921585083
+language,Germany,Japan,swap_random_a1.0,1.0,1.0,0.0,0.0, a,-8.459091186523438
+language,Germany,Japan,swap_unrelated_a1.0,1.0,1.0,0.0,0.0, English,-6.226101398468018
+language,Germany,Japan,swap_logitlens_a1.0,1.0,1.0,0.0,0.0, English,-2.8674514293670654
+language,Germany,Japan,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+language,Germany,Japan,swap_random_a2.0,1.0,1.0,0.0,0.0, a,-6.931844711303711
+language,Germany,Japan,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+language,Germany,Japan,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+language,Germany,Japan,transplant_J,1.0,1.0,1.0,0.0, German,-0.5054616928100586
+language,Germany,Japan,transplant_random_subspace,1.0,1.0,0.0,1.0, Japanese,-6.685548305511475
+language,Germany,Japan,transplant_unrelated_source,1.0,1.0,0.0,1.0, Japanese,-3.988189697265625
+language,Germany,Japan,transplant_matched_random,1.0,1.0,0.0,0.0, English,-4.422385215759277
+language,Germany,Japan,replace_full_residual,1.0,1.0,1.0,0.0, German,-0.5491897463798523
+language,Germany,Egypt,baseline,1.0,1.0,0.0,1.0, Arabic,-7.451193332672119
+language,Germany,Egypt,swap_J_a1.0,1.0,1.0,0.0,1.0, Arabic,-5.099852085113525
+language,Germany,Egypt,swap_random_a1.0,1.0,1.0,0.0,1.0, Arabic,-8.370488166809082
+language,Germany,Egypt,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, Arabic,-6.509193420410156
+language,Germany,Egypt,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, Arabic,-4.9118242263793945
+language,Germany,Egypt,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+language,Germany,Egypt,swap_random_a2.0,1.0,1.0,0.0,0.0, a,-6.045131683349609
+language,Germany,Egypt,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+language,Germany,Egypt,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+language,Germany,Egypt,transplant_J,1.0,1.0,1.0,0.0, German,-0.656843900680542
+language,Germany,Egypt,transplant_random_subspace,1.0,1.0,0.0,1.0, Arabic,-6.959683895111084
+language,Germany,Egypt,transplant_unrelated_source,1.0,1.0,0.0,0.0, a,-3.0655815601348877
+language,Germany,Egypt,transplant_matched_random,1.0,1.0,0.0,0.0, a,-2.528613567352295
+language,Germany,Egypt,replace_full_residual,1.0,1.0,1.0,0.0, German,-0.79288250207901
+language,Germany,China,baseline,0.0,1.0,0.0,0.0, English,-8.226601600646973
+language,Germany,China,swap_J_a1.0,0.0,1.0,0.0,0.0, English,-3.8236734867095947
+language,Germany,China,swap_random_a1.0,0.0,1.0,0.0,1.0, Mandarin,-14.081701278686523
+language,Germany,China,swap_unrelated_a1.0,0.0,1.0,0.0,1.0, Chinese,-6.948464393615723
+language,Germany,China,swap_logitlens_a1.0,0.0,1.0,0.0,0.0, English,-3.9289090633392334
+language,Germany,China,swap_J_a2.0,0.0,1.0,0.0,0.0,!,
+language,Germany,China,swap_random_a2.0,0.0,1.0,0.0,0.0, both,-15.670833587646484
+language,Germany,China,swap_unrelated_a2.0,0.0,1.0,0.0,0.0,!,
+language,Germany,China,swap_logitlens_a2.0,0.0,1.0,0.0,0.0,!,
+language,Germany,China,transplant_J,0.0,1.0,1.0,0.0, German,-0.454511821269989
+language,Germany,China,transplant_random_subspace,0.0,1.0,0.0,0.0, English,-7.910646915435791
+language,Germany,China,transplant_unrelated_source,0.0,1.0,0.0,1.0, Chinese,-6.839208602905273
+language,Germany,China,transplant_matched_random,0.0,1.0,0.0,1.0, Chinese,-3.6810312271118164
+language,Germany,China,replace_full_residual,0.0,1.0,1.0,0.0, German,-0.2749096155166626
+language,Germany,Italy,baseline,1.0,1.0,0.0,1.0, Italian,-5.834107875823975
+language,Germany,Italy,swap_J_a1.0,1.0,1.0,0.0,1.0, Italian,-3.3133013248443604
+language,Germany,Italy,swap_random_a1.0,1.0,1.0,0.0,1.0, Italian,-8.181713104248047
+language,Germany,Italy,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, Italian,-5.316603183746338
+language,Germany,Italy,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, Italian,-3.2987117767333984
+language,Germany,Italy,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+language,Germany,Italy,swap_random_a2.0,1.0,1.0,0.0,0.0, ______,-6.151438236236572
+language,Germany,Italy,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+language,Germany,Italy,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+language,Germany,Italy,transplant_J,1.0,1.0,1.0,0.0, German,-0.5800166130065918
+language,Germany,Italy,transplant_random_subspace,1.0,1.0,0.0,1.0, Italian,-5.163819789886475
+language,Germany,Italy,transplant_unrelated_source,1.0,1.0,0.0,1.0, Italian,-2.7629332542419434
+language,Germany,Italy,transplant_matched_random,1.0,1.0,0.0,0.0, English,-2.548377752304077
+language,Germany,Italy,replace_full_residual,1.0,1.0,1.0,0.0, German,-0.5130493640899658
+language,China,France,baseline,1.0,0.0,0.0,1.0, French,-7.613243103027344
+language,China,France,swap_J_a1.0,1.0,0.0,0.0,1.0, French,-3.2956063747406006
+language,China,France,swap_random_a1.0,1.0,0.0,0.0,0.0, either,-13.63209342956543
+language,China,France,swap_unrelated_a1.0,1.0,0.0,0.0,1.0, French,-6.961273193359375
+language,China,France,swap_logitlens_a1.0,1.0,0.0,0.0,1.0, French,-4.64772891998291
+language,China,France,swap_J_a2.0,1.0,0.0,0.0,0.0,!,
+language,China,France,swap_random_a2.0,1.0,0.0,0.0,1.0, French,-12.623052597045898
+language,China,France,swap_unrelated_a2.0,1.0,0.0,0.0,0.0,!,
+language,China,France,swap_logitlens_a2.0,1.0,0.0,0.0,0.0,!,
+language,China,France,transplant_J,1.0,0.0,1.0,0.0, Chinese,-0.9864495992660522
+language,China,France,transplant_random_subspace,1.0,0.0,0.0,1.0, French,-7.5342535972595215
+language,China,France,transplant_unrelated_source,1.0,0.0,0.0,1.0, French,-5.126209259033203
+language,China,France,transplant_matched_random,1.0,0.0,0.0,1.0, French,-7.998279571533203
+language,China,France,replace_full_residual,1.0,0.0,1.0,0.0, Chinese,-1.247349739074707
+language,China,Japan,baseline,1.0,0.0,0.0,1.0, Japanese,-3.4382951259613037
+language,China,Japan,swap_J_a1.0,1.0,0.0,1.0,0.0, Chinese,-0.8047940731048584
+language,China,Japan,swap_random_a1.0,1.0,0.0,0.0,1.0, Japanese,-3.1843791007995605
+language,China,Japan,swap_unrelated_a1.0,1.0,0.0,0.0,0.0, English,-2.0673160552978516
+language,China,Japan,swap_logitlens_a1.0,1.0,0.0,1.0,0.0, Chinese,-0.973244309425354
+language,China,Japan,swap_J_a2.0,1.0,0.0,0.0,0.0,!,
+language,China,Japan,swap_random_a2.0,1.0,0.0,0.0,1.0, Japanese,-3.298426389694214
+language,China,Japan,swap_unrelated_a2.0,1.0,0.0,0.0,0.0,!,
+language,China,Japan,swap_logitlens_a2.0,1.0,0.0,0.0,0.0,!,
+language,China,Japan,transplant_J,1.0,0.0,1.0,0.0, Chinese,-0.922767162322998
+language,China,Japan,transplant_random_subspace,1.0,0.0,0.0,1.0, Japanese,-3.3895716667175293
+language,China,Japan,transplant_unrelated_source,1.0,0.0,0.0,1.0, Japanese,-1.5987236499786377
+language,China,Japan,transplant_matched_random,1.0,0.0,1.0,0.0, Chinese,-0.5934724807739258
+language,China,Japan,replace_full_residual,1.0,0.0,0.0,0.0, English,-1.2933151721954346
+language,China,Egypt,baseline,1.0,0.0,0.0,1.0, Arabic,-6.075267791748047
+language,China,Egypt,swap_J_a1.0,1.0,0.0,0.0,1.0, Arabic,-3.600721836090088
+language,China,Egypt,swap_random_a1.0,1.0,0.0,0.0,1.0, Arabic,-9.185246467590332
+language,China,Egypt,swap_unrelated_a1.0,1.0,0.0,0.0,1.0, Arabic,-5.581056118011475
+language,China,Egypt,swap_logitlens_a1.0,1.0,0.0,0.0,1.0, Arabic,-4.555656909942627
+language,China,Egypt,swap_J_a2.0,1.0,0.0,0.0,0.0,!,
+language,China,Egypt,swap_random_a2.0,1.0,0.0,0.0,0.0, Hebrew,-7.346284866333008
+language,China,Egypt,swap_unrelated_a2.0,1.0,0.0,0.0,0.0,!,
+language,China,Egypt,swap_logitlens_a2.0,1.0,0.0,0.0,0.0,!,
+language,China,Egypt,transplant_J,1.0,0.0,1.0,0.0, Chinese,-1.236465334892273
+language,China,Egypt,transplant_random_subspace,1.0,0.0,0.0,1.0, Arabic,-5.3853912353515625
+language,China,Egypt,transplant_unrelated_source,1.0,0.0,0.0,0.0, English,-1.785693883895874
+language,China,Egypt,transplant_matched_random,1.0,0.0,0.0,0.0, English,-1.4752779006958008
+language,China,Egypt,replace_full_residual,1.0,0.0,1.0,0.0, Chinese,-1.3008512258529663
+language,China,Germany,baseline,1.0,0.0,0.0,1.0, German,-8.205198287963867
+language,China,Germany,swap_J_a1.0,1.0,0.0,0.0,1.0, German,-4.864833831787109
+language,China,Germany,swap_random_a1.0,1.0,0.0,0.0,1.0, German,-12.059508323669434
+language,China,Germany,swap_unrelated_a1.0,1.0,0.0,0.0,1.0, German,-7.6704630851745605
+language,China,Germany,swap_logitlens_a1.0,1.0,0.0,0.0,1.0, German,-6.7584099769592285
+language,China,Germany,swap_J_a2.0,1.0,0.0,0.0,0.0,!,
+language,China,Germany,swap_random_a2.0,1.0,0.0,0.0,1.0, German,-12.44029426574707
+language,China,Germany,swap_unrelated_a2.0,1.0,0.0,0.0,0.0,!,
+language,China,Germany,swap_logitlens_a2.0,1.0,0.0,0.0,0.0,!,
+language,China,Germany,transplant_J,1.0,0.0,1.0,0.0, Chinese,-1.0508155822753906
+language,China,Germany,transplant_random_subspace,1.0,0.0,0.0,1.0, German,-8.070388793945312
+language,China,Germany,transplant_unrelated_source,1.0,0.0,0.0,1.0, German,-3.028761863708496
+language,China,Germany,transplant_matched_random,1.0,0.0,0.0,1.0, German,-7.922949314117432
+language,China,Germany,replace_full_residual,1.0,0.0,1.0,0.0, Chinese,-1.0883879661560059
+language,China,Italy,baseline,1.0,0.0,0.0,1.0, Italian,-7.621354103088379
+language,China,Italy,swap_J_a1.0,1.0,0.0,0.0,0.0, English,-3.9861507415771484
+language,China,Italy,swap_random_a1.0,1.0,0.0,0.0,1.0, Italian,-11.824651718139648
+language,China,Italy,swap_unrelated_a1.0,1.0,0.0,0.0,1.0, Italian,-6.397773265838623
+language,China,Italy,swap_logitlens_a1.0,1.0,0.0,0.0,1.0, Italian,-6.231974124908447
+language,China,Italy,swap_J_a2.0,1.0,0.0,0.0,0.0,!,
+language,China,Italy,swap_random_a2.0,1.0,0.0,0.0,0.0, ______,-12.173688888549805
+language,China,Italy,swap_unrelated_a2.0,1.0,0.0,0.0,0.0,!,
+language,China,Italy,swap_logitlens_a2.0,1.0,0.0,0.0,0.0,!,
+language,China,Italy,transplant_J,1.0,0.0,1.0,0.0, Chinese,-1.0252108573913574
+language,China,Italy,transplant_random_subspace,1.0,0.0,0.0,1.0, Italian,-6.795536518096924
+language,China,Italy,transplant_unrelated_source,1.0,0.0,0.0,0.0, English,-2.8412792682647705
+language,China,Italy,transplant_matched_random,1.0,0.0,0.0,0.0, English,-6.5117506980896
+language,China,Italy,replace_full_residual,1.0,0.0,1.0,0.0, Chinese,-1.138023853302002
+language,Italy,France,baseline,1.0,1.0,0.0,1.0, French,-7.784548282623291
+language,Italy,France,swap_J_a1.0,1.0,1.0,0.0,1.0, French,-2.521191358566284
+language,Italy,France,swap_random_a1.0,1.0,1.0,0.0,1.0, French,-10.254871368408203
+language,Italy,France,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, French,-8.370614051818848
+language,Italy,France,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, French,-3.1130025386810303
+language,Italy,France,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+language,Italy,France,swap_random_a2.0,1.0,1.0,0.0,1.0, French,-6.717615127563477
+language,Italy,France,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+language,Italy,France,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+language,Italy,France,transplant_J,1.0,1.0,1.0,0.0, Italian,-0.8535569310188293
+language,Italy,France,transplant_random_subspace,1.0,1.0,0.0,1.0, French,-7.200512409210205
+language,Italy,France,transplant_unrelated_source,1.0,1.0,0.0,1.0, French,-6.921316623687744
+language,Italy,France,transplant_matched_random,1.0,1.0,0.0,1.0, French,-7.149012088775635
+language,Italy,France,replace_full_residual,1.0,1.0,1.0,0.0, Italian,-0.5131200551986694
+language,Italy,Japan,baseline,1.0,1.0,0.0,1.0, Japanese,-9.611512184143066
+language,Italy,Japan,swap_J_a1.0,1.0,1.0,0.0,0.0, English,-3.7283973693847656
+language,Italy,Japan,swap_random_a1.0,1.0,1.0,0.0,0.0, English,-14.967488288879395
+language,Italy,Japan,swap_unrelated_a1.0,1.0,1.0,0.0,0.0, English,-8.85972785949707
+language,Italy,Japan,swap_logitlens_a1.0,1.0,1.0,0.0,0.0, English,-3.5783445835113525
+language,Italy,Japan,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+language,Italy,Japan,swap_random_a2.0,1.0,1.0,0.0,0.0, English,-11.544013023376465
+language,Italy,Japan,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+language,Italy,Japan,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+language,Italy,Japan,transplant_J,1.0,1.0,1.0,0.0, Italian,-0.7331814169883728
+language,Italy,Japan,transplant_random_subspace,1.0,1.0,0.0,1.0, Japanese,-9.326262474060059
+language,Italy,Japan,transplant_unrelated_source,1.0,1.0,0.0,1.0, Japanese,-6.064572334289551
+language,Italy,Japan,transplant_matched_random,1.0,1.0,0.0,1.0, Japanese,-7.325930118560791
+language,Italy,Japan,replace_full_residual,1.0,1.0,1.0,0.0, Italian,-0.6759053468704224
+language,Italy,Egypt,baseline,1.0,1.0,0.0,1.0, Arabic,-7.8657684326171875
+language,Italy,Egypt,swap_J_a1.0,1.0,1.0,0.0,1.0, Arabic,-4.016373157501221
+language,Italy,Egypt,swap_random_a1.0,1.0,1.0,0.0,0.0, a,-10.106644630432129
+language,Italy,Egypt,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, Arabic,-7.346682548522949
+language,Italy,Egypt,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, Arabic,-4.337672710418701
+language,Italy,Egypt,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+language,Italy,Egypt,swap_random_a2.0,1.0,1.0,0.0,0.0, a,-12.858498573303223
+language,Italy,Egypt,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+language,Italy,Egypt,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+language,Italy,Egypt,transplant_J,1.0,1.0,1.0,0.0, Italian,-1.0270510911941528
+language,Italy,Egypt,transplant_random_subspace,1.0,1.0,0.0,1.0, Arabic,-6.982569694519043
+language,Italy,Egypt,transplant_unrelated_source,1.0,1.0,0.0,1.0, Arabic,-3.413144111633301
+language,Italy,Egypt,transplant_matched_random,1.0,1.0,0.0,0.0, French,-3.3855533599853516
+language,Italy,Egypt,replace_full_residual,1.0,1.0,1.0,0.0, Italian,-0.9101113080978394
+language,Italy,Germany,baseline,1.0,1.0,0.0,1.0, German,-8.685505867004395
+language,Italy,Germany,swap_J_a1.0,1.0,1.0,0.0,1.0, German,-5.459788799285889
+language,Italy,Germany,swap_random_a1.0,1.0,1.0,0.0,1.0, German,-16.587398529052734
+language,Italy,Germany,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, German,-8.693279266357422
+language,Italy,Germany,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, German,-5.907708644866943
+language,Italy,Germany,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+language,Italy,Germany,swap_random_a2.0,1.0,1.0,0.0,1.0, German,-18.81266212463379
+language,Italy,Germany,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+language,Italy,Germany,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+language,Italy,Germany,transplant_J,1.0,1.0,1.0,0.0, Italian,-1.0587836503982544
+language,Italy,Germany,transplant_random_subspace,1.0,1.0,0.0,1.0, German,-8.304774284362793
+language,Italy,Germany,transplant_unrelated_source,1.0,1.0,0.0,1.0, German,-6.960114479064941
+language,Italy,Germany,transplant_matched_random,1.0,1.0,0.0,1.0, German,-7.886488437652588
+language,Italy,Germany,replace_full_residual,1.0,1.0,1.0,0.0, Italian,-0.4564105272293091
+language,Italy,China,baseline,0.0,1.0,0.0,0.0, English,-10.97733211517334
+language,Italy,China,swap_J_a1.0,0.0,1.0,0.0,0.0, English,-5.208888053894043
+language,Italy,China,swap_random_a1.0,0.0,1.0,0.0,0.0, Put,-16.93231773376465
+language,Italy,China,swap_unrelated_a1.0,0.0,1.0,0.0,1.0, Chinese,-9.645233154296875
+language,Italy,China,swap_logitlens_a1.0,0.0,1.0,0.0,0.0, English,-5.544423580169678
+language,Italy,China,swap_J_a2.0,0.0,1.0,0.0,0.0,!,
+language,Italy,China,swap_random_a2.0,0.0,1.0,0.0,1.0, Chinese,-11.26643180847168
+language,Italy,China,swap_unrelated_a2.0,0.0,1.0,0.0,0.0,!,
+language,Italy,China,swap_logitlens_a2.0,0.0,1.0,0.0,0.0,!,
+language,Italy,China,transplant_J,0.0,1.0,1.0,0.0, Italian,-1.2325334548950195
+language,Italy,China,transplant_random_subspace,0.0,1.0,0.0,1.0, Chinese,-10.645903587341309
+language,Italy,China,transplant_unrelated_source,0.0,1.0,0.0,1.0, Chinese,-9.5165433883667
+language,Italy,China,transplant_matched_random,0.0,1.0,0.0,1.0, Chinese,-9.759791374206543
+language,Italy,China,replace_full_residual,0.0,1.0,1.0,0.0, Italian,-0.42049363255500793
+continent,France,Japan,baseline,1.0,1.0,0.0,1.0, Asia,-8.314175605773926
+continent,France,Japan,swap_J_a1.0,1.0,1.0,0.0,1.0, Asia,-5.003108501434326
+continent,France,Japan,swap_random_a1.0,1.0,1.0,0.0,1.0, Asia,-9.90546703338623
+continent,France,Japan,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, Asia,-7.095799446105957
+continent,France,Japan,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, Asia,-4.886582851409912
+continent,France,Japan,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+continent,France,Japan,swap_random_a2.0,1.0,1.0,0.0,1.0, Asia,-6.603123664855957
+continent,France,Japan,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+continent,France,Japan,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+continent,France,Japan,transplant_J,1.0,1.0,0.0,1.0, Asia,-7.75905704498291
+continent,France,Japan,transplant_random_subspace,1.0,1.0,0.0,1.0, Asia,-10.3102445602417
+continent,France,Japan,transplant_unrelated_source,1.0,1.0,0.0,1.0, Asia,-7.988123416900635
+continent,France,Japan,transplant_matched_random,1.0,1.0,0.0,1.0, Asia,-8.188835144042969
+continent,France,Japan,replace_full_residual,1.0,1.0,1.0,0.0, Europe,-0.4705435335636139
+continent,France,Egypt,baseline,1.0,1.0,0.0,1.0, Africa,-9.527158737182617
+continent,France,Egypt,swap_J_a1.0,1.0,1.0,0.0,1.0, Africa,-3.4956700801849365
+continent,France,Egypt,swap_random_a1.0,1.0,1.0,0.0,1.0, Africa,-3.75046443939209
+continent,France,Egypt,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, Africa,-1.2592841386795044
+continent,France,Egypt,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, Africa,-3.9947469234466553
+continent,France,Egypt,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+continent,France,Egypt,swap_random_a2.0,1.0,1.0,0.0,1.0, Africa,-6.905970096588135
+continent,France,Egypt,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+continent,France,Egypt,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+continent,France,Egypt,transplant_J,1.0,1.0,0.0,1.0, Africa,-8.867287635803223
+continent,France,Egypt,transplant_random_subspace,1.0,1.0,0.0,1.0, Africa,-9.93294620513916
+continent,France,Egypt,transplant_unrelated_source,1.0,1.0,0.0,1.0, Africa,-9.332366943359375
+continent,France,Egypt,transplant_matched_random,1.0,1.0,0.0,1.0, Africa,-9.393412590026855
+continent,France,Egypt,replace_full_residual,1.0,1.0,0.0,1.0, Africa,-1.4052761793136597
+continent,France,China,baseline,1.0,1.0,0.0,1.0, Asia,-7.490474700927734
+continent,France,China,swap_J_a1.0,1.0,1.0,0.0,1.0, Asia,-2.396667957305908
+continent,France,China,swap_random_a1.0,1.0,1.0,0.0,1.0, Asia,-7.186062335968018
+continent,France,China,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, Asia,-4.712547779083252
+continent,France,China,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, Asia,-2.456458806991577
+continent,France,China,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+continent,France,China,swap_random_a2.0,1.0,1.0,1.0,0.0, Europe,-0.4238280653953552
+continent,France,China,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+continent,France,China,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+continent,France,China,transplant_J,1.0,1.0,0.0,1.0, Asia,-6.855859756469727
+continent,France,China,transplant_random_subspace,1.0,1.0,0.0,1.0, Asia,-7.693853855133057
+continent,France,China,transplant_unrelated_source,1.0,1.0,0.0,1.0, Asia,-7.144578456878662
+continent,France,China,transplant_matched_random,1.0,1.0,0.0,1.0, Asia,-7.248251914978027
+continent,France,China,replace_full_residual,1.0,1.0,0.0,1.0, Asia,-4.112030029296875
+continent,Japan,France,baseline,1.0,1.0,0.0,1.0, Europe,-7.8795294761657715
+continent,Japan,France,swap_J_a1.0,1.0,1.0,0.0,1.0, Europe,-5.201037883758545
+continent,Japan,France,swap_random_a1.0,1.0,1.0,0.0,1.0, Europe,-6.235191345214844
+continent,Japan,France,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, Europe,-5.963982582092285
+continent,Japan,France,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, Europe,-5.726724147796631
+continent,Japan,France,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+continent,Japan,France,swap_random_a2.0,1.0,1.0,0.0,1.0, Europe,-2.1609976291656494
+continent,Japan,France,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+continent,Japan,France,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+continent,Japan,France,transplant_J,1.0,1.0,0.0,1.0, Europe,-6.19406270980835
+continent,Japan,France,transplant_random_subspace,1.0,1.0,0.0,1.0, Europe,-1.7482537031173706
+continent,Japan,France,transplant_unrelated_source,1.0,1.0,0.0,1.0, Europe,-6.567117691040039
+continent,Japan,France,transplant_matched_random,1.0,1.0,0.0,1.0, Europe,-6.909543991088867
+continent,Japan,France,replace_full_residual,1.0,1.0,0.0,0.0, Japan,-0.932503879070282
+continent,Japan,Egypt,baseline,1.0,1.0,0.0,1.0, Africa,-4.777316570281982
+continent,Japan,Egypt,swap_J_a1.0,1.0,1.0,0.0,1.0, Africa,-1.004663109779358
+continent,Japan,Egypt,swap_random_a1.0,1.0,1.0,0.0,1.0, Africa,-4.7014665603637695
+continent,Japan,Egypt,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, Africa,-1.4934988021850586
+continent,Japan,Egypt,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, Africa,-0.9887169003486633
+continent,Japan,Egypt,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+continent,Japan,Egypt,swap_random_a2.0,1.0,1.0,0.0,1.0, Africa,-3.503809928894043
+continent,Japan,Egypt,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+continent,Japan,Egypt,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+continent,Japan,Egypt,transplant_J,1.0,1.0,0.0,1.0, Africa,-3.396778106689453
+continent,Japan,Egypt,transplant_random_subspace,1.0,1.0,0.0,1.0, Africa,-4.388874530792236
+continent,Japan,Egypt,transplant_unrelated_source,1.0,1.0,0.0,1.0, Africa,-3.6227736473083496
+continent,Japan,Egypt,transplant_matched_random,1.0,1.0,0.0,1.0, Africa,-3.713630437850952
+continent,Japan,Egypt,replace_full_residual,1.0,1.0,1.0,0.0, Asia,-0.4311286211013794
+continent,Japan,Germany,baseline,1.0,1.0,0.0,1.0, Europe,-6.925066947937012
+continent,Japan,Germany,swap_J_a1.0,1.0,1.0,0.0,1.0, Europe,-4.811817646026611
+continent,Japan,Germany,swap_random_a1.0,1.0,1.0,0.0,1.0, Europe,-4.943283557891846
+continent,Japan,Germany,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, Europe,-6.116379261016846
+continent,Japan,Germany,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, Europe,-5.52395486831665
+continent,Japan,Germany,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+continent,Japan,Germany,swap_random_a2.0,1.0,1.0,0.0,1.0, Europe,-3.896968126296997
+continent,Japan,Germany,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+continent,Japan,Germany,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+continent,Japan,Germany,transplant_J,1.0,1.0,0.0,1.0, Europe,-5.119472980499268
+continent,Japan,Germany,transplant_random_subspace,1.0,1.0,0.0,1.0, Europe,-6.029059886932373
+continent,Japan,Germany,transplant_unrelated_source,1.0,1.0,0.0,1.0, Europe,-5.367066860198975
+continent,Japan,Germany,transplant_matched_random,1.0,1.0,0.0,1.0, Europe,-5.646608352661133
+continent,Japan,Germany,replace_full_residual,1.0,1.0,1.0,0.0, Asia,-0.7855280041694641
+continent,Japan,Italy,baseline,1.0,1.0,0.0,1.0, Europe,-5.588782787322998
+continent,Japan,Italy,swap_J_a1.0,1.0,1.0,0.0,1.0, Europe,-5.001210689544678
+continent,Japan,Italy,swap_random_a1.0,1.0,1.0,0.0,0.0, North,-6.356386184692383
+continent,Japan,Italy,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, Europe,-6.662530422210693
+continent,Japan,Italy,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, Europe,-4.1834540367126465
+continent,Japan,Italy,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+continent,Japan,Italy,swap_random_a2.0,1.0,1.0,1.0,0.0, Asia,-0.3760557174682617
+continent,Japan,Italy,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+continent,Japan,Italy,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+continent,Japan,Italy,transplant_J,1.0,1.0,0.0,1.0, Europe,-4.05681848526001
+continent,Japan,Italy,transplant_random_subspace,1.0,1.0,0.0,1.0, Europe,-5.0172553062438965
+continent,Japan,Italy,transplant_unrelated_source,1.0,1.0,0.0,1.0, Europe,-4.301137924194336
+continent,Japan,Italy,transplant_matched_random,1.0,1.0,0.0,1.0, Europe,-4.333154678344727
+continent,Japan,Italy,replace_full_residual,1.0,1.0,1.0,0.0, Asia,-0.0891960859298706
+continent,Egypt,France,baseline,1.0,1.0,0.0,1.0, Europe,-7.238672256469727
+continent,Egypt,France,swap_J_a1.0,1.0,1.0,1.0,0.0, Africa,-0.6214735507965088
+continent,Egypt,France,swap_random_a1.0,1.0,1.0,0.0,1.0, Europe,-11.269037246704102
+continent,Egypt,France,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, Europe,-6.104607582092285
+continent,Egypt,France,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, Europe,-3.6123549938201904
+continent,Egypt,France,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+continent,Egypt,France,swap_random_a2.0,1.0,1.0,0.0,1.0, Europe,-7.4912896156311035
+continent,Egypt,France,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+continent,Egypt,France,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+continent,Egypt,France,transplant_J,1.0,1.0,0.0,1.0, Europe,-5.977693557739258
+continent,Egypt,France,transplant_random_subspace,1.0,1.0,0.0,1.0, Europe,-3.1165683269500732
+continent,Egypt,France,transplant_unrelated_source,1.0,1.0,0.0,1.0, Europe,-6.397595405578613
+continent,Egypt,France,transplant_matched_random,1.0,1.0,0.0,1.0, Europe,-6.567515850067139
+continent,Egypt,France,replace_full_residual,1.0,1.0,1.0,0.0, Africa,-0.07368151843547821
+continent,Egypt,Japan,baseline,1.0,1.0,0.0,1.0, Asia,-11.313273429870605
+continent,Egypt,Japan,swap_J_a1.0,1.0,1.0,0.0,1.0, Asia,-8.657197952270508
+continent,Egypt,Japan,swap_random_a1.0,1.0,1.0,0.0,1.0, Asia,-9.274373054504395
+continent,Egypt,Japan,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, Asia,-11.182296752929688
+continent,Egypt,Japan,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, Asia,-8.53864574432373
+continent,Egypt,Japan,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+continent,Egypt,Japan,swap_random_a2.0,1.0,1.0,0.0,0.0, North,-11.473588943481445
+continent,Egypt,Japan,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+continent,Egypt,Japan,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+continent,Egypt,Japan,transplant_J,1.0,1.0,0.0,1.0, Asia,-11.075387001037598
+continent,Egypt,Japan,transplant_random_subspace,1.0,1.0,0.0,1.0, Asia,-9.204912185668945
+continent,Egypt,Japan,transplant_unrelated_source,1.0,1.0,0.0,1.0, Asia,-11.229392051696777
+continent,Egypt,Japan,transplant_matched_random,1.0,1.0,0.0,1.0, Asia,-11.534052848815918
+continent,Egypt,Japan,replace_full_residual,1.0,1.0,1.0,0.0, Africa,-0.20187418162822723
+continent,Egypt,Germany,baseline,1.0,1.0,0.0,1.0, Europe,-9.206289291381836
+continent,Egypt,Germany,swap_J_a1.0,1.0,1.0,0.0,1.0, Europe,-3.282181739807129
+continent,Egypt,Germany,swap_random_a1.0,1.0,1.0,0.0,1.0, Europe,-3.7774035930633545
+continent,Egypt,Germany,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, Europe,-8.333489418029785
+continent,Egypt,Germany,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, Europe,-6.2101240158081055
+continent,Egypt,Germany,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+continent,Egypt,Germany,swap_random_a2.0,1.0,1.0,1.0,0.0, Africa,-0.3285817503929138
+continent,Egypt,Germany,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+continent,Egypt,Germany,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+continent,Egypt,Germany,transplant_J,1.0,1.0,0.0,1.0, Europe,-8.256675720214844
+continent,Egypt,Germany,transplant_random_subspace,1.0,1.0,0.0,0.0, Asia,-3.8495776653289795
+continent,Egypt,Germany,transplant_unrelated_source,1.0,1.0,0.0,1.0, Europe,-8.61507797241211
+continent,Egypt,Germany,transplant_matched_random,1.0,1.0,0.0,1.0, Europe,-8.755462646484375
+continent,Egypt,Germany,replace_full_residual,1.0,1.0,1.0,0.0, Africa,-0.39917317032814026
+continent,Egypt,China,baseline,1.0,1.0,0.0,1.0, Asia,-7.723123073577881
+continent,Egypt,China,swap_J_a1.0,1.0,1.0,0.0,1.0, Asia,-2.364652156829834
+continent,Egypt,China,swap_random_a1.0,1.0,1.0,0.0,1.0, Asia,-10.648750305175781
+continent,Egypt,China,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, Asia,-6.737051486968994
+continent,Egypt,China,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, Asia,-3.5498945713043213
+continent,Egypt,China,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+continent,Egypt,China,swap_random_a2.0,1.0,1.0,0.0,0.0, Euras,-5.867241859436035
+continent,Egypt,China,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+continent,Egypt,China,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+continent,Egypt,China,transplant_J,1.0,1.0,0.0,1.0, Asia,-7.453649997711182
+continent,Egypt,China,transplant_random_subspace,1.0,1.0,0.0,1.0, Asia,-10.457582473754883
+continent,Egypt,China,transplant_unrelated_source,1.0,1.0,0.0,1.0, Asia,-7.742474555969238
+continent,Egypt,China,transplant_matched_random,1.0,1.0,0.0,1.0, Asia,-7.75199031829834
+continent,Egypt,China,replace_full_residual,1.0,1.0,0.0,1.0, Asia,-2.8510348796844482
+continent,Egypt,Italy,baseline,1.0,1.0,0.0,1.0, Europe,-7.182226657867432
+continent,Egypt,Italy,swap_J_a1.0,1.0,1.0,0.0,1.0, Europe,-1.7722225189208984
+continent,Egypt,Italy,swap_random_a1.0,1.0,1.0,0.0,0.0, ______,-5.371496200561523
+continent,Egypt,Italy,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, Europe,-8.568876266479492
+continent,Egypt,Italy,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, Europe,-3.7297651767730713
+continent,Egypt,Italy,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+continent,Egypt,Italy,swap_random_a2.0,1.0,1.0,0.0,0.0, Asia,-2.2383649349212646
+continent,Egypt,Italy,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+continent,Egypt,Italy,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+continent,Egypt,Italy,transplant_J,1.0,1.0,0.0,1.0, Europe,-5.384284019470215
+continent,Egypt,Italy,transplant_random_subspace,1.0,1.0,0.0,1.0, Europe,-5.395283222198486
+continent,Egypt,Italy,transplant_unrelated_source,1.0,1.0,0.0,1.0, Europe,-5.739289283752441
+continent,Egypt,Italy,transplant_matched_random,1.0,1.0,0.0,1.0, Europe,-5.6952033042907715
+continent,Egypt,Italy,replace_full_residual,1.0,1.0,1.0,0.0, Africa,-0.04158398136496544
+continent,Germany,Japan,baseline,1.0,1.0,0.0,1.0, Asia,-8.314175605773926
+continent,Germany,Japan,swap_J_a1.0,1.0,1.0,0.0,1.0, Asia,-4.135117053985596
+continent,Germany,Japan,swap_random_a1.0,1.0,1.0,0.0,1.0, Asia,-6.942539215087891
+continent,Germany,Japan,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, Asia,-7.095799446105957
+continent,Germany,Japan,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, Asia,-4.035387992858887
+continent,Germany,Japan,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+continent,Germany,Japan,swap_random_a2.0,1.0,1.0,0.0,1.0, Asia,-11.208874702453613
+continent,Germany,Japan,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+continent,Germany,Japan,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+continent,Germany,Japan,transplant_J,1.0,1.0,0.0,1.0, Asia,-7.703356742858887
+continent,Germany,Japan,transplant_random_subspace,1.0,1.0,0.0,1.0, Asia,-9.627291679382324
+continent,Germany,Japan,transplant_unrelated_source,1.0,1.0,0.0,1.0, Asia,-7.948829174041748
+continent,Germany,Japan,transplant_matched_random,1.0,1.0,0.0,1.0, Asia,-8.295814514160156
+continent,Germany,Japan,replace_full_residual,1.0,1.0,1.0,0.0, Europe,-0.21041247248649597
+continent,Germany,Egypt,baseline,1.0,1.0,0.0,1.0, Africa,-9.527158737182617
+continent,Germany,Egypt,swap_J_a1.0,1.0,1.0,1.0,0.0, Europe,-0.5768893361091614
+continent,Germany,Egypt,swap_random_a1.0,1.0,1.0,0.0,1.0, Africa,-5.3360748291015625
+continent,Germany,Egypt,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, Africa,-1.2592841386795044
+continent,Germany,Egypt,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, Africa,-2.419687509536743
+continent,Germany,Egypt,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+continent,Germany,Egypt,swap_random_a2.0,1.0,1.0,0.0,0.0, Asia,-4.952325344085693
+continent,Germany,Egypt,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+continent,Germany,Egypt,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+continent,Germany,Egypt,transplant_J,1.0,1.0,0.0,1.0, Africa,-8.107032775878906
+continent,Germany,Egypt,transplant_random_subspace,1.0,1.0,0.0,1.0, Africa,-13.557893753051758
+continent,Germany,Egypt,transplant_unrelated_source,1.0,1.0,0.0,1.0, Africa,-8.648736953735352
+continent,Germany,Egypt,transplant_matched_random,1.0,1.0,0.0,1.0, Africa,-8.834611892700195
+continent,Germany,Egypt,replace_full_residual,1.0,1.0,0.0,1.0, Africa,-0.727906346321106
+continent,Germany,China,baseline,1.0,1.0,0.0,1.0, Asia,-7.490474700927734
+continent,Germany,China,swap_J_a1.0,1.0,1.0,0.0,1.0, Asia,-2.186314105987549
+continent,Germany,China,swap_random_a1.0,1.0,1.0,0.0,1.0, Asia,-8.545431137084961
+continent,Germany,China,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, Asia,-4.712547779083252
+continent,Germany,China,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, Asia,-2.5529279708862305
+continent,Germany,China,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+continent,Germany,China,swap_random_a2.0,1.0,1.0,0.0,1.0, Asia,-8.833168983459473
+continent,Germany,China,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+continent,Germany,China,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+continent,Germany,China,transplant_J,1.0,1.0,0.0,1.0, Asia,-6.301981449127197
+continent,Germany,China,transplant_random_subspace,1.0,1.0,0.0,1.0, Asia,-13.006523132324219
+continent,Germany,China,transplant_unrelated_source,1.0,1.0,0.0,1.0, Asia,-6.618131160736084
+continent,Germany,China,transplant_matched_random,1.0,1.0,0.0,1.0, Asia,-6.95754337310791
+continent,Germany,China,replace_full_residual,1.0,1.0,0.0,0.0, the,-5.4492597579956055
+continent,China,France,baseline,1.0,1.0,0.0,1.0, Europe,-7.8795294761657715
+continent,China,France,swap_J_a1.0,1.0,1.0,0.0,1.0, Europe,-3.0746681690216064
+continent,China,France,swap_random_a1.0,1.0,1.0,0.0,0.0, North,-1.0859344005584717
+continent,China,France,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, Europe,-5.963982582092285
+continent,China,France,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, Europe,-5.478165149688721
+continent,China,France,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+continent,China,France,swap_random_a2.0,1.0,1.0,0.0,0.0, North,-6.25217866897583
+continent,China,France,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+continent,China,France,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+continent,China,France,transplant_J,1.0,1.0,0.0,1.0, Europe,-6.149657249450684
+continent,China,France,transplant_random_subspace,1.0,1.0,0.0,1.0, Europe,-8.362393379211426
+continent,China,France,transplant_unrelated_source,1.0,1.0,0.0,1.0, Europe,-6.4593048095703125
+continent,China,France,transplant_matched_random,1.0,1.0,0.0,1.0, Europe,-6.583899974822998
+continent,China,France,replace_full_residual,1.0,1.0,1.0,0.0, Asia,-0.36533910036087036
+continent,China,Egypt,baseline,1.0,1.0,0.0,1.0, Africa,-4.777316570281982
+continent,China,Egypt,swap_J_a1.0,1.0,1.0,1.0,0.0, Asia,-0.5352706909179688
+continent,China,Egypt,swap_random_a1.0,1.0,1.0,0.0,1.0, Africa,-3.4153802394866943
+continent,China,Egypt,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, Africa,-1.4934988021850586
+continent,China,Egypt,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, Africa,-1.757878303527832
+continent,China,Egypt,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+continent,China,Egypt,swap_random_a2.0,1.0,1.0,0.0,0.0, North,-6.146658420562744
+continent,China,Egypt,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+continent,China,Egypt,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+continent,China,Egypt,transplant_J,1.0,1.0,0.0,1.0, Africa,-4.022624492645264
+continent,China,Egypt,transplant_random_subspace,1.0,1.0,0.0,1.0, Africa,-3.2164483070373535
+continent,China,Egypt,transplant_unrelated_source,1.0,1.0,0.0,1.0, Africa,-4.1897053718566895
+continent,China,Egypt,transplant_matched_random,1.0,1.0,0.0,1.0, Africa,-4.404798984527588
+continent,China,Egypt,replace_full_residual,1.0,1.0,0.0,1.0, Africa,-1.6336684226989746
+continent,China,Germany,baseline,1.0,1.0,0.0,1.0, Europe,-6.925066947937012
+continent,China,Germany,swap_J_a1.0,1.0,1.0,0.0,1.0, Europe,-2.7472214698791504
+continent,China,Germany,swap_random_a1.0,1.0,1.0,0.0,1.0, Europe,-7.123453617095947
+continent,China,Germany,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, Europe,-6.116379261016846
+continent,China,Germany,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, Europe,-5.586309432983398
+continent,China,Germany,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+continent,China,Germany,swap_random_a2.0,1.0,1.0,0.0,1.0, Europe,-9.864785194396973
+continent,China,Germany,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+continent,China,Germany,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+continent,China,Germany,transplant_J,1.0,1.0,0.0,1.0, Europe,-5.059866905212402
+continent,China,Germany,transplant_random_subspace,1.0,1.0,0.0,1.0, Europe,-3.9972662925720215
+continent,China,Germany,transplant_unrelated_source,1.0,1.0,0.0,1.0, Europe,-5.228830337524414
+continent,China,Germany,transplant_matched_random,1.0,1.0,0.0,1.0, Europe,-5.601608753204346
+continent,China,Germany,replace_full_residual,1.0,1.0,1.0,0.0, Asia,-0.31635358929634094
+continent,China,Italy,baseline,1.0,1.0,0.0,1.0, Europe,-5.588782787322998
+continent,China,Italy,swap_J_a1.0,1.0,1.0,0.0,1.0, Europe,-3.098661184310913
+continent,China,Italy,swap_random_a1.0,1.0,1.0,0.0,1.0, Europe,-7.767219066619873
+continent,China,Italy,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, Europe,-6.662530422210693
+continent,China,Italy,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, Europe,-4.704656600952148
+continent,China,Italy,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+continent,China,Italy,swap_random_a2.0,1.0,1.0,0.0,1.0, Europe,-5.805324554443359
+continent,China,Italy,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+continent,China,Italy,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+continent,China,Italy,transplant_J,1.0,1.0,0.0,1.0, Europe,-3.967919111251831
+continent,China,Italy,transplant_random_subspace,1.0,1.0,0.0,1.0, Europe,-6.518418312072754
+continent,China,Italy,transplant_unrelated_source,1.0,1.0,0.0,1.0, Europe,-4.164409160614014
+continent,China,Italy,transplant_matched_random,1.0,1.0,0.0,1.0, Europe,-4.270742416381836
+continent,China,Italy,replace_full_residual,1.0,1.0,1.0,0.0, Asia,-0.16534467041492462
+continent,Italy,Japan,baseline,1.0,1.0,0.0,1.0, Asia,-8.314175605773926
+continent,Italy,Japan,swap_J_a1.0,1.0,1.0,0.0,1.0, Asia,-6.683381080627441
+continent,Italy,Japan,swap_random_a1.0,1.0,1.0,0.0,1.0, Asia,-5.8619914054870605
+continent,Italy,Japan,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, Asia,-7.095799446105957
+continent,Italy,Japan,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, Asia,-4.8190789222717285
+continent,Italy,Japan,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+continent,Italy,Japan,swap_random_a2.0,1.0,1.0,0.0,0.0, China,-9.894668579101562
+continent,Italy,Japan,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+continent,Italy,Japan,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+continent,Italy,Japan,transplant_J,1.0,1.0,0.0,1.0, Asia,-7.719264507293701
+continent,Italy,Japan,transplant_random_subspace,1.0,1.0,0.0,1.0, Asia,-8.613075256347656
+continent,Italy,Japan,transplant_unrelated_source,1.0,1.0,0.0,1.0, Asia,-7.913340091705322
+continent,Italy,Japan,transplant_matched_random,1.0,1.0,0.0,1.0, Asia,-8.045863151550293
+continent,Italy,Japan,replace_full_residual,1.0,1.0,1.0,0.0, Europe,-0.9798821806907654
+continent,Italy,Egypt,baseline,1.0,1.0,0.0,1.0, Africa,-9.527158737182617
+continent,Italy,Egypt,swap_J_a1.0,1.0,1.0,0.0,1.0, Africa,-5.912282466888428
+continent,Italy,Egypt,swap_random_a1.0,1.0,1.0,0.0,0.0, Asia,-7.625640392303467
+continent,Italy,Egypt,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, Africa,-1.2592841386795044
+continent,Italy,Egypt,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, Africa,-5.414493560791016
+continent,Italy,Egypt,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+continent,Italy,Egypt,swap_random_a2.0,1.0,1.0,0.0,0.0, Asia,-6.842396259307861
+continent,Italy,Egypt,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+continent,Italy,Egypt,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+continent,Italy,Egypt,transplant_J,1.0,1.0,0.0,1.0, Africa,-8.873591423034668
+continent,Italy,Egypt,transplant_random_subspace,1.0,1.0,0.0,1.0, Africa,-9.584097862243652
+continent,Italy,Egypt,transplant_unrelated_source,1.0,1.0,0.0,1.0, Africa,-9.274181365966797
+continent,Italy,Egypt,transplant_matched_random,1.0,1.0,0.0,1.0, Africa,-9.567145347595215
+continent,Italy,Egypt,replace_full_residual,1.0,1.0,0.0,1.0, Africa,-0.8122310042381287
+continent,Italy,China,baseline,1.0,1.0,0.0,1.0, Asia,-7.490474700927734
+continent,Italy,China,swap_J_a1.0,1.0,1.0,0.0,1.0, Asia,-4.4903645515441895
+continent,Italy,China,swap_random_a1.0,1.0,1.0,0.0,0.0, Euras,-7.401557445526123
+continent,Italy,China,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, Asia,-4.712547779083252
+continent,Italy,China,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, Asia,-3.965157985687256
+continent,Italy,China,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+continent,Italy,China,swap_random_a2.0,1.0,1.0,0.0,1.0, Asia,-8.830714225769043
+continent,Italy,China,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+continent,Italy,China,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+continent,Italy,China,transplant_J,1.0,1.0,0.0,1.0, Asia,-6.542873382568359
+continent,Italy,China,transplant_random_subspace,1.0,1.0,0.0,1.0, Asia,-11.640670776367188
+continent,Italy,China,transplant_unrelated_source,1.0,1.0,0.0,1.0, Asia,-6.690511226654053
+continent,Italy,China,transplant_matched_random,1.0,1.0,0.0,1.0, Asia,-6.4996418952941895
+continent,Italy,China,replace_full_residual,1.0,1.0,0.0,0.0, the,-4.001780986785889
+currency,France,Japan,baseline,1.0,1.0,0.0,1.0, yen,-7.94916296005249
+currency,France,Japan,swap_J_a1.0,1.0,1.0,0.0,0.0, Japanese,-2.2499165534973145
+currency,France,Japan,swap_random_a1.0,1.0,1.0,0.0,1.0, yen,-12.794207572937012
+currency,France,Japan,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, yen,-5.823528289794922
+currency,France,Japan,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, yen,-2.4485745429992676
+currency,France,Japan,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+currency,France,Japan,swap_random_a2.0,1.0,1.0,0.0,1.0, yen,-11.415979385375977
+currency,France,Japan,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+currency,France,Japan,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+currency,France,Japan,transplant_J,1.0,1.0,1.0,0.0, euro,-0.2609180510044098
+currency,France,Japan,transplant_random_subspace,1.0,1.0,0.0,1.0, yen,-7.828008651733398
+currency,France,Japan,transplant_unrelated_source,1.0,1.0,0.0,1.0, yen,-4.344207286834717
+currency,France,Japan,transplant_matched_random,1.0,1.0,0.0,1.0, yen,-6.868469715118408
+currency,France,Japan,replace_full_residual,1.0,1.0,1.0,0.0, euro,-0.23468291759490967
+currency,France,Egypt,baseline,0.0,1.0,0.0,0.0, Egyptian,-5.946411609649658
+currency,France,Egypt,swap_J_a1.0,0.0,1.0,0.0,0.0, Egyptian,-2.586190700531006
+currency,France,Egypt,swap_random_a1.0,0.0,1.0,0.0,0.0, Egyptian,-6.854957580566406
+currency,France,Egypt,swap_unrelated_a1.0,0.0,1.0,0.0,0.0, Egyptian,-4.513087272644043
+currency,France,Egypt,swap_logitlens_a1.0,0.0,1.0,0.0,0.0, Egyptian,-3.455317974090576
+currency,France,Egypt,swap_J_a2.0,0.0,1.0,0.0,0.0,!,
+currency,France,Egypt,swap_random_a2.0,0.0,1.0,0.0,0.0, ______,-5.909038066864014
+currency,France,Egypt,swap_unrelated_a2.0,0.0,1.0,0.0,0.0,!,
+currency,France,Egypt,swap_logitlens_a2.0,0.0,1.0,0.0,0.0,!,
+currency,France,Egypt,transplant_J,0.0,1.0,1.0,0.0, euro,-0.19046205282211304
+currency,France,Egypt,transplant_random_subspace,0.0,1.0,0.0,0.0, Egyptian,-5.292680740356445
+currency,France,Egypt,transplant_unrelated_source,0.0,1.0,0.0,0.0, Egyptian,-2.425861120223999
+currency,France,Egypt,transplant_matched_random,0.0,1.0,0.0,0.0, Egyptian,-6.04997444152832
+currency,France,Egypt,replace_full_residual,0.0,1.0,1.0,0.0, euro,-0.37185460329055786
+currency,France,China,baseline,1.0,1.0,0.0,1.0, yuan,-7.999556541442871
+currency,France,China,swap_J_a1.0,1.0,1.0,0.0,1.0, yuan,-4.01896858215332
+currency,France,China,swap_random_a1.0,1.0,1.0,0.0,1.0, yuan,-9.885019302368164
+currency,France,China,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, yuan,-7.788995265960693
+currency,France,China,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, yuan,-4.255910396575928
+currency,France,China,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+currency,France,China,swap_random_a2.0,1.0,1.0,0.0,1.0, yuan,-11.69234848022461
+currency,France,China,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+currency,France,China,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+currency,France,China,transplant_J,1.0,1.0,1.0,0.0, euro,-0.0992330014705658
+currency,France,China,transplant_random_subspace,1.0,1.0,0.0,1.0, yuan,-8.07648754119873
+currency,France,China,transplant_unrelated_source,1.0,1.0,0.0,1.0, yuan,-7.464560031890869
+currency,France,China,transplant_matched_random,1.0,1.0,0.0,1.0, yuan,-8.505188941955566
+currency,France,China,replace_full_residual,1.0,1.0,1.0,0.0, euro,-0.26624709367752075
+currency,Japan,France,baseline,1.0,1.0,0.0,1.0, euro,-9.70838737487793
+currency,Japan,France,swap_J_a1.0,1.0,1.0,0.0,1.0, euro,-4.420469760894775
+currency,Japan,France,swap_random_a1.0,1.0,1.0,0.0,1.0, euro,-17.340904235839844
+currency,Japan,France,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, euro,-9.727351188659668
+currency,Japan,France,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, euro,-7.0102033615112305
+currency,Japan,France,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+currency,Japan,France,swap_random_a2.0,1.0,1.0,0.0,0.0, French,-18.39647102355957
+currency,Japan,France,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+currency,Japan,France,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+currency,Japan,France,transplant_J,1.0,1.0,1.0,0.0, yen,-0.21305006742477417
+currency,Japan,France,transplant_random_subspace,1.0,1.0,0.0,1.0, euro,-9.578741073608398
+currency,Japan,France,transplant_unrelated_source,1.0,1.0,0.0,1.0, euro,-8.756341934204102
+currency,Japan,France,transplant_matched_random,1.0,1.0,0.0,1.0, euro,-9.11912727355957
+currency,Japan,France,replace_full_residual,1.0,1.0,1.0,0.0, yen,-0.18238812685012817
+currency,Japan,Egypt,baseline,0.0,1.0,0.0,0.0, Egyptian,-8.928230285644531
+currency,Japan,Egypt,swap_J_a1.0,0.0,1.0,0.0,0.0, Egyptian,-4.26743221282959
+currency,Japan,Egypt,swap_random_a1.0,0.0,1.0,0.0,0.0, ______,-14.310165405273438
+currency,Japan,Egypt,swap_unrelated_a1.0,0.0,1.0,0.0,0.0, Egyptian,-8.404252052307129
+currency,Japan,Egypt,swap_logitlens_a1.0,0.0,1.0,0.0,0.0, Egyptian,-5.745718955993652
+currency,Japan,Egypt,swap_J_a2.0,0.0,1.0,0.0,0.0,!,
+currency,Japan,Egypt,swap_random_a2.0,0.0,1.0,0.0,0.0," """,-12.700316429138184
+currency,Japan,Egypt,swap_unrelated_a2.0,0.0,1.0,0.0,0.0,!,
+currency,Japan,Egypt,swap_logitlens_a2.0,0.0,1.0,0.0,0.0,!,
+currency,Japan,Egypt,transplant_J,0.0,1.0,1.0,0.0, yen,-0.26255738735198975
+currency,Japan,Egypt,transplant_random_subspace,0.0,1.0,0.0,0.0, Egyptian,-8.369424819946289
+currency,Japan,Egypt,transplant_unrelated_source,0.0,1.0,0.0,0.0, Egyptian,-6.916934967041016
+currency,Japan,Egypt,transplant_matched_random,0.0,1.0,0.0,0.0, Egyptian,-6.3589277267456055
+currency,Japan,Egypt,replace_full_residual,0.0,1.0,1.0,0.0, yen,-0.255234956741333
+currency,Japan,Germany,baseline,1.0,1.0,0.0,1.0, euro,-8.829265594482422
+currency,Japan,Germany,swap_J_a1.0,1.0,1.0,0.0,1.0, euro,-2.907832145690918
+currency,Japan,Germany,swap_random_a1.0,1.0,1.0,0.0,1.0, euro,-12.720173835754395
+currency,Japan,Germany,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, euro,-9.160731315612793
+currency,Japan,Germany,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, euro,-6.214114665985107
+currency,Japan,Germany,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+currency,Japan,Germany,swap_random_a2.0,1.0,1.0,0.0,0.0, ______,-11.088578224182129
+currency,Japan,Germany,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+currency,Japan,Germany,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+currency,Japan,Germany,transplant_J,1.0,1.0,1.0,0.0, yen,-0.2941576838493347
+currency,Japan,Germany,transplant_random_subspace,1.0,1.0,0.0,1.0, euro,-8.88128662109375
+currency,Japan,Germany,transplant_unrelated_source,1.0,1.0,0.0,1.0, euro,-4.636312007904053
+currency,Japan,Germany,transplant_matched_random,1.0,1.0,0.0,1.0, euro,-6.635396957397461
+currency,Japan,Germany,replace_full_residual,1.0,1.0,1.0,0.0, yen,-0.18955233693122864
+currency,Japan,China,baseline,1.0,1.0,0.0,1.0, yuan,-5.926419258117676
+currency,Japan,China,swap_J_a1.0,1.0,1.0,0.0,1.0, yuan,-4.59016227722168
+currency,Japan,China,swap_random_a1.0,1.0,1.0,0.0,1.0, yuan,-8.045001029968262
+currency,Japan,China,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, yuan,-6.157209396362305
+currency,Japan,China,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, yuan,-4.521091461181641
+currency,Japan,China,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+currency,Japan,China,swap_random_a2.0,1.0,1.0,0.0,1.0, yuan,-8.993691444396973
+currency,Japan,China,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+currency,Japan,China,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+currency,Japan,China,transplant_J,1.0,1.0,1.0,0.0, yen,-1.0517545938491821
+currency,Japan,China,transplant_random_subspace,1.0,1.0,0.0,1.0, yuan,-5.935482025146484
+currency,Japan,China,transplant_unrelated_source,1.0,1.0,0.0,1.0, yuan,-6.055275917053223
+currency,Japan,China,transplant_matched_random,1.0,1.0,0.0,1.0, yuan,-5.026101589202881
+currency,Japan,China,replace_full_residual,1.0,1.0,1.0,0.0, yen,-0.2537369728088379
+currency,Japan,Italy,baseline,1.0,1.0,0.0,1.0, euro,-9.388957023620605
+currency,Japan,Italy,swap_J_a1.0,1.0,1.0,0.0,1.0, euro,-3.265247106552124
+currency,Japan,Italy,swap_random_a1.0,1.0,1.0,0.0,0.0, Italian,-6.9254150390625
+currency,Japan,Italy,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, euro,-7.020936489105225
+currency,Japan,Italy,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, Euro,-5.980173110961914
+currency,Japan,Italy,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+currency,Japan,Italy,swap_random_a2.0,1.0,1.0,0.0,0.0," """,-17.176416397094727
+currency,Japan,Italy,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+currency,Japan,Italy,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+currency,Japan,Italy,transplant_J,1.0,1.0,1.0,0.0, yen,-0.2443583607673645
+currency,Japan,Italy,transplant_random_subspace,1.0,1.0,0.0,1.0, euro,-9.13935661315918
+currency,Japan,Italy,transplant_unrelated_source,1.0,1.0,0.0,1.0, euro,-4.61830472946167
+currency,Japan,Italy,transplant_matched_random,1.0,1.0,0.0,0.0, dollar,-5.958713531494141
+currency,Japan,Italy,replace_full_residual,1.0,1.0,1.0,0.0, yen,-0.17185649275779724
+currency,Egypt,France,baseline,1.0,0.0,0.0,1.0, euro,-9.196548461914062
+currency,Egypt,France,swap_J_a1.0,1.0,0.0,0.0,1.0, euro,-7.271463394165039
+currency,Egypt,France,swap_random_a1.0,1.0,0.0,0.0,1.0, euro,-3.644052267074585
+currency,Egypt,France,swap_unrelated_a1.0,1.0,0.0,0.0,1.0, euro,-7.949951171875
+currency,Egypt,France,swap_logitlens_a1.0,1.0,0.0,0.0,1.0, euro,-9.151719093322754
+currency,Egypt,France,swap_J_a2.0,1.0,0.0,0.0,0.0,!,
+currency,Egypt,France,swap_random_a2.0,1.0,0.0,1.0,0.0, pound,-0.9209203720092773
+currency,Egypt,France,swap_unrelated_a2.0,1.0,0.0,0.0,0.0,!,
+currency,Egypt,France,swap_logitlens_a2.0,1.0,0.0,0.0,0.0,!,
+currency,Egypt,France,transplant_J,1.0,0.0,0.0,0.0, Egyptian,-3.758944034576416
+currency,Egypt,France,transplant_random_subspace,1.0,0.0,0.0,1.0, euro,-9.135086059570312
+currency,Egypt,France,transplant_unrelated_source,1.0,0.0,0.0,1.0, euro,-6.028889179229736
+currency,Egypt,France,transplant_matched_random,1.0,0.0,0.0,1.0, euro,-5.499916076660156
+currency,Egypt,France,replace_full_residual,1.0,0.0,0.0,0.0, Egyptian,-3.81093168258667
+currency,Egypt,Japan,baseline,1.0,0.0,0.0,1.0, yen,-9.387495994567871
+currency,Egypt,Japan,swap_J_a1.0,1.0,0.0,0.0,0.0, Japanese,-6.715656280517578
+currency,Egypt,Japan,swap_random_a1.0,1.0,0.0,0.0,1.0, yen,-12.820054054260254
+currency,Egypt,Japan,swap_unrelated_a1.0,1.0,0.0,0.0,1.0, yen,-7.530141353607178
+currency,Egypt,Japan,swap_logitlens_a1.0,1.0,0.0,0.0,1.0, yen,-7.595466136932373
+currency,Egypt,Japan,swap_J_a2.0,1.0,0.0,0.0,0.0,!,
+currency,Egypt,Japan,swap_random_a2.0,1.0,0.0,0.0,1.0, yen,-6.774478912353516
+currency,Egypt,Japan,swap_unrelated_a2.0,1.0,0.0,0.0,0.0,!,
+currency,Egypt,Japan,swap_logitlens_a2.0,1.0,0.0,0.0,0.0,!,
+currency,Egypt,Japan,transplant_J,1.0,0.0,0.0,0.0, Egyptian,-4.670491695404053
+currency,Egypt,Japan,transplant_random_subspace,1.0,0.0,0.0,1.0, yen,-9.46694564819336
+currency,Egypt,Japan,transplant_unrelated_source,1.0,0.0,0.0,1.0, yen,-8.278629302978516
+currency,Egypt,Japan,transplant_matched_random,1.0,0.0,0.0,1.0, yen,-10.055503845214844
+currency,Egypt,Japan,replace_full_residual,1.0,0.0,0.0,0.0, Egyptian,-4.542619228363037
+currency,Egypt,Germany,baseline,1.0,0.0,0.0,1.0, euro,-9.865945816040039
+currency,Egypt,Germany,swap_J_a1.0,1.0,0.0,0.0,1.0, euro,-7.7207159996032715
+currency,Egypt,Germany,swap_random_a1.0,1.0,0.0,0.0,1.0, euro,-11.595390319824219
+currency,Egypt,Germany,swap_unrelated_a1.0,1.0,0.0,0.0,1.0, euro,-8.89942455291748
+currency,Egypt,Germany,swap_logitlens_a1.0,1.0,0.0,0.0,1.0, euro,-9.434796333312988
+currency,Egypt,Germany,swap_J_a2.0,1.0,0.0,0.0,0.0,!,
+currency,Egypt,Germany,swap_random_a2.0,1.0,0.0,0.0,0.0, direct,-6.177060604095459
+currency,Egypt,Germany,swap_unrelated_a2.0,1.0,0.0,0.0,0.0,!,
+currency,Egypt,Germany,swap_logitlens_a2.0,1.0,0.0,0.0,0.0,!,
+currency,Egypt,Germany,transplant_J,1.0,0.0,0.0,0.0, Egyptian,-4.652250289916992
+currency,Egypt,Germany,transplant_random_subspace,1.0,0.0,0.0,1.0, euro,-9.934772491455078
+currency,Egypt,Germany,transplant_unrelated_source,1.0,0.0,0.0,1.0, euro,-6.820984840393066
+currency,Egypt,Germany,transplant_matched_random,1.0,0.0,0.0,1.0, euro,-4.99581241607666
+currency,Egypt,Germany,replace_full_residual,1.0,0.0,0.0,0.0, Egyptian,-3.7915596961975098
+currency,Egypt,China,baseline,1.0,0.0,0.0,1.0, yuan,-10.644108772277832
+currency,Egypt,China,swap_J_a1.0,1.0,0.0,0.0,1.0, yuan,-8.771278381347656
+currency,Egypt,China,swap_random_a1.0,1.0,0.0,0.0,1.0, yuan,-11.717963218688965
+currency,Egypt,China,swap_unrelated_a1.0,1.0,0.0,0.0,1.0, yuan,-10.540021896362305
+currency,Egypt,China,swap_logitlens_a1.0,1.0,0.0,0.0,1.0, yuan,-9.257662773132324
+currency,Egypt,China,swap_J_a2.0,1.0,0.0,0.0,0.0,!,
+currency,Egypt,China,swap_random_a2.0,1.0,0.0,0.0,0.0," """,-8.957784652709961
+currency,Egypt,China,swap_unrelated_a2.0,1.0,0.0,0.0,0.0,!,
+currency,Egypt,China,swap_logitlens_a2.0,1.0,0.0,0.0,0.0,!,
+currency,Egypt,China,transplant_J,1.0,0.0,0.0,0.0, Egyptian,-6.645105361938477
+currency,Egypt,China,transplant_random_subspace,1.0,0.0,0.0,1.0, yuan,-10.754290580749512
+currency,Egypt,China,transplant_unrelated_source,1.0,0.0,0.0,1.0, yuan,-11.015686988830566
+currency,Egypt,China,transplant_matched_random,1.0,0.0,0.0,1.0, yuan,-9.909381866455078
+currency,Egypt,China,replace_full_residual,1.0,0.0,0.0,0.0, Egyptian,-5.331523418426514
+currency,Egypt,Italy,baseline,1.0,0.0,0.0,1.0, euro,-8.047924041748047
+currency,Egypt,Italy,swap_J_a1.0,1.0,0.0,0.0,1.0, euro,-6.551711082458496
+currency,Egypt,Italy,swap_random_a1.0,1.0,0.0,0.0,1.0, euro,-2.662203788757324
+currency,Egypt,Italy,swap_unrelated_a1.0,1.0,0.0,0.0,1.0, euro,-5.089871883392334
+currency,Egypt,Italy,swap_logitlens_a1.0,1.0,0.0,0.0,1.0, euro,-7.802009105682373
+currency,Egypt,Italy,swap_J_a2.0,1.0,0.0,0.0,0.0,!,
+currency,Egypt,Italy,swap_random_a2.0,1.0,0.0,0.0,0.0, ,-6.184831619262695
+currency,Egypt,Italy,swap_unrelated_a2.0,1.0,0.0,0.0,0.0,!,
+currency,Egypt,Italy,swap_logitlens_a2.0,1.0,0.0,0.0,0.0,!,
+currency,Egypt,Italy,transplant_J,1.0,0.0,0.0,0.0, Egyptian,-4.049935817718506
+currency,Egypt,Italy,transplant_random_subspace,1.0,0.0,0.0,1.0, euro,-8.017679214477539
+currency,Egypt,Italy,transplant_unrelated_source,1.0,0.0,0.0,1.0, euro,-5.113488674163818
+currency,Egypt,Italy,transplant_matched_random,1.0,0.0,0.0,1.0, euro,-4.793809413909912
+currency,Egypt,Italy,replace_full_residual,1.0,0.0,0.0,0.0, Egyptian,-4.05722188949585
+currency,Germany,Japan,baseline,1.0,1.0,0.0,1.0, yen,-7.94916296005249
+currency,Germany,Japan,swap_J_a1.0,1.0,1.0,0.0,1.0, yen,-1.6720631122589111
+currency,Germany,Japan,swap_random_a1.0,1.0,1.0,0.0,1.0, Y,-11.87935733795166
+currency,Germany,Japan,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, yen,-5.823528289794922
+currency,Germany,Japan,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, yen,-3.2336723804473877
+currency,Germany,Japan,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+currency,Germany,Japan,swap_random_a2.0,1.0,1.0,0.0,1.0, yen,-9.488280296325684
+currency,Germany,Japan,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+currency,Germany,Japan,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+currency,Germany,Japan,transplant_J,1.0,1.0,1.0,0.0, euro,-0.22924670577049255
+currency,Germany,Japan,transplant_random_subspace,1.0,1.0,0.0,1.0, yen,-7.9130539894104
+currency,Germany,Japan,transplant_unrelated_source,1.0,1.0,0.0,1.0, yen,-6.351730823516846
+currency,Germany,Japan,transplant_matched_random,1.0,1.0,0.0,1.0, yen,-3.662320852279663
+currency,Germany,Japan,replace_full_residual,1.0,1.0,1.0,0.0, Euro,-0.2316340208053589
+currency,Germany,Egypt,baseline,0.0,1.0,0.0,0.0, Egyptian,-5.946411609649658
+currency,Germany,Egypt,swap_J_a1.0,0.0,1.0,0.0,0.0, Egyptian,-2.4359281063079834
+currency,Germany,Egypt,swap_random_a1.0,0.0,1.0,0.0,0.0, Egyptian,-5.555886268615723
+currency,Germany,Egypt,swap_unrelated_a1.0,0.0,1.0,0.0,0.0, Egyptian,-4.513087272644043
+currency,Germany,Egypt,swap_logitlens_a1.0,0.0,1.0,0.0,0.0, Egyptian,-3.350264072418213
+currency,Germany,Egypt,swap_J_a2.0,0.0,1.0,0.0,0.0,!,
+currency,Germany,Egypt,swap_random_a2.0,0.0,1.0,0.0,0.0, Egyptian,-6.071560859680176
+currency,Germany,Egypt,swap_unrelated_a2.0,0.0,1.0,0.0,0.0,!,
+currency,Germany,Egypt,swap_logitlens_a2.0,0.0,1.0,0.0,0.0,!,
+currency,Germany,Egypt,transplant_J,0.0,1.0,1.0,0.0, euro,-0.35000261664390564
+currency,Germany,Egypt,transplant_random_subspace,0.0,1.0,0.0,0.0, Egyptian,-5.698134422302246
+currency,Germany,Egypt,transplant_unrelated_source,0.0,1.0,0.0,0.0, Egyptian,-3.8412272930145264
+currency,Germany,Egypt,transplant_matched_random,0.0,1.0,0.0,0.0, Egyptian,-2.98602032661438
+currency,Germany,Egypt,replace_full_residual,0.0,1.0,1.0,0.0, euro,-0.36885643005371094
+currency,Germany,China,baseline,1.0,1.0,0.0,1.0, yuan,-7.999556541442871
+currency,Germany,China,swap_J_a1.0,1.0,1.0,0.0,1.0, yuan,-4.081789493560791
+currency,Germany,China,swap_random_a1.0,1.0,1.0,0.0,1.0, yuan,-5.784188270568848
+currency,Germany,China,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, yuan,-7.788995265960693
+currency,Germany,China,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, yuan,-4.75851583480835
+currency,Germany,China,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+currency,Germany,China,swap_random_a2.0,1.0,1.0,0.0,1.0, yuan,-5.424816608428955
+currency,Germany,China,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+currency,Germany,China,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+currency,Germany,China,transplant_J,1.0,1.0,1.0,0.0, euro,-0.07525470852851868
+currency,Germany,China,transplant_random_subspace,1.0,1.0,0.0,1.0, yuan,-8.050456047058105
+currency,Germany,China,transplant_unrelated_source,1.0,1.0,0.0,1.0, yuan,-7.648507118225098
+currency,Germany,China,transplant_matched_random,1.0,1.0,0.0,1.0, yuan,-6.702235698699951
+currency,Germany,China,replace_full_residual,1.0,1.0,1.0,0.0, Euro,-0.27042216062545776
+currency,China,France,baseline,1.0,1.0,0.0,1.0, euro,-10.74543571472168
+currency,China,France,swap_J_a1.0,1.0,1.0,0.0,1.0, euro,-5.6576128005981445
+currency,China,France,swap_random_a1.0,1.0,1.0,0.0,1.0, euro,-15.848079681396484
+currency,China,France,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, euro,-10.433730125427246
+currency,China,France,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, euro,-7.891398906707764
+currency,China,France,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+currency,China,France,swap_random_a2.0,1.0,1.0,0.0,0.0, ______,-11.077302932739258
+currency,China,France,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+currency,China,France,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+currency,China,France,transplant_J,1.0,1.0,1.0,0.0, yuan,-0.46191442012786865
+currency,China,France,transplant_random_subspace,1.0,1.0,0.0,1.0, euro,-10.543275833129883
+currency,China,France,transplant_unrelated_source,1.0,1.0,0.0,1.0, euro,-8.275105476379395
+currency,China,France,transplant_matched_random,1.0,1.0,0.0,0.0, pound,-7.92955207824707
+currency,China,France,replace_full_residual,1.0,1.0,1.0,0.0, yuan,-0.22628384828567505
+currency,China,Japan,baseline,1.0,1.0,0.0,1.0, yen,-7.730113506317139
+currency,China,Japan,swap_J_a1.0,1.0,1.0,1.0,0.0, yuan,-0.3349758982658386
+currency,China,Japan,swap_random_a1.0,1.0,1.0,0.0,1.0, yen,-10.860662460327148
+currency,China,Japan,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, yen,-5.167941093444824
+currency,China,Japan,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, yen,-1.9323066473007202
+currency,China,Japan,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+currency,China,Japan,swap_random_a2.0,1.0,1.0,0.0,0.0, dollar,-9.844910621643066
+currency,China,Japan,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+currency,China,Japan,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+currency,China,Japan,transplant_J,1.0,1.0,1.0,0.0, yuan,-0.45170432329177856
+currency,China,Japan,transplant_random_subspace,1.0,1.0,0.0,1.0, yen,-7.482112407684326
+currency,China,Japan,transplant_unrelated_source,1.0,1.0,0.0,1.0, yen,-5.404321670532227
+currency,China,Japan,transplant_matched_random,1.0,1.0,0.0,1.0, yen,-4.142359733581543
+currency,China,Japan,replace_full_residual,1.0,1.0,1.0,0.0, yuan,-0.22873403131961823
+currency,China,Egypt,baseline,0.0,1.0,0.0,0.0, Egyptian,-10.337000846862793
+currency,China,Egypt,swap_J_a1.0,0.0,1.0,0.0,0.0, Egyptian,-2.2589073181152344
+currency,China,Egypt,swap_random_a1.0,0.0,1.0,0.0,0.0, ______,-10.962138175964355
+currency,China,Egypt,swap_unrelated_a1.0,0.0,1.0,0.0,0.0, Egyptian,-8.47113037109375
+currency,China,Egypt,swap_logitlens_a1.0,0.0,1.0,0.0,0.0, Egyptian,-4.506913661956787
+currency,China,Egypt,swap_J_a2.0,0.0,1.0,0.0,0.0,!,
+currency,China,Egypt,swap_random_a2.0,0.0,1.0,0.0,0.0," """,-13.43062973022461
+currency,China,Egypt,swap_unrelated_a2.0,0.0,1.0,0.0,0.0,!,
+currency,China,Egypt,swap_logitlens_a2.0,0.0,1.0,0.0,0.0,!,
+currency,China,Egypt,transplant_J,0.0,1.0,1.0,0.0, yuan,-0.37178993225097656
+currency,China,Egypt,transplant_random_subspace,0.0,1.0,0.0,0.0, Egyptian,-9.892657279968262
+currency,China,Egypt,transplant_unrelated_source,0.0,1.0,0.0,0.0, Egyptian,-5.097830295562744
+currency,China,Egypt,transplant_matched_random,0.0,1.0,0.0,0.0, dollar,-4.114943027496338
+currency,China,Egypt,replace_full_residual,0.0,1.0,1.0,0.0, yuan,-0.23603376746177673
+currency,China,Germany,baseline,1.0,1.0,0.0,1.0, euro,-9.951055526733398
+currency,China,Germany,swap_J_a1.0,1.0,1.0,0.0,1.0, euro,-4.357231616973877
+currency,China,Germany,swap_random_a1.0,1.0,1.0,0.0,1.0, euro,-15.742029190063477
+currency,China,Germany,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, euro,-9.220813751220703
+currency,China,Germany,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, euro,-7.435056209564209
+currency,China,Germany,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+currency,China,Germany,swap_random_a2.0,1.0,1.0,0.0,0.0, ______,-18.56891441345215
+currency,China,Germany,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+currency,China,Germany,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+currency,China,Germany,transplant_J,1.0,1.0,1.0,0.0, yuan,-0.4189777374267578
+currency,China,Germany,transplant_random_subspace,1.0,1.0,0.0,1.0, euro,-9.901020050048828
+currency,China,Germany,transplant_unrelated_source,1.0,1.0,0.0,1.0, euro,-4.590918064117432
+currency,China,Germany,transplant_matched_random,1.0,1.0,0.0,1.0, euro,-3.6772236824035645
+currency,China,Germany,replace_full_residual,1.0,1.0,1.0,0.0, yuan,-0.2053922563791275
+currency,China,Italy,baseline,1.0,1.0,0.0,1.0, euro,-10.09604549407959
+currency,China,Italy,swap_J_a1.0,1.0,1.0,0.0,1.0, euro,-5.501645088195801
+currency,China,Italy,swap_random_a1.0,1.0,1.0,0.0,1.0, euro,-10.924760818481445
+currency,China,Italy,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, euro,-8.470529556274414
+currency,China,Italy,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, Euro,-7.421971797943115
+currency,China,Italy,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+currency,China,Italy,swap_random_a2.0,1.0,1.0,0.0,1.0, euro,-10.27607536315918
+currency,China,Italy,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+currency,China,Italy,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+currency,China,Italy,transplant_J,1.0,1.0,1.0,0.0, yuan,-0.4813964366912842
+currency,China,Italy,transplant_random_subspace,1.0,1.0,0.0,1.0, euro,-9.790514945983887
+currency,China,Italy,transplant_unrelated_source,1.0,1.0,0.0,0.0, dollar,-5.187532424926758
+currency,China,Italy,transplant_matched_random,1.0,1.0,0.0,1.0, euro,-6.510761260986328
+currency,China,Italy,replace_full_residual,1.0,1.0,1.0,0.0, yuan,-0.2145346850156784
+currency,Italy,Japan,baseline,1.0,1.0,0.0,1.0, yen,-7.94916296005249
+currency,Italy,Japan,swap_J_a1.0,1.0,1.0,0.0,1.0, yen,-2.3320858478546143
+currency,Italy,Japan,swap_random_a1.0,1.0,1.0,0.0,1.0, yen,-12.875993728637695
+currency,Italy,Japan,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, yen,-5.823528289794922
+currency,Italy,Japan,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, yen,-2.8941404819488525
+currency,Italy,Japan,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+currency,Italy,Japan,swap_random_a2.0,1.0,1.0,0.0,1.0, yen,-8.464681625366211
+currency,Italy,Japan,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+currency,Italy,Japan,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+currency,Italy,Japan,transplant_J,1.0,1.0,1.0,0.0, euro,-0.24796676635742188
+currency,Italy,Japan,transplant_random_subspace,1.0,1.0,0.0,1.0, yen,-8.242284774780273
+currency,Italy,Japan,transplant_unrelated_source,1.0,1.0,0.0,1.0, yen,-5.5786943435668945
+currency,Italy,Japan,transplant_matched_random,1.0,1.0,0.0,1.0, yen,-8.167327880859375
+currency,Italy,Japan,replace_full_residual,1.0,1.0,1.0,0.0, euro,-0.3452337384223938
+currency,Italy,Egypt,baseline,0.0,1.0,0.0,0.0, Egyptian,-5.946411609649658
+currency,Italy,Egypt,swap_J_a1.0,0.0,1.0,0.0,0.0, Egyptian,-2.975189208984375
+currency,Italy,Egypt,swap_random_a1.0,0.0,1.0,0.0,0.0," """,-2.9717178344726562
+currency,Italy,Egypt,swap_unrelated_a1.0,0.0,1.0,0.0,0.0, Egyptian,-4.513087272644043
+currency,Italy,Egypt,swap_logitlens_a1.0,0.0,1.0,0.0,0.0, Egyptian,-3.095186710357666
+currency,Italy,Egypt,swap_J_a2.0,0.0,1.0,0.0,0.0,!,
+currency,Italy,Egypt,swap_random_a2.0,0.0,1.0,0.0,0.0," """,-7.329716205596924
+currency,Italy,Egypt,swap_unrelated_a2.0,0.0,1.0,0.0,0.0,!,
+currency,Italy,Egypt,swap_logitlens_a2.0,0.0,1.0,0.0,0.0,!,
+currency,Italy,Egypt,transplant_J,0.0,1.0,1.0,0.0, euro,-0.32737231254577637
+currency,Italy,Egypt,transplant_random_subspace,0.0,1.0,0.0,0.0, Egyptian,-5.727351665496826
+currency,Italy,Egypt,transplant_unrelated_source,0.0,1.0,0.0,0.0, Egyptian,-4.464672088623047
+currency,Italy,Egypt,transplant_matched_random,0.0,1.0,0.0,0.0, Egyptian,-5.8258562088012695
+currency,Italy,Egypt,replace_full_residual,0.0,1.0,1.0,0.0, euro,-0.552521288394928
+currency,Italy,China,baseline,1.0,1.0,0.0,1.0, yuan,-7.999556541442871
+currency,Italy,China,swap_J_a1.0,1.0,1.0,0.0,1.0, yuan,-3.7038283348083496
+currency,Italy,China,swap_random_a1.0,1.0,1.0,0.0,0.0," """,-7.7832865715026855
+currency,Italy,China,swap_unrelated_a1.0,1.0,1.0,0.0,1.0, yuan,-7.788995265960693
+currency,Italy,China,swap_logitlens_a1.0,1.0,1.0,0.0,1.0, yuan,-4.037548542022705
+currency,Italy,China,swap_J_a2.0,1.0,1.0,0.0,0.0,!,
+currency,Italy,China,swap_random_a2.0,1.0,1.0,0.0,1.0, Ren,-9.989362716674805
+currency,Italy,China,swap_unrelated_a2.0,1.0,1.0,0.0,0.0,!,
+currency,Italy,China,swap_logitlens_a2.0,1.0,1.0,0.0,0.0,!,
+currency,Italy,China,transplant_J,1.0,1.0,1.0,0.0, euro,-0.09650978446006775
+currency,Italy,China,transplant_random_subspace,1.0,1.0,0.0,1.0, yuan,-8.131980895996094
+currency,Italy,China,transplant_unrelated_source,1.0,1.0,0.0,1.0, yuan,-7.8867998123168945
+currency,Italy,China,transplant_matched_random,1.0,1.0,0.0,1.0, yuan,-7.3029022216796875
+currency,Italy,China,replace_full_residual,1.0,1.0,1.0,0.0, Euro,-0.4153585433959961

@@ -1,0 +1,28 @@
+{
+  "name": "Mechanistic analysis (optional)",
+  "hypothesis": "There is an intermediate band of layers with distinctive representational structure.",
+  "method": "Linear CKA between layers on held-out text; per-layer J_l spectra; attention vs MLP writes onto the intermediate's J-direction.",
+  "observations": [
+    "Mean CKA within band = 0.76; within early layers = 0.83."
+  ],
+  "quantitative": {
+    "cka_within_band": 0.7582308773417026,
+    "cka_within_early": 0.8322524201869964
+  },
+  "tests": {},
+  "evidence": "Descriptive",
+  "rationale": "descriptive analysis; no hypothesis test",
+  "limitations": [
+    "CKA block structure is suggestive only; the band is set a priori (paper fraction) unless auto."
+  ],
+  "figures": [
+    "/kaggle/working/results/figures/mech_cka.png",
+    "/kaggle/working/results/figures/mech_component_writes.png",
+    "/kaggle/working/results/figures/mech_J_structure.png"
+  ],
+  "tables": [
+    "/kaggle/working/results/tables/mech_cka.csv",
+    "/kaggle/working/results/tables/mech_component_writes.csv",
+    "/kaggle/working/results/tables/mech_lens_numerics.csv"
+  ]
+}

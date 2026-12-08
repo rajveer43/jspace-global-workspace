@@ -1,0 +1,20 @@
+baseURL = '/'
+locale = 'en-us'
+title = 'J-space Notes'
+disableKinds = ['taxonomy', 'term']
+
+[params]
+  description = 'Notes on looking for Global-Workspace-like structure in open-weight language models with the Jacobian lens.'
+  tagline = 'Interpretability experiments'
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.extensions]
+      [markup.goldmark.extensions.passthrough]
+        enable = true
+        [markup.goldmark.extensions.passthrough.delimiters]
+          block = [['$$', '$$']]
+          inline = [['\(', '\)']]
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 3

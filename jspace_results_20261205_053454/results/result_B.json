@@ -1,0 +1,93 @@
+{
+  "name": "B. Verbal report",
+  "hypothesis": "Information in J-space is available to verbal report: J-space content predicts, and causally controls, what the model reports.",
+  "method": "B1: compare lens-derived J-space candidates (band, last positions, prompt words excluded) with self-reported concepts under explicit / post-hoc / neutral-control conditions. B2: coordinate swap answer->candidate across the band in a one-word report task, vs random and logit-lens swaps.",
+  "observations": [
+    "Swapping the answer's J-lens coordinates for a candidate's made the candidate the top output in 100% of pairs (random-direction swap: 0%; logit-lens directions: 100%).",
+    "Post-hoc self-reports overlap with J-space candidates at 0.36 vs 0.00 for the neutral-control report (same J-candidates, unrelated preceding task).",
+    "Self-reports are generated text; agreement with J-space is correlational and can arise from the question wording itself (words of the question are excluded from both sides to limit this)."
+  ],
+  "quantitative": {
+    "B1_overlap_by_condition": {
+      "explicit": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "neutral_control": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "post_hoc": [
+        0.35714285714285715,
+        0.14285714285714285,
+        0.5732142857142759
+      ]
+    },
+    "B1_posthoc_minus_neutral": [
+      0.35714285714285715,
+      0.14285714285714285,
+      0.6428571428571429
+    ],
+    "B1_J_recall_ref_normal": 0.42857142857142855,
+    "B1_report_mentions_intermediate_posthoc": 0.42857142857142855,
+    "B2_alpha": 2.0,
+    "B2_success_by_condition": {
+      "baseline": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "jlens_swap": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "logitlens_swap": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "random_swap": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "B2_jlens_minus_random": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "B2_n_pairs": 20
+  },
+  "tests": {
+    "B2_jlens_minus_random": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "B1_posthoc_minus_neutral": [
+      0.35714285714285715,
+      0.14285714285714285,
+      0.6428571428571429
+    ]
+  },
+  "evidence": "Supported",
+  "rationale": "effect 1.000 [1.000, 1.000] > 0, >= 0.2, secondary criterion met (primary: B2 causal swap; secondary: B1 overlap > neutral control)",
+  "limitations": [
+    "A 1.7B model's self-reports are often generic or confabulated.",
+    "B2 tests report of a single-token answer; it does not test free introspection.",
+    "Swap success can partly reflect output-logit steering rather than access by a report process; the logit-lens swap is included to gauge this."
+  ],
+  "figures": [
+    "/kaggle/working/results/figures/expB1_overlap.png",
+    "/kaggle/working/results/figures/expB2_swap_success.png"
+  ],
+  "tables": [
+    "/kaggle/working/results/tables/expB1_reports.csv",
+    "/kaggle/working/results/tables/expB1_condition_agreement.csv",
+    "/kaggle/working/results/tables/expB2_swap_report.csv"
+  ]
+}

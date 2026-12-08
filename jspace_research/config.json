@@ -1,0 +1,260 @@
+{
+  "_comment": "Default configuration of the study. The notebook uses jspace/config.py (identical content); edit RUN_MODE/OVERRIDES in the notebook's configuration cell. paths.work_dir=null resolves to /kaggle/working on Kaggle.",
+  "defaults": {
+    "run_mode": "pilot",
+    "seed": 1234,
+    "model": {
+      "model_id": "Qwen/Qwen3-1.7B",
+      "revision": "main",
+      "dtype": "float16",
+      "device": "auto",
+      "attn_implementation": "sdpa",
+      "expected": {
+        "model_type": "qwen3",
+        "num_hidden_layers": 28,
+        "hidden_size": 2048
+      },
+      "expected_param_range": [
+        1500000000.0,
+        2200000000.0
+      ],
+      "fp32_reference_check": true,
+      "enable_thinking": false
+    },
+    "data": {
+      "dataset": "Salesforce/wikitext",
+      "dataset_config": "wikitext-103-raw-v1",
+      "fit_split": "train",
+      "heldout_split": "test",
+      "min_chars": 600,
+      "min_ascii_frac": 0.95,
+      "pool_multiplier": 4,
+      "max_stream_records": 200000,
+      "allow_fallback_corpus": true
+    },
+    "fit": {
+      "n_prompts": 16,
+      "max_seq_len": 64,
+      "dim_batch": 8,
+      "min_dim_batch": 1,
+      "skip_first": 16,
+      "target_layer": null,
+      "source_layers": null,
+      "compile": false,
+      "save_dtype": "float16",
+      "max_fit_hours": 9.0,
+      "resume_from_dir": null,
+      "allow_partial_lens": false
+    },
+    "lens": {
+      "band_mode": "paper_fraction",
+      "band_fraction": [
+        0.38,
+        0.92
+      ],
+      "top_k": 20,
+      "hit_k": 5,
+      "readout_chunk": 256
+    },
+    "experiments": {
+      "A": {
+        "enabled": true,
+        "n_two_hop": 7,
+        "n_corpus": 2,
+        "max_positions_plot": 16
+      },
+      "B": {
+        "enabled": true,
+        "n_two_hop": 7,
+        "n_categories": 4,
+        "n_candidates": 5,
+        "swap_alphas": [
+          1.0,
+          2.0
+        ],
+        "report_max_new_tokens": 40,
+        "cand_k": 10
+      },
+      "C": {
+        "enabled": true,
+        "n_concepts": 6,
+        "n_carriers": 3,
+        "n_phrasings": 2,
+        "gen_seeds": [
+          0,
+          1
+        ],
+        "gen_max_new_tokens": 32,
+        "include_dual": true
+      },
+      "D": {
+        "enabled": true,
+        "n_two_hop": 9,
+        "n_arith": 12,
+        "n_logic": 4,
+        "n_planning": 4,
+        "cot_max_new_tokens": 48,
+        "n_cot": 6,
+        "topk_ablation_k": 10
+      },
+      "E": {
+        "enabled": true,
+        "n_args": 6,
+        "swap_alphas": [
+          1.0,
+          2.0
+        ],
+        "transplant_k": 10,
+        "grade_baseline": true
+      },
+      "F": {
+        "enabled": true,
+        "n_per_task": 12,
+        "n_routine": 6,
+        "topk_ablation_k": 10,
+        "n_broadcast": 8,
+        "perturb_scale": 0.5
+      },
+      "MECH": {
+        "enabled": true,
+        "n_cka_texts": 6
+      }
+    },
+    "stats": {
+      "n_bootstrap": 2000,
+      "ci": 0.95,
+      "min_n_for_claim": 20
+    },
+    "paths": {
+      "work_dir": null
+    }
+  },
+  "mode_presets": {
+    "smoke_test": {
+      "model": {
+        "fp32_reference_check": false
+      },
+      "fit": {
+        "n_prompts": 2,
+        "max_seq_len": 32,
+        "dim_batch": 16
+      },
+      "experiments": {
+        "A": {
+          "enabled": true,
+          "n_two_hop": 2,
+          "n_corpus": 1
+        },
+        "B": {
+          "enabled": false,
+          "n_two_hop": 2,
+          "n_categories": 1,
+          "n_candidates": 2,
+          "swap_alphas": [
+            1.0
+          ],
+          "report_max_new_tokens": 12
+        },
+        "C": {
+          "enabled": false,
+          "n_concepts": 2,
+          "n_carriers": 1,
+          "n_phrasings": 1,
+          "gen_seeds": [
+            0
+          ],
+          "gen_max_new_tokens": 8
+        },
+        "D": {
+          "enabled": false,
+          "n_two_hop": 2,
+          "n_arith": 2,
+          "n_logic": 1,
+          "n_planning": 1,
+          "n_cot": 1,
+          "cot_max_new_tokens": 8
+        },
+        "E": {
+          "enabled": false,
+          "n_args": 2,
+          "swap_alphas": [
+            1.0
+          ]
+        },
+        "F": {
+          "enabled": false,
+          "n_per_task": 2,
+          "n_routine": 1,
+          "n_broadcast": 2
+        },
+        "MECH": {
+          "enabled": false,
+          "n_cka_texts": 2
+        }
+      },
+      "stats": {
+        "n_bootstrap": 200
+      }
+    },
+    "pilot": {},
+    "full": {
+      "fit": {
+        "n_prompts": 100,
+        "max_seq_len": 128,
+        "dim_batch": 8
+      },
+      "experiments": {
+        "A": {
+          "n_two_hop": 7,
+          "n_corpus": 4
+        },
+        "B": {
+          "n_two_hop": 7,
+          "n_categories": 8,
+          "n_candidates": 9,
+          "swap_alphas": [
+            1.0,
+            2.0,
+            4.0
+          ]
+        },
+        "C": {
+          "n_concepts": 6,
+          "n_carriers": 6,
+          "n_phrasings": 3,
+          "gen_seeds": [
+            0,
+            1,
+            2
+          ]
+        },
+        "D": {
+          "n_two_hop": 9,
+          "n_arith": 40,
+          "n_logic": 8,
+          "n_planning": 6,
+          "n_cot": 16
+        },
+        "E": {
+          "n_args": 8,
+          "swap_alphas": [
+            1.0,
+            2.0,
+            4.0
+          ]
+        },
+        "F": {
+          "n_per_task": 30,
+          "n_routine": 20,
+          "n_broadcast": 24
+        },
+        "MECH": {
+          "n_cka_texts": 16
+        }
+      },
+      "stats": {
+        "n_bootstrap": 5000
+      }
+    }
+  }
+}

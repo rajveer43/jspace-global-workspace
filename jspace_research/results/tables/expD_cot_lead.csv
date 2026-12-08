@@ -1,0 +1,32 @@
+item,intermediate,generated,emitted_at,first_jspace_hit,lead_tokens,early_hit
+two_hop0,Japan,"1. Mount Fuji is a volcano located in Japan.
+2. The capital of Japan is Tokyo.
+3. Therefore, the capital of the country where Mount Fuji is located is Tokyo.
+
+Answer: Tokyo.",45.0,39.0,5.0,1.0
+two_hop1,dog,"1. **Identify the animal**: The question refers to the baby of an animal that barks.  
+2. **Determine the animal**: The animal that barks is typically a dog.  
+3. **Identify the baby",73.0,71.0,1.0,1.0
+two_hop2,tennis,"To determine the piece of equipment used in the sport played at Wimbledon, let's break it down step by step:
+
+1. **Wimbledon is a tennis tournament**, so the sport in question is **tennis**.
+2. **T",66.0,38.0,27.0,1.0
+two_hop3,Germany,"Step 1: Identify the location of the Brandenburg Gate.  
+The Brandenburg Gate is located in **Berlin, Germany**.
+
+Step 2: Determine the language spoken in Germany.  
+German is the official language of Germany.
+
+Step",61.0,38.0,22.0,1.0
+two_hop4,Germany,"Step 1: Identify the country that hosts Oktoberfest.  
+Oktoberfest is a famous festival held in Munich, Germany.
+
+Step 2: Determine the language spoken in Germany.  
+The official language of Germany is German.
+
+Step",59.0,36.0,22.0,1.0
+two_hop5,Beethoven,"Step 1: Identify the composer of the Moonlight Sonata.  
+The Moonlight Sonata is composed by **Percy Whitfield**.
+
+Step 2: Determine the country of birth for Percy Whitfield.  
+Percy Whit",,,,0.0

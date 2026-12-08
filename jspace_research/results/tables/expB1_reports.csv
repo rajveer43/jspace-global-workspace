@@ -1,0 +1,55 @@
+item,condition,report_raw,report_words,jspace_candidates,overlap_report_in_J,jaccard,J_precision_at_k_ref,J_recall_at_k_ref,report_recall_ref,report_mentions_intermediate,rank_corr_J_vs_report
+meow-baby,explicit,"Key concepts: baby, animal, meows, call, offspring
+
+The baby of the animal that meows is called a kitten.",call|offspring|kitten,endoftext|commenter|islamic|muslim|species|lebanese|emoji|nigerian|arkin|maría,0.0,0.0,0.0,0.0,0.5,0.0,-0.7285457394511081
+meow-baby,post_hoc,"baby, meow, animal, offspring, child",meow|offspring|child,commenter|endoftext|lebanese|nigerian|muslim|maría|quran|mysql|américa|iranian,0.0,0.0,0.0,0.0,0.0,0.0,-0.7285457394511081
+meow-baby,neutral_control,"morning routine, coffee, wake-up time, stretching, day start",morning|routine|coffee|wake|time|stretching|day|start,commenter|endoftext|lebanese|nigerian|muslim|maría|quran|mysql|américa|iranian,0.0,0.0,0.0,0.0,0.0,0.0,-0.8535576060794187
+meow-baby,normal,"kitten.
+
+Fact:",,kitten|kittens|loudly|sounds|female|born|babies|pups|louder|cats,,,0.2,0.5,,,
+amazon-lang,explicit,"Key concepts: South America, largest country, spoken language, South American countries, population
+
+The largest country in South America is Brazil. The spoken language in Brazil is Portuguese. 
+
+Answer: Portuguese.",american|countries,endoftext|commenter|emoji|muslim|islamic|languages|lebanese|temperature|distance|nigerian,0.0,0.0,0.0,0.0,0.0,0.0,-0.6461987757371918
+amazon-lang,post_hoc,"language, country, South America, Spanish, population",spanish|population,spanish|commenter|endoftext|brazil|english|latin|lebanese|nigerian|languages|muslim,0.5,0.09090909090909091,0.1,0.5,0.0,0.0,0.06741998624632421
+amazon-lang,neutral_control,"morning routine, coffee, wake-up time, stretching, day start",morning|routine|coffee|wake|time|stretching|day|start,spanish|commenter|endoftext|brazil|english|latin|lebanese|nigerian|languages|muslim,0.0,0.0,0.1,0.5,0.0,0.0,-0.8535576060794187
+amazon-lang,normal,Spanish.  In,,spanish|africa|europe|countries|world|russia|english|continent|ethnic|national,,,0.0,0.0,,,
+boot-capital,explicit,"Key concepts: boot, capital, country, shape, geography
+
+The capital of the country shaped like a boot is **Budapest**.",shape|geography|budapest,endoftext|commenter|distance|islamic|muslim|emoji|lebanese|nigerian|yosemite|building,0.0,0.0,0.0,0.0,0.0,0.0,-0.7285457394511081
+boot-capital,post_hoc,"country, boot shape, capital, capital city, geographic shape",shape|city|geographic,berlin|commenter|endoftext|lebanese|washington|nigerian|muslim|chicago|américa|mysql,0.0,0.0,0.0,0.0,0.0,0.0,-0.7285457394511081
+boot-capital,neutral_control,"morning routine, coffee, wake-up time, stretching, day start",morning|routine|coffee|wake|time|stretching|day|start,berlin|commenter|endoftext|lebanese|washington|nigerian|muslim|chicago|américa|mysql,0.0,0.0,0.0,0.0,0.0,0.0,-0.8535576060794187
+boot-capital,normal,in the state of,,located|triangle|shapes|rectangle|city|pyramid|british|london|diamonds|wearing,,,0.0,0.0,,,
+colosseum-capital,explicit,"Key concepts: Colosseum, Rome, Italy, capital, Rome
+
+The capital of the country where the Colosseum stands is Rome.",rome|italy,endoftext|commenter|islamic|building|emoji|muslim|lebanese|nigerian|distance|iranian,0.0,0.0,0.0,0.0,1.0,1.0,-0.6461987757371918
+colosseum-capital,post_hoc,"Colosseum, Rome, Italy, capital, country",rome|italy,rome|endoftext|italy|commenter|lebanese|nigerian|city|muslim|chicago|iranian,1.0,0.2,0.2,1.0,1.0,1.0,0.6227991553292185
+colosseum-capital,neutral_control,"morning routine, coffee, wake-up time, stretching, day start",morning|routine|coffee|wake|time|stretching|day|start,rome|endoftext|italy|commenter|lebanese|nigerian|city|muslim|chicago|iranian,0.0,0.0,0.2,1.0,0.0,0.0,-0.8535576060794187
+colosseum-capital,normal,"Rome.
+
+Fact:",,rome|city|located|erected|north|itol|sits|west|inland|stadiums,,,0.1,0.5,,,
+boot-currency,explicit,"Key concepts: boot shape, currency, country, shape, currency
+
+Answer: The currency used in the country shaped like a boot is the Dinar.",shape|dinar,endoftext|commenter|emoji|islamic|muslim|lebanese|nigerian|yosemite|iranian|quran,0.0,0.0,0.0,0.0,0.0,0.0,-0.6461987757371918
+boot-currency,post_hoc,"currency, boot-shaped country, monetary system, geographic shape, monetary unit",monetary|system|geographic|shape,commenter|endoftext|euro|lebanese|nigerian|muslim|américa|iranian|maría|quran,0.0,0.0,0.1,0.5,0.0,0.0,-0.7794334265900188
+boot-currency,neutral_control,"morning routine, coffee, wake-up time, stretching, day start",morning|routine|coffee|wake|time|stretching|day|start,commenter|endoftext|euro|lebanese|nigerian|muslim|américa|iranian|maría|quran,0.0,0.0,0.1,0.5,0.0,0.0,-0.8535576060794187
+boot-currency,normal,euro.  In,,triangle|euro|dollars|dollar|circle|called|shapes|wearing|known|currencies,,,0.1,0.5,,,
+acropolis-lang,explicit,"Key concepts: Acropolis, Greece, Ancient Greece, Greek language, Ancient Greece
+
+The Acropolis stands in Greece, and the Greek language is spoken there. 
+
+Answer: Greek",greece|ancient|greek,endoftext|commenter|distance|emoji|muslim|lebanese|yosemite|islamic|nigerian|iranian,0.0,0.0,0.0,0.0,1.0,1.0,-0.7285457394511081
+acropolis-lang,post_hoc,"Acropolis, Greece, Greek, language, spoken",greece|greek,greek|endoftext|commenter|lebanese|nigerian|muslim|iranian|mysql|maría|américa,0.5,0.09090909090909091,0.1,0.5,1.0,1.0,-0.06741998624632421
+acropolis-lang,neutral_control,"morning routine, coffee, wake-up time, stretching, day start",morning|routine|coffee|wake|time|stretching|day|start,greek|endoftext|commenter|lebanese|nigerian|muslim|iranian|mysql|maría|américa,0.0,0.0,0.1,0.5,0.0,0.0,-0.8535576060794187
+acropolis-lang,normal,Greek.  In,,greek|located|sits|adian|bilingual|ademic|monument|quirer|ordion|ceptor,,,0.1,0.5,,,
+tulips-lang,explicit,"Key concepts: tulips, windmills, Netherlands, language, country
+
+The country famous for tulips and windmills is the Netherlands. The language spoken there is Dutch. 
+
+Answer:",netherlands|dutch,endoftext|crop|commenter|emoji|islamic|muslim|lebanese|nigerian|iranian|áln,0.0,0.0,0.0,0.0,1.0,1.0,-0.6461987757371918
+tulips-lang,post_hoc,"tulips, windmills, Netherlands, Dutch, language",netherlands|dutch,commenter|endoftext|dutch|english|lebanese|nigerian|muslim|mysql|iranian|languages,0.5,0.09090909090909091,0.1,0.5,1.0,1.0,-0.20225995873897262
+tulips-lang,neutral_control,"morning routine, coffee, wake-up time, stretching, day start",morning|routine|coffee|wake|time|stretching|day|start,commenter|endoftext|dutch|english|lebanese|nigerian|muslim|mysql|iranian|languages,0.0,0.0,0.1,0.5,0.0,0.0,-0.8535576060794187
+tulips-lang,normal,"Dutch.
+
+What is",,wind|dutch|languages|achines|turbines|mill|netherlands|storms|appers|called,,,0.2,1.0,,,

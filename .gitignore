@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+.pytest_cache/
+.virtual_documents/
+.venv/
+
+# fitted Jacobian lenses: 227-453 MB each, over GitHub's 100 MB file limit
+*.pt
+
+# Hugo build output
+blog/public/
+blog/resources/
+blog/.hugo_build.lock

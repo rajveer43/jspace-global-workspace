@@ -1,0 +1,76 @@
+{
+  "name": "A. Verbalizable space (J-lens vs logit lens)",
+  "hypothesis": "The Jacobian lens exposes coherent intermediate (not-yet-verbalized) concepts in mid layers more often than the logit lens.",
+  "method": "Residuals at every layer/position decoded with J-lens and logit lens; per-layer agreement with final output, entropy, top-1 persistence, cross-position cosine; latent-intermediate rank on two-hop prompts (split A).",
+  "observations": [
+    "Latent intermediate (never in the prompt) reaches lens top-20 somewhere in the band for 71% of items with the Jacobian lens vs 43% with the logit lens.",
+    "In the band, the J-lens top-1 equals the model's eventual output token at 8% of positions (logit lens: 17%); the remainder are not next-token predictions.",
+    "paper-fraction band 10-25."
+  ],
+  "quantitative": {
+    "intermediate_hit_rate_band_JL": 0.7142857142857143,
+    "intermediate_hit_rate_band_LL": 0.42857142857142855,
+    "JL_minus_LL": [
+      0.2857142857142857,
+      0.0,
+      0.7142857142857143
+    ],
+    "auto_band_suggestion": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "band_used": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "band_note": "paper-fraction band 10-25",
+    "model_two_hop_accuracy": 0.7142857142857143,
+    "band_top1_equals_output_JL": 0.0768095850944519,
+    "band_top1_equals_output_LL": 0.16609153151512146
+  },
+  "tests": {
+    "JL_minus_LL_intermediate_hit": [
+      0.2857142857142857,
+      0.0,
+      0.7142857142857143
+    ]
+  },
+  "evidence": "Inconclusive",
+  "rationale": "n=7 (< 20) or undefined CI; estimate=0.286",
+  "limitations": [
+    "Token-level readout: a concept counts only via its single-token surface forms.",
+    "Few items; the comparison is about a readout method, not a GWT property.",
+    "Two-hop items were written by hand; model accuracy on them bounds interpretability."
+  ],
+  "figures": [
+    "/kaggle/working/results/figures/expA_agree_final.png",
+    "/kaggle/working/results/figures/expA_entropy.png",
+    "/kaggle/working/results/figures/expA_persistence.png",
+    "/kaggle/working/results/figures/expA_cross_position_cos.png",
+    "/kaggle/working/results/figures/expA_intermediate_hit.png",
+    "/kaggle/working/results/figures/expA_rank_trajectories.png",
+    "/kaggle/working/results/figures/expA_heatmap_jacobian.png",
+    "/kaggle/working/results/figures/expA_heatmap_logit.png"
+  ],
+  "tables": [
+    "/kaggle/working/results/tables/expA_layer_metrics.csv",
+    "/kaggle/working/results/tables/expA_items.csv"
+  ]
+}

@@ -1,0 +1,15 @@
+# Kaggle (T4 x2) images already provide torch with CUDA; do not reinstall it there.
+torch>=2.3
+transformers>=5.5,<6          # required by the official jlens package
+datasets>=2.19
+huggingface_hub>=0.23
+safetensors>=0.4
+numpy>=1.26
+pandas>=2.0
+scipy>=1.11
+matplotlib>=3.8
+pytest>=8.0
+nbformat>=5.9                 # only for tools/build_notebook.py
+# Official Jacobian lens (pinned to the inspected commit; install with --no-deps)
+jlens @ git+https://github.com/anthropics/jacobian-lens@581d398613e5602a5af361e1c34d3a92ea82ba8e
+# Locally validated with: torch 2.15.0, transformers 5.26.0, datasets 5.2.0 (CPU)

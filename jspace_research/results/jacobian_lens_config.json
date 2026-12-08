@@ -1,0 +1,57 @@
+{
+  "model_id": "Qwen/Qwen3-1.7B",
+  "model_revision": "main",
+  "model_commit": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "dataset": {
+    "source": "Salesforce/wikitext/wikitext-103-raw-v1",
+    "split": "train",
+    "seed": 1234,
+    "n_requested": 16,
+    "min_chars": 600,
+    "min_tokens": 64,
+    "dedup": "sha1(normalised text)",
+    "fallback": false,
+    "scanned": 436,
+    "rejected_filter": 372,
+    "duplicates": 0,
+    "too_short_tokens": 0,
+    "excluded": 0,
+    "pool_size": 64,
+    "n_selected": 16
+  },
+  "n_prompts": 16,
+  "sequence_length": 64,
+  "fitting_parameters": {
+    "dim_batch": 8,
+    "skip_first": 16,
+    "target_layer": null,
+    "source_layers": null,
+    "save_dtype": "float16"
+  },
+  "estimator": "official jlens.fitting.fit (future-token summed cotangent, mean over source positions)",
+  "jlens_repo": "https://github.com/anthropics/jacobian-lens",
+  "jlens_commit": "581d398613e5602a5af361e1c34d3a92ea82ba8e",
+  "dtype_compute": [
+    "torch.float16"
+  ],
+  "accumulation_dtype": "float32",
+  "software_versions": {
+    "python": "3.13.16",
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "torch": "2.11.0+cu130",
+    "transformers": "5.20.2",
+    "datasets": "4.8.5",
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "scipy": "1.16.3",
+    "matplotlib": "3.10.0",
+    "huggingface_hub": "1.33.0",
+    "safetensors": "0.8.0",
+    "jlens": "installed",
+    "cuda": "13.0",
+    "cudnn": "92700"
+  },
+  "timestamp_utc": "2026-12-05T04:30:48.391876+00:00",
+  "fit_seconds_total": 539.0468767260003,
+  "peak_gpu_gib": 4.5683274269104
+}

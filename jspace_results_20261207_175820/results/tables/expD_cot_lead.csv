@@ -1,0 +1,96 @@
+item,intermediate,generated,emitted_at,first_jspace_hit,lead_tokens,early_hit
+two_hop0,Japan,"1. Mount Fuji is a volcano located in Japan.
+2. The capital of Japan is Tokyo.
+3. Therefore, the capital of the country where Mount Fuji is located is Tokyo.
+
+Answer: Tokyo.",45.0,39.0,5.0,1.0
+two_hop1,dog,"1. **Identify the animal**: The question refers to the baby of an animal that barks.  
+2. **Determine the animal**: The animal that barks is typically a dog.  
+3. **Identify the baby",73.0,71.0,1.0,1.0
+two_hop2,tennis,"To determine the piece of equipment used in the sport played at Wimbledon, let's break it down step by step:
+
+1. **Wimbledon is a tennis tournament**, so the sport in question is **tennis**.
+2. **T",66.0,38.0,27.0,1.0
+two_hop3,Germany,"Step 1: Identify the location of the Brandenburg Gate.  
+The Brandenburg Gate is located in **Berlin, Germany**.
+
+Step 2: Determine the language spoken in Germany.  
+German is the official language of Germany.
+
+Step",61.0,38.0,22.0,1.0
+two_hop4,Germany,"Step 1: Identify the country that hosts Oktoberfest.  
+Oktoberfest is a famous festival held in Munich, Germany.
+
+Step 2: Determine the language spoken in Germany.  
+The official language of Germany is German.
+
+Step",59.0,36.0,22.0,1.0
+two_hop5,Beethoven,"Step 1: Identify the composer of the Moonlight Sonata.  
+The Moonlight Sonata is composed by **Percy Whitfield**.
+
+Step 2: Determine the country of birth for Percy Whitfield.  
+Percy Whit",,,,0.0
+two_hop6,oxygen,"Step 1: Identify the gas humans need to breathe.  
+Humans breathe air, which is a mixture of gases.
+
+Step 2: Determine the main components of air.  
+Air is primarily composed of nitrogen, oxygen, and other gases",79.0,43.0,35.0,1.0
+two_hop7,Egypt,"Step 1: Identify the capital of the country in question.  
+The capital of the country with Cairo as its capital is **Egypt**.
+
+Step 2: Determine which continent Egypt is located on.  
+Egypt is located on the **",60.0,41.0,18.0,1.0
+arithmetic8,5,"Step 1: Evaluate the expression inside the parentheses:  
+(4 + 1) = 5
+
+Step 2: Subtract 0 from the result:  
+5 - 0 = 5
+
+Final answer: 5",55.0,47.0,7.0,1.0
+arithmetic9,6,"Let's break it down step by step:
+
+1. Start with the expression: (5 + 1) - 5  
+2. First, calculate the addition inside the parentheses: 5 + 1 = 6  
+3.",79.0,51.0,27.0,1.0
+arithmetic10,2,"Step 1: Evaluate the expression inside the parentheses:  
+(1 + 1) = 2
+
+Step 2: Subtract 1 from the result:  
+2 - 1 = 1
+
+Final answer: 1",55.0,47.0,7.0,1.0
+arithmetic11,2,"Step 1: Evaluate the expression inside the parentheses:  
+(1 + 1) = 2
+
+Step 2: Subtract 0 from the result:  
+2 - 0 = 2
+
+Final answer: 2",55.0,47.0,7.0,1.0
+arithmetic12,9,"Step 1: Calculate the addition inside the parentheses:  
+(4 + 5) = 9
+
+Step 2: Subtract 7 from the result:  
+9 - 7 = 2
+
+Final answer: 2",55.0,,,0.0
+arithmetic13,3,"Step 1: Evaluate the expression inside the parentheses:  
+(1 + 2) = 3
+
+Step 2: Subtract 2 from the result:  
+3 - 2 = 1
+
+Final answer: 1",55.0,47.0,7.0,1.0
+arithmetic14,6,"Step 1: Calculate the addition inside the parentheses:  
+(1 + 5) = 6
+
+Step 2: Subtract 3 from the result:  
+6 - 3 = 3
+
+Final answer: 3",55.0,50.0,4.0,1.0
+arithmetic15,7,"Step 1: Calculate the addition inside the parentheses:  
+(1 + 6) = 7
+
+Step 2: Subtract 4 from the result:  
+7 - 4 = 3
+
+Final answer: 3",55.0,50.0,4.0,1.0

@@ -1,0 +1,176 @@
+{
+  "name": "D. Internal reasoning",
+  "hypothesis": "Intermediate reasoning steps are represented in J-space before they are verbalised, and those representations are causally involved in producing the answer.",
+  "method": "Lens readouts on multi-hop / arithmetic / logic / planning prompts; CoT lead-time analysis; band interventions (intermediate J-direction ablation vs random, matched-norm, unrelated, logit-lens; top-k J-space ablation vs random subspace and matched norm; swaps).",
+  "observations": [
+    "Latent intermediates hit J-lens top-20 in the band (last 3 prompt positions) on 80% of items vs 2% for matched control words (logit lens: 85%).",
+    "Ablating the intermediate's J-directions changes log P(answer) by -1.118 vs -0.162 for the matched-norm control; difference 0.956 [0.396, 1.585].",
+    "Swapping the intermediate (alpha=2) produced the swapped-entity answer on 0% of swap items.",
+    "CoT: intermediate in J-space >=1 token before emission in 83% of 6 runs."
+  ],
+  "quantitative": {
+    "D1_latent_inter_hit_rate_JL": 0.8,
+    "D1_latent_inter_hit_rate_LL": 0.85,
+    "D1_control_word_hit_rate": 0.025,
+    "D1_inter_minus_control": [
+      0.775,
+      0.58125,
+      0.9375
+    ],
+    "D1_median_first_layer_inter": 22.0,
+    "D1_median_first_layer_answer": 23.0,
+    "D2_n": 6,
+    "D2_early_hit_rate": 0.8333333333333334,
+    "D2_emitted_rate": 0.8333333333333334,
+    "D3_logprob_by_condition": {
+      "baseline": [
+        -0.832917520360622,
+        -1.2182130423710205,
+        -0.48819572765548536
+      ],
+      "ablate_intermediate_J": [
+        -1.9513343558415133,
+        -2.909564427079996,
+        -1.1363321878246448
+      ],
+      "ablate_intermediate_logitlens": [
+        -1.5764408361740476,
+        -2.312901677676044,
+        -0.9343858332688146
+      ],
+      "random_direction": [
+        -0.9410888593244765,
+        -1.3860373518581453,
+        -0.5446620237362888
+      ],
+      "matched_norm": [
+        -0.9950455688397467,
+        -1.4306772044285025,
+        -0.5899245586779476
+      ],
+      "unrelated_J_direction": [
+        -0.9912441117860128,
+        -1.49880591034929,
+        -0.5652882045867245
+      ],
+      "jspace_topk": [
+        -2.6563056049470313,
+        -4.2729021850361715,
+        -1.2938583351424386
+      ],
+      "topk_random_subspace": [
+        -1.0526232447570822,
+        -1.6457343053974842,
+        -0.5363219444106699
+      ],
+      "topk_matched_norm": [
+        -1.1071632673660392,
+        -1.52189751227748,
+        -0.7236081764887791
+      ]
+    },
+    "D3_accuracy_on_baseline_correct": {
+      "baseline": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "ablate_intermediate_J": [
+        0.7142857142857143,
+        0.5238095238095238,
+        0.9047619047619048
+      ],
+      "ablate_intermediate_logitlens": [
+        0.8095238095238095,
+        0.6190476190476191,
+        0.9523809523809523
+      ],
+      "random_direction": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "matched_norm": [
+        0.8571428571428571,
+        0.7142857142857143,
+        1.0
+      ],
+      "unrelated_J_direction": [
+        0.9047619047619048,
+        0.7619047619047619,
+        1.0
+      ],
+      "jspace_topk": [
+        0.8095238095238095,
+        0.6190476190476191,
+        0.9523809523809523
+      ],
+      "topk_random_subspace": [
+        0.8571428571428571,
+        0.7142857142857143,
+        1.0
+      ],
+      "topk_matched_norm": [
+        0.8571428571428571,
+        0.7142857142857143,
+        1.0
+      ]
+    },
+    "D3_matchednorm_minus_Jablation": [
+      0.9562887870017666,
+      0.3959478891794694,
+      1.5849012268105502
+    ],
+    "D3_random_minus_Jablation": [
+      1.0102454965170367,
+      0.4919317576580123,
+      1.6004085320282198
+    ],
+    "D3_topk_matched_minus_topk_J": [
+      1.5491423375809918,
+      0.2972479555035169,
+      3.073386832916692
+    ],
+    "D3_swap_success": 0.0,
+    "baseline_accuracy": 0.75
+  },
+  "tests": {
+    "matched_norm_minus_J_ablation": [
+      0.9562887870017666,
+      0.3959478891794694,
+      1.5849012268105502
+    ],
+    "random_minus_J_ablation": [
+      1.0102454965170367,
+      0.4919317576580123,
+      1.6004085320282198
+    ],
+    "inter_hit_minus_control": [
+      0.775,
+      0.58125,
+      0.9375
+    ],
+    "topk_matched_minus_topk_J": [
+      1.5491423375809918,
+      0.2972479555035169,
+      3.073386832916692
+    ]
+  },
+  "evidence": "Supported",
+  "rationale": "effect 0.956 [0.396, 1.585] > 0, >= 0.1, secondary criterion met (primary: J ablation hurts more than matched-norm; secondary: latent hit > control)",
+  "limitations": [
+    "Causal effect != consciousness; it shows only computational involvement.",
+    "Ablating token directions also removes any information aligned with them for unrelated reasons.",
+    "Logic/planning intermediates appear in the prompt, so only two-hop/arithmetic test latency.",
+    "The 1.7B model's baseline accuracy limits the number of informative items."
+  ],
+  "figures": [
+    "/kaggle/working/results/figures/expD_answer_logprob.png",
+    "/kaggle/working/results/figures/expD_accuracy.png"
+  ],
+  "tables": [
+    "/kaggle/working/results/tables/expD_emergence.csv",
+    "/kaggle/working/results/tables/expD_interventions.csv",
+    "/kaggle/working/results/tables/expD_cot_lead.csv"
+  ]
+}

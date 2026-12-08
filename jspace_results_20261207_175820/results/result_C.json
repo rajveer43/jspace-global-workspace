@@ -1,0 +1,169 @@
+{
+  "name": "C. Directed modulation",
+  "hypothesis": "Instructions can raise and maintain a concept in J-space over an unrelated response without the concept being expressed in output.",
+  "method": "Teacher-forced carrier sentences after instruction variants; J-lens rank and cosine strength of the concept's token directions over the response span (band layers); free generation for output expression; paired bootstrap across (concept, phrasing, carrier).",
+  "observations": [
+    "Target-in-top-20 rate over the carrier span: none=3%, hold=61%, unrelated_task=11%, suppress=18%, control_concept=16%, dual=73%.",
+    "Hold \u2212 none (cosine strength) = 0.0195 [0.0177, 0.0213]; hold \u2212 matched control concept = 0.0083 [0.0066, 0.0101].",
+    "Suppress \u2212 none = 0.0085 [0.0074, 0.0098] (an instruction naming X may raise X even when it says to avoid X; this is a lexical-priming confound for all conditions).",
+    "Output mention rates: none=0%, hold=33%, unrelated_task=0%, suppress=0%, control_concept=0%, dual=22%."
+  ],
+  "quantitative": {
+    "hit_rate_by_condition": {
+      "none": [
+        0.027777777777777776,
+        0.0,
+        0.06481481481481481
+      ],
+      "hold": [
+        0.6111111111111112,
+        0.5185185185185185,
+        0.7037037037037037
+      ],
+      "unrelated_task": [
+        0.1111111111111111,
+        0.05555555555555555,
+        0.17592592592592593
+      ],
+      "suppress": [
+        0.17592592592592593,
+        0.11087962962963062,
+        0.25
+      ],
+      "control_concept": [
+        0.1574074074074074,
+        0.09259259259259259,
+        0.22245370370370032
+      ],
+      "dual": [
+        0.7314814814814815,
+        0.6481481481481481,
+        0.8148148148148148
+      ]
+    },
+    "strength_by_condition": {
+      "none": [
+        -0.013255881371290142,
+        -0.014504519754876703,
+        -0.011983834492585393
+      ],
+      "hold": [
+        0.0062665156654504615,
+        0.00426076747602406,
+        0.008249134600025342
+      ],
+      "unrelated_task": [
+        -0.004185474860111914,
+        -0.006180065266754192,
+        -0.0021934364211640633
+      ],
+      "suppress": [
+        -0.00474763135936774,
+        -0.0059571764561253595,
+        -0.003579788924876867
+      ],
+      "control_concept": [
+        -0.00206443189969771,
+        -0.0038368148457692147,
+        -0.0003315318028472461
+      ],
+      "dual": [
+        0.006335598970742417,
+        0.004227415688232471,
+        0.008520428200555768
+      ]
+    },
+    "output_mention_by_condition": {
+      "none": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "hold": [
+        0.3333333333333333,
+        0.1111111111111111,
+        0.5555555555555556
+      ],
+      "unrelated_task": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "suppress": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "control_concept": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "dual": [
+        0.2222222222222222,
+        0.05555555555555555,
+        0.4444444444444444
+      ]
+    },
+    "hold_minus_none_strength": [
+      0.019522397036740604,
+      0.017687115195573946,
+      0.021335528030658572
+    ],
+    "hold_minus_control_strength": [
+      0.008330947565148171,
+      0.00663866453594153,
+      0.010120144378266306
+    ],
+    "suppress_minus_none_strength": [
+      0.0085082500119224,
+      0.007355579926564657,
+      0.009766033873476755
+    ],
+    "hold_minus_dual_strength (interference)": [
+      -6.908330529195491e-05,
+      -0.0016118202101317535,
+      0.0014848635195605976
+    ],
+    "hold_minus_none_hit": [
+      0.5833333333333334,
+      0.49074074074074076,
+      0.6759259259259259
+    ],
+    "n_trials": 648
+  },
+  "tests": {
+    "hold_minus_none": [
+      0.019522397036740604,
+      0.017687115195573946,
+      0.021335528030658572
+    ],
+    "hold_minus_control": [
+      0.008330947565148171,
+      0.00663866453594153,
+      0.010120144378266306
+    ],
+    "suppress_minus_none": [
+      0.0085082500119224,
+      0.007355579926564657,
+      0.009766033873476755
+    ]
+  },
+  "evidence": "Supported",
+  "rationale": "effect 0.020 [0.018, 0.021] > 0, >= 0.005, secondary criterion met (primary: hold > none; secondary: hold > matched control concept)",
+  "limitations": [
+    "Instruction text mentions X, so any elevation may be residual lexical priming rather than deliberate maintenance; the matched control concept controls instruction structure but not X's presence. Suppress-condition elevation is consistent with priming.",
+    "Teacher forcing removes the model's own choice of output.",
+    "Concept = union of a few single-token surface forms."
+  ],
+  "figures": [
+    "/kaggle/working/results/figures/expC_hit_rate.png",
+    "/kaggle/working/results/figures/expC_strength.png",
+    "/kaggle/working/results/figures/expC_layer_profile.png",
+    "/kaggle/working/results/figures/expC_output.png"
+  ],
+  "tables": [
+    "/kaggle/working/results/tables/expC_modulation_trials.csv",
+    "/kaggle/working/results/tables/expC_output_mentions.csv"
+  ]
+}
